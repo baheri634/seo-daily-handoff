@@ -17,14 +17,31 @@ function deadline(t){
   const label = t.done ? 'Due' : n<0 ? 'Overdue' : n===0 ? 'Due today' : n===1 ? 'Due tomorrow' : n===2 ? 'Due in 2 days' : 'Due';
   return '<span class="tag '+(t.done?'':n<=0?'urgent':n<=2?'soon':'')+'">'+label+' · '+format(t.due)+'</span>';
 }
+const clientMarks = [
+  ['keemti.png', /^(keemti|kmt)\b/],
+  ['nilkamal.svg', /^(nilkamal|bubbleguard)\b/],
+  ['camso.svg', /^camso\b/],
+  ['ecotorie.png', /^ecotorie\b/],
+  ['park-avenue.png', /^park ?avenue\b/],
+  ['neochem.jpg', /^neochem\b/],
+  ['meera.png', /^(meera|meeras|mps)\b/],
+  ['rfc.png', /^(rfc|rebels fc)\b/],
+  ['green-park.png', /^green ?park\b/],
+  ['mpu.png', /^(mpu|madhyanchal)\b/],
+  ['360.png', /^360 ?(intelligence|intel)\b|^360$/]
+];
+function accountLabel(account){
+  const key=account.trim().toLowerCase().replace(/[^a-z0-9]+/g,' ');
+  const file=clientMarks.find(([,pattern])=>pattern.test(key))?.[0];
+  if(!file)return '<span class="account">'+esc(account)+'</span>';
+  return '<span class="client" title="'+esc(account)+'"><img src="logos/'+file+'" alt="'+esc(account)+'"></span>';
+}
 function card(t,hub=false){
-  const icons={solitaire:'M3 9l4-5h10l4 5-9 11L3 9h18M7 4l5 16 5-16',jfm:'M4 6h16v15H4zM8 3v6m8-6v6M4 11h16m-12 5h4', 'b2b-launch':'M3 4h18v16H3zM3 9h18M9 9v11'};
-  const icon='<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="'+(icons[t.id]||'M4 12l5 5L20 6')+'"/></svg>';
   const artifact=t.artifact?'<a class="artifact" href="'+esc(t.artifact)+'" target="_blank" rel="noopener noreferrer">Open Claude preview ↗</a>':'';
 
   const source = t.link ? '<a href="'+esc(t.link)+'" target="_blank" rel="noopener">'+esc(t.source)+' ↗</a>' : esc(t.source);
   return `<article class="card ${t.done?'done':''}">
-    <div class="meta">${hub?icon:''}<span class="account">${esc(t.account)}</span>${hub?'<strong>'+esc(t.owner)+'</strong>':t.priority?'<span class="focusText">★ Top priority</span>':''}</div>
+    <div class="meta">${accountLabel(t.account)}${hub?'<strong>'+esc(t.owner)+'</strong>':t.priority?'<span class="focusText">★ Top priority</span>':''}</div>
     <h3>${esc(t.title)}</h3><p>${esc(t.detail)}</p>
     <div class="meta timing">${deadline(t)}${t.multiDay&&!t.done?'<span class="tag effort">Est. over 1 day</span>':''}</div>
     <div class="sub">${artifact||source}</div>
@@ -109,7 +126,17 @@ $('resetFilters').onclick=()=>{
 };
 changeDay();
 let last=today();
-setInterval(()=>{if(last!==today()){last=today();render()}},30000);
+let rollover;
+function refreshDates(){
+  const date=today();
+  if(last!==date){last=date;render()}
+  clearTimeout(rollover);
+  const midnight=Date.parse(date+'T00:00:00+05:30')+86400000;
+  rollover=setTimeout(refreshDates,Math.max(1,midnight-Date.now()));
+}
+refreshDates();
+window.addEventListener('pageshow',refreshDates);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshDates()});
 function setTheme(theme){
   document.documentElement.dataset.theme=theme;
   $('theme').textContent=theme==='dark'?'☀':'☾';
