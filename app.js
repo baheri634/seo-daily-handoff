@@ -36,6 +36,7 @@ function render(){
   $('pcount').textContent=ready&&focus.length?focus.filter(t=>t.done).length+' of '+focus.length+' done':'';
   $('hub').innerHTML=focus.map(t=>card(t,true)).join('')||'<p>No priorities selected for this day.</p>';
   const query=$('search').value.trim().toLowerCase();
+  $('resetFilters').hidden=account.value==='all'&&owner.value==='all'&&!$('search').value;
   const visible=entry().tasks.filter(t=>(account.value==='all'||t.account===account.value)&&(owner.value==='all'||owner.value===t.owner)&&[t.account,t.owner,t.title,t.detail].join(' ').toLowerCase().includes(query))
     .map(t=>({...t,done:progress[t.id]===true}));
   const owners=[...new Set([...roles.keys(),...visible.map(t=>t.owner)])].filter(name=>visible.some(t=>t.owner===name));
@@ -75,7 +76,10 @@ function changeDay(){
   const e=entry();
   for(const filter of [account,owner]){
     filter.replaceChildren(new Option(filter===account?'All accounts':'Everyone','all'));
-    [...new Set(e.tasks.map(t=>t[filter.id]))].sort().forEach(x=>filter.add(new Option(x,x)));
+    for(const value of [...new Set(e.tasks.map(t=>t[filter.id]))].sort()){
+      const label=filter===account&&value==='All accounts'?'Cross-account work':value;
+      filter.add(new Option(label,value));
+    }
   }
   $('date').textContent=format(e.date,{weekday:'long',day:'numeric',month:'long',year:'numeric'});
   $('captured').textContent='Notes captured '+e.captured;
@@ -92,7 +96,17 @@ window.board={set(data,canEdit,available=true){
 }};
 [...handoffs].sort((a,b)=>b.date.localeCompare(a.date)).forEach(e=>day.add(new Option(format(e.date,{day:'numeric',month:'long',year:'numeric'}),e.date)));
 day.onchange=changeDay;
-for(const control of [owner,account,$('search')])control.oninput=()=>{collapsed.clear();render()};
+function applyFilters(){
+  collapsed.clear();
+  render();
+}
+account.onchange=owner.onchange=$('search').oninput=applyFilters;
+$('resetFilters').onclick=()=>{
+  account.value=owner.value='all';
+  $('search').value='';
+  applyFilters();
+  account.focus({preventScroll:true});
+};
 changeDay();
 let last=today();
 setInterval(()=>{if(last!==today()){last=today();render()}},30000);
