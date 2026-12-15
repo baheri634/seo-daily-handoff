@@ -100,3 +100,13 @@ footer{padding:26px 0 48px}
 .meta:first-child{min-height:48px}
 @media(max-width:700px){.wordmark{width:clamp(85px,28vw,115px)}.top .brand{min-width:0}.client img{max-width:100px}.client img[src$="/keemti.png"]{width:86px}}
 @media(max-width:360px){#personal{font-size:12px;padding-inline:6px}}
+
+/* Transparent wordmarks can be recoloured directly. Keep Meera's floral badge intact. */
+[data-theme=dark] .client:not(:has(img[src$="/meera.png"])){background:transparent;padding:0}
+[data-theme=dark] .client img:is([src$="/ecotorie.png"],[src$="/nilkamal.svg"],[src$="/park-avenue.png"],[src$="/green-park.png"]){filter:brightness(0) invert(1)}
+/* Flatten opaque backgrounds against white before removing them with screen blending. */
+[data-theme=dark] .client:has(img:is([src$="/mpu.png"],[src$="/360.png"],[src$="/neochem.jpg"],[src$="/rfc.png"])){
+  background:white;filter:grayscale(1) invert(1) brightness(1.7) contrast(1.4);mix-blend-mode:screen
+}
+[data-theme=dark] .client img[src$="/camso.svg"]{filter:grayscale(1) contrast(2.8);mix-blend-mode:screen;height:46px}
+.card{isolation:isolate}
