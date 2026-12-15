@@ -3,13 +3,8 @@ service cloud.firestore {
   match /databases/{database}/documents {
     match /days/{day}/status/{task} {
       allow read: if true;
-      allow create, update: if request.auth != null
-        && request.auth.token.firebase.sign_in_provider == 'google.com'
-        && request.auth.token.email_verified == true
-        && request.auth.token.email.matches('^[^@]+@baheri[.]media$')
-        && day.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
-        && task.matches('^[a-z0-9-]{1,80}$')
-        && request.resource.data.keys().hasOnly(['done','updatedAt'])
+      // Only existing, provisioned checkboxes can be changed by viewers.
+      allow update: if request.resource.data.keys().hasOnly(['done','updatedAt'])
         && request.resource.data.done is bool
         && request.resource.data.updatedAt == request.time;
     }

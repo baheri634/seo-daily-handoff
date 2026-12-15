@@ -1,10 +1,10 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SEO handoff · Baheri</title><link rel="stylesheet" href="style.css">
+<title>SEO handoff · Baheri</title><link rel="stylesheet" href="style.css?v=public1">
 </head><body>
 <header><div class="wrap">
-<div class="top"><span class="brand">BAHERI <b> / </b> SEO</span><button id="personal" hidden>My device checklist</button><button id="login" hidden>Sign in with Google</button></div>
+<div class="top"><span class="brand">BAHERI <b> / </b> SEO</span><button id="personal" hidden>My device checklist</button></div>
 <h1>SEO team check-in</h1><p>Work through the handoff one person at a time.</p>
 </div></header>
 <main class="wrap">
@@ -16,10 +16,11 @@
 </section>
 <div class="overview"><div><small>HANDOFF FOR</small><h2 id="date"></h2><p id="captured"></p></div>
 <div class="counter"><strong id="count"></strong><span>done</span></div></div>
+<label class="handover"><input type="checkbox" id="handover" data-id="handover" disabled> Handover complete</label>
 <div id="sync" role="status">Connecting to shared progress…</div>
 <nav id="people" aria-label="Jump to stakeholder"></nav>
 <div class="sectionhead"><h2>Team check-in</h2><button id="toggle">Collapse all</button></div>
 <div id="tasks"></div>
 <details class="sources"><summary>Meeting sources and coverage</summary><div id="meetings"></div></details>
 <footer>Prepared from Bobby’s notes, Fathom and Slack. Slack dates may be provisional. Effort flags are estimates. Dates follow India time.</footer>
-</main><script src="data.js"></script><script src="app.js"></script><script type="module" src="sync.js" onerror="document.getElementById('sync').textContent='Shared status failed to load. Refresh to retry.'"></script></body></html>
+</main><script src="data.js"></script><script src="app.js"></script><script type="module" src="sync.js?v=public1" onerror="document.getElementById('sync').textContent='Shared status failed to load. Refresh to retry.'"></script></body></html>
