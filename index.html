@@ -1,26 +1,27 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>SEO handoff · Baheri</title><link rel="stylesheet" href="style.css?v=public1">
+<title>SEO handoff · Baheri</title><link rel="stylesheet" href="style.css?v=hub1">
 </head><body>
-<header><div class="wrap">
-<div class="top"><span class="brand">BAHERI <b> / </b> SEO</span><button id="personal" hidden>My device checklist</button></div>
-<h1>SEO team check-in</h1><p>Work through the handoff one person at a time.</p>
-</div></header>
-<main class="wrap">
+<header><div class="wrap top">
+<a class="brand" href="#overview"><span class="logo">B</span> Baheri <small>SEO handoff</small></a>
+<nav><a href="#priorities">Priorities</a><a href="#team">Team</a><a href="#sources">Sources</a></nav>
+<button id="personal" hidden>My device checklist</button><button id="theme" aria-label="Switch theme">&#9789;</button>
+</div></header><main class="wrap" id="overview">
+<section class="overview"><div><h1 id="date"></h1><p id="captured"></p></div>
+<label class="day">Handoff day<select id="day"></select></label>
+<label class="handover"><input type="checkbox" id="handover" data-id="handover" disabled> Handover complete</label></section>
+<div id="sync" role="status">Connecting to shared progress...</div>
+<section id="priorities"><div class="sectionhead"><h2>Top priorities</h2><span id="pcount"></span></div><div id="hub"></div></section>
+<section id="team"><div class="sectionhead"><h2>Team check-in</h2><span id="count"></span><button id="toggle">Collapse all</button></div>
 <section class="toolbar">
-<label>Handoff day<select id="day"></select></label>
+
 <label>Account<select id="account"></select></label>
 <label>Stakeholder<select id="owner"></select></label>
 <label class="search">Find a task<input id="search" type="search" placeholder="Search tasks"></label>
 </section>
-<div class="overview"><div><small>HANDOFF FOR</small><h2 id="date"></h2><p id="captured"></p></div>
-<div class="counter"><strong id="count"></strong><span>done</span></div></div>
-<label class="handover"><input type="checkbox" id="handover" data-id="handover" disabled> Handover complete</label>
-<div id="sync" role="status">Connecting to shared progress…</div>
 <nav id="people" aria-label="Jump to stakeholder"></nav>
-<div class="sectionhead"><h2>Team check-in</h2><button id="toggle">Collapse all</button></div>
-<div id="tasks"></div>
-<details class="sources"><summary>Meeting sources and coverage</summary><div id="meetings"></div></details>
+<div id="tasks"></div></section>
+<details id="sources" class="sources"><summary>Meeting sources and coverage</summary><div id="meetings"></div></details>
 <footer>Prepared from Bobby’s notes, Fathom and Slack. Slack dates may be provisional. Effort flags are estimates. Dates follow India time.</footer>
-</main><script src="data.js"></script><script src="app.js"></script><script type="module" src="sync.js?v=public2" onerror="document.getElementById('sync').textContent='Shared status failed to load. Refresh to retry.'"></script></body></html>
+</main><script src="data.js?v=hub1"></script><script src="app.js?v=hub1"></script><script type="module" src="sync.js?v=public2" onerror="document.getElementById('sync').textContent='Shared status failed to load. Refresh to retry.'"></script></body></html>

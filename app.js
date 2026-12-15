@@ -17,22 +17,29 @@ function deadline(t){
   const label = t.done ? 'Due' : n<0 ? 'Overdue' : n===0 ? 'Due today' : n===1 ? 'Due tomorrow' : n===2 ? 'Due in 2 days' : 'Due';
   return '<span class="tag '+(t.done?'':n<=0?'urgent':n<=2?'soon':'')+'">'+label+' · '+format(t.due)+'</span>';
 }
-function card(t){
+function card(t,hub=false){
+  const icons={solitaire:'M3 9l4-5h10l4 5-9 11L3 9h18M7 4l5 16 5-16',jfm:'M4 6h16v15H4zM8 3v6m8-6v6M4 11h16m-12 5h4', 'b2b-launch':'M3 4h18v16H3zM3 9h18M9 9v11'};
+  const icon='<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="'+(icons[t.id]||'M4 12l5 5L20 6')+'"/></svg>';
+  const artifact=t.artifact?'<a class="artifact" href="'+esc(t.artifact)+'" target="_blank" rel="noopener noreferrer">Open Claude preview ↗</a>':'';
+
   const source = t.link ? '<a href="'+esc(t.link)+'" target="_blank" rel="noopener">'+esc(t.source)+' ↗</a>' : esc(t.source);
   return `<article class="card ${t.done?'done':''}">
-    <div class="meta"><span class="tag">${esc(t.account)}</span>${t.priority?'<span class="focusText">★ Bobby’s focus</span>':''}</div>
+    <div class="meta">${hub?icon:''}<span class="account">${esc(t.account)}</span>${hub?'<strong>'+esc(t.owner)+'</strong>':t.priority?'<span class="focusText">★ Top priority</span>':''}</div>
     <h3>${esc(t.title)}</h3><p>${esc(t.detail)}</p>
     <div class="meta timing">${deadline(t)}${t.multiDay&&!t.done?'<span class="tag effort">Est. over 1 day</span>':''}</div>
-    <div class="sub">${source}</div>
+    <div class="sub">${artifact||source}</div>
     <label class="check"><input type="checkbox" data-id="${esc(t.id)}" aria-label="Completed — ${esc(t.title)}" ${t.done?'checked':''} ${editable&&ready?'':'disabled'}>${!ready?'Status unavailable':t.done?'Done':editable?'Mark done':'Open'}</label>
   </article>`;
 }
 function render(){
+  const focus=entry().tasks.filter(t=>t.priority).map(t=>({...t,done:progress[t.id]===true}));
+  $('pcount').textContent=ready&&focus.length?focus.filter(t=>t.done).length+' of '+focus.length+' done':'';
+  $('hub').innerHTML=focus.map(t=>card(t,true)).join('')||'<p>No priorities selected for this day.</p>';
   const query=$('search').value.trim().toLowerCase();
   const visible=entry().tasks.filter(t=>(account.value==='all'||t.account===account.value)&&(owner.value==='all'||owner.value===t.owner)&&[t.account,t.owner,t.title,t.detail].join(' ').toLowerCase().includes(query))
     .map(t=>({...t,done:progress[t.id]===true}));
   const owners=[...new Set([...roles.keys(),...visible.map(t=>t.owner)])].filter(name=>visible.some(t=>t.owner===name));
-  $('count').textContent=(ready?visible.filter(t=>t.done).length:'–')+' / '+visible.length;
+  $('count').textContent=(ready?visible.filter(t=>t.done).length:'–')+' / '+visible.length+' done';
   $('people').innerHTML=owners.map((name,i)=>`<a href="#group-${i}">${esc(name)} <b>${visible.filter(t=>t.owner===name&&!t.done).length}</b></a>`).join('');
   tasks.innerHTML=owners.map((name,i)=>{
     const rows=visible.filter(t=>t.owner===name).sort((a,b)=>Number(a.done)-Number(b.done)||(a.due||day.value).localeCompare(b.due||day.value));
@@ -41,7 +48,7 @@ function render(){
       <summary><span class="avatar">${esc(name.split(' ').map(w=>w[0]).join('').slice(0,2))}</span>
       <span class="who">${esc(name)}<small>${esc(roles.get(name)||'Contributor')}</small></span>
       <span class="tally">${ready?done+' / '+rows.length+' done':rows.length+' tasks'}</span></summary>
-      <div class="tasks">${rows.map(card).join('')}</div></details>`;
+      <div class="tasks">${rows.map(t=>card(t)).join('')}</div></details>`;
   }).join('')||'<p>No tasks match these filters.</p>';
   $('toggle').hidden=!owners.length;
   updateToggle();
@@ -64,7 +71,7 @@ $('people').onclick=e=>{
   if(link)document.querySelector(link.hash).open=true;
 };
 function changeDay(){
-  progress={};ready=false;collapsed.clear();
+  progress={};ready=false;collapsed.clear();$('search').value='';
   const e=entry();
   for(const filter of [account,owner]){
     filter.replaceChildren(new Option(filter===account?'All accounts':'Everyone','all'));
@@ -79,8 +86,9 @@ function changeDay(){
 window.board={set(data,canEdit,available=true){
   progress=data;editable=canEdit;ready=available;
   const focused=document.activeElement?.dataset.id;
+  const container=document.activeElement?.closest('#hub')||tasks;
   render();
-  if(focused)tasks.querySelector('[data-id="'+CSS.escape(focused)+'"]')?.focus({preventScroll:true});
+  if(focused)container.querySelector('[data-id="'+CSS.escape(focused)+'"]')?.focus({preventScroll:true});
 }};
 [...handoffs].sort((a,b)=>b.date.localeCompare(a.date)).forEach(e=>day.add(new Option(format(e.date,{day:'numeric',month:'long',year:'numeric'}),e.date)));
 day.onchange=changeDay;
@@ -88,3 +96,29 @@ for(const control of [owner,account,$('search')])control.oninput=()=>{collapsed.
 changeDay();
 let last=today();
 setInterval(()=>{if(last!==today()){last=today();render()}},30000);
+function setTheme(theme){
+  document.documentElement.dataset.theme=theme;
+  $('theme').textContent=theme==='dark'?'☀':'☾';
+  $('theme').title=theme==='dark'?'Use light theme':'Use dark theme';
+}
+setTheme(localStorage.getItem('seo-theme')||'light');
+$('theme').onclick=()=>{
+  const theme=document.documentElement.dataset.theme==='dark'?'light':'dark';
+  localStorage.setItem('seo-theme',theme);
+  setTheme(theme);
+};
+document.querySelector('a[href="#sources"]').onclick=()=>{$('sources').open=true};
+
+const links=[...document.querySelectorAll('.top nav a')];
+function currentSection(){
+  const nearEnd=window.scrollY+innerHeight>=document.documentElement.scrollHeight-8;
+  const section=nearEnd||$('sources').getBoundingClientRect().top<innerHeight/2?'#sources':
+    $('team').getBoundingClientRect().top<innerHeight/3?'#team':'#priorities';
+  for(const link of links){
+    if(link.hash===section)link.setAttribute('aria-current','location');
+    else link.removeAttribute('aria-current');
+  }
+}
+window.addEventListener('scroll',currentSection,{passive:true});
+window.addEventListener('resize',currentSection);
+currentSection();
