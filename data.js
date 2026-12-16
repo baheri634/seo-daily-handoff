@@ -1,5 +1,33 @@
 const handoffs = [{
   date: '2026-12-16', captured: '15 December 2026',
+  reviewed: '16 Dec, 5:25 PM IST',
+  followUps: [
+    {"subject": "Product Selection for Office Perfumes Collection", "owner": "Akanksha Gupta", "summary": "Asked which men’s perfumes to include in the Office Perfumes collection.", "date": "2026-12-15"},
+    {"subject": "MPU Website Pages by Category", "owner": "Abhishek Sharma", "summary": "Requested a yes or no decision on which pages to hide from Google.", "date": "2026-12-15"},
+    {"subject": "Re: Website Content - Blogs", "owner": "Abhishek Sharma", "summary": "Sent three education blogs for review and requested feedback.", "date": "2026-12-15"},
+    {"subject": "Re: MPU Admissions 2027–2028: Strategy and Action Items", "owner": "Yash Wadhwani", "summary": "Added Bobby and Abhishek to the admissions planning thread.", "date": "2026-12-14", "tagged": "Bobby Mathew, Abhishek Sharma"},
+    {"subject": "Keyword Cannibalisation Analysis – Winter, Wedding, Christmas & New Year Pages", "owner": "Sanchi Jain", "summary": "Requested feedback on pages competing for the same seasonal keywords.", "date": "2026-12-11"},
+    {"subject": "Re: Blog Topics for Neochem", "owner": "Bobby Mathew", "summary": "Added Akanksha to the December blog approval request.", "date": "2026-12-10", "tagged": "Akanksha Gupta"},
+    {"subject": "MPU GA4 – 3 Fixes Needed After 5 Dec Update (1 Urgent)", "owner": "Abhishek Sharma", "summary": "Requested confirmation once the analytics fixes are ready for testing.", "date": "2026-12-07"}
+  ],
+  submissions: [
+    {"owner": "Sanchi Jain", "tag": "Keemti · Submission", "count": 3},
+    {"owner": "Sherebanu Abedanwala", "tag": "Keemti · Submission", "count": 2},
+    {"owner": "Mansi Jain", "tag": "Keemti · Submission", "count": 2},
+    {"owner": "Bobby Mathew", "tag": "Keemti · Submission", "count": 1},
+    {"owner": "Bobby Mathew", "tag": "Warm-up", "count": 2},
+    {"owner": "Sherebanu Abedanwala", "tag": "Warm-up", "count": 2},
+    {"owner": "Mansi Jain", "tag": "Warm-up", "count": 2},
+    {"owner": "Mansi Jain", "tag": "Tune · Submission", "count": 1, "check": true},
+    {"owner": "Sanchi Jain", "tag": "Tune · Submission", "count": 1, "check": true},
+    {"owner": "Sherebanu Abedanwala", "tag": "Keemti · Submission", "count": 1, "check": true},
+    {"owner": "Sherebanu Abedanwala", "tag": "Warm-up", "count": 4, "check": true},
+    {"owner": "Anfal", "tag": "Warm-up", "count": 2, "check": true},
+    {"owner": "Kratika Jharbade", "tag": "Warm-up", "count": 1, "check": true},
+    {"owner": "Swati Lohia", "tag": "Warm-up", "count": 1, "check": true},
+    {"owner": "Shweta", "tag": "Keemti · Submission", "count": 1, "check": true},
+    {"owner": "Bobby Mathew", "tag": "Greenpark · Review", "count": 5, "check": true}
+  ],
   meetings: [
     {name:'Meera Plus Size · Weekly call', url:'https://fathom.video/calls/935068430', note:'Recording reviewed. Open SEO work is matched to the 15 December Slack checklist.'},
     {name:'Weekly Performance Review · P2 & P3', url:'https://fathom.video/calls/935068427', note:'Report review should connect work to business outcomes. Keemti revenue verification is in Bobby’s notes.'},

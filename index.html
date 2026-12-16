@@ -3,11 +3,11 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" type="image/png" href="logos/favicon.png">
 <link rel="apple-touch-icon" href="logos/favicon.png">
-<title>SEO handoff · Baheri</title><link rel="stylesheet" href="style.css?v=white1">
+<title>SEO handoff · Baheri</title><link rel="stylesheet" href="style.css?v=queues1">
 </head><body>
 <header><div class="wrap top">
 <a class="brand" href="#overview"><img class="wordmark light" src="logos/baheri.png" alt="Baheri Media"><img class="wordmark dark" src="logos/baheri-white.png" alt="Baheri Media"><small>SEO handoff</small></a>
-<nav><a href="#priorities">Priorities</a><a href="#team">Team</a><a href="#sources">Sources</a></nav>
+<nav><a href="#priorities">Priorities</a><a href="#queues">Follow-ups</a><a href="#team">Team</a><a href="#sources">Sources</a></nav>
 <button id="personal" hidden>My device checklist</button><button id="theme" aria-label="Switch theme">&#9789;</button>
 </div></header><main class="wrap" id="overview">
 <section class="overview"><div><h1 id="date"></h1><p id="captured"></p></div>
@@ -15,6 +15,12 @@
 <label class="handover"><input type="checkbox" id="handover" data-id="handover" disabled> Handover complete</label></section>
 <div id="sync" role="status">Connecting to shared progress...</div>
 <section id="priorities"><div class="sectionhead"><h2>Top priorities</h2><span id="pcount"></span></div><div id="hub"></div></section>
+<section id="queues" aria-label="Follow-ups and submissions">
+<div class="sectionhead"><h2>Daily review</h2><span id="reviewed"></span></div>
+<div class="queues">
+<details class="queue" id="emailQueue" open><summary>Follow-up emails <span id="mailCount"></span></summary><div id="mailItems"></div></details>
+<details class="queue" id="redditQueue" open><summary>Reviews and submissions <span id="redditCount"></span></summary><div id="redditItems"></div></details>
+</div></section>
 <section id="team"><div class="sectionhead"><h2>Team check-in</h2><span id="count"></span><button id="toggle">Collapse all</button></div>
 <section class="toolbar">
 
@@ -27,4 +33,4 @@
 <div id="tasks"></div></section>
 <details id="sources" class="sources"><summary>Meeting sources and coverage</summary><div id="meetings"></div></details>
 <footer>Prepared from Bobby’s notes, Fathom and Slack. Slack dates may be provisional. Effort flags are estimates. Dates follow India time.</footer>
-</main><script src="data.js?v=greenpark-oneword"></script><script src="app.js?v=brand1"></script><script type="module" src="sync.js?v=public2" onerror="document.getElementById('sync').textContent='Shared status failed to load. Refresh to retry.'"></script></body></html>
+</main><script src="data.js?v=queues1"></script><script src="app.js?v=queues1"></script><script type="module" src="sync.js?v=public2" onerror="document.getElementById('sync').textContent='Shared status failed to load. Refresh to retry.'"></script></body></html>

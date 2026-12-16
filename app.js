@@ -88,7 +88,33 @@ $('people').onclick=e=>{
   const link=e.target.closest('a');
   if(link)document.querySelector(link.hash).open=true;
 };
+function renderQueues(e){
+  const {followUps,submissions}=e;
+  $('reviewed').textContent=e.reviewed?'Checked '+e.reviewed:'';
+  const list=(items,make,limit=3)=>items.slice(0,limit).map(make).join('')+
+    (items.length>limit?'<details class="more"><summary>Show '+(items.length-limit)+' more</summary>'+items.slice(limit).map(make).join('')+'</details>':'');
+  $('mailCount').textContent=followUps?.length??'';
+  $('mailItems').innerHTML=!followUps?'<p>Email review unavailable for this day.</p>':
+    !followUps.length?'<p>No overdue replies found.</p>':
+    '<p>Waiting more than one working day</p>'+list(followUps,t=>
+    `<article><div class="meta"><strong>${esc(t.owner)}</strong><time>${format(t.date)}</time></div>
+    <h3>${esc(t.subject)}</h3><p>${esc(t.summary)}</p>
+    ${t.tagged?'<span class="tag soon">Awaiting reply from '+esc(t.tagged)+'</span>':''}</article>`);
+  const current=(submissions||[]).filter(t=>!t.check);
+  const review=(submissions||[]).filter(t=>t.check);
+  const total=rows=>rows.reduce((sum,t)=>sum+t.count,0);
+  const group=rows=>[...new Set(rows.map(t=>t.owner))].map(owner=>{
+    const own=rows.filter(t=>t.owner===owner);
+    return `<article><div class="meta"><strong>${esc(owner)}</strong><b>${total(own)}</b></div>
+    <div class="meta">${own.map(t=>'<span class="tag">'+esc(t.tag)+' &times; '+t.count+'</span>').join('')}</div></article>`;
+  }).join('');
+  $('redditCount').textContent=submissions?total(current):'';
+  $('redditItems').innerHTML=!submissions?'<p>Tracker review unavailable for this day.</p>':
+    (current.length?'<p>Pending Reddit comments and posts</p>'+group(current):'<p>No current submissions pending.</p>')+
+    (review.length?'<details class="more"><summary>Check status ('+total(review)+')</summary><p>Older assignments and review requests to verify before acting.</p>'+group(review)+'</details>':'');
+}
 function changeDay(){
+  renderQueues(entry());
   progress={};ready=false;collapsed.clear();$('search').value='';
   const e=entry();
   for(const filter of [account,owner]){
@@ -154,7 +180,7 @@ const links=[...document.querySelectorAll('.top nav a')];
 function currentSection(){
   const nearEnd=window.scrollY+innerHeight>=document.documentElement.scrollHeight-8;
   const section=nearEnd||$('sources').getBoundingClientRect().top<innerHeight/2?'#sources':
-    $('team').getBoundingClientRect().top<innerHeight/3?'#team':'#priorities';
+    $('team').getBoundingClientRect().top<innerHeight/3?'#team':$('queues').getBoundingClientRect().top<innerHeight/3?'#queues':'#priorities';
   for(const link of links){
     if(link.hash===section)link.setAttribute('aria-current','location');
     else link.removeAttribute('aria-current');
