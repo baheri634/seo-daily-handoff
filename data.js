@@ -33,6 +33,14 @@ const handoffs = [{
       "source": "Bobby\u2019s note \u00b7 16 Dec"
     },
     {
+      "id": "greenpark-blog-followup",
+      "account": "Greenpark",
+      "owner": "Sherebanu Abedanwala",
+      "title": "Follow up with Bobby on Greenpark blog uploads",
+      "detail": "Check with Bobby whether the developer has uploaded the SEO-optimised blogs and flag any posts still pending.",
+      "source": "Bobby\u2019s note \u00b7 16 Dec"
+    },
+    {
       "id": "solitaire-scope",
       "account": "Keemti",
       "owner": "Akanksha Gupta",
