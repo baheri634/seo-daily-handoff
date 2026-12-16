@@ -49,6 +49,7 @@ function card(t,hub=false){
   </article>`;
 }
 function render(){
+  refreshQueues();
   const focus=entry().tasks.filter(t=>t.priority).map(t=>({...t,done:progress[t.id]===true}));
   $('pcount').textContent=ready&&focus.length?focus.filter(t=>t.done).length+' of '+focus.length+' done':'';
   $('hub').innerHTML=focus.map(t=>card(t,true)).join('')||'<p>No priorities selected for this day.</p>';
@@ -88,33 +89,69 @@ $('people').onclick=e=>{
   const link=e.target.closest('a');
   if(link)document.querySelector(link.hash).open=true;
 };
-function renderQueues(e){
-  const {followUps,submissions}=e;
-  $('reviewed').textContent=e.reviewed?'Checked '+e.reviewed:'';
-  const list=(items,make,limit=3)=>items.slice(0,limit).map(make).join('')+
-    (items.length>limit?'<details class="more"><summary>Show '+(items.length-limit)+' more</summary>'+items.slice(limit).map(make).join('')+'</details>':'');
-  $('mailCount').textContent=followUps?.length??'';
-  $('mailItems').innerHTML=!followUps?'<p>Email review unavailable for this day.</p>':
-    !followUps.length?'<p>No overdue replies found.</p>':
-    '<p>Waiting more than one working day</p>'+list(followUps,t=>
-    `<article><div class="meta"><strong>${esc(t.owner)}</strong><time>${format(t.date)}</time></div>
+const dialog=$('queueDialog');
+const queues=[
+  {key:'followUps',button:$('emailQueue'),badge:$('mailCount')},
+  {key:'submissions',button:$('redditQueue'),badge:$('redditCount')}
+];
+function queueRow(t){
+  const text=t.subject?
+    `<div class="meta"><strong>${esc(t.owner)}</strong><time class="tag soon" datetime="${esc(t.date)}"></time></div>
     <h3>${esc(t.subject)}</h3><p>${esc(t.summary)}</p>
-    ${t.tagged?'<span class="tag soon">Awaiting reply from '+esc(t.tagged)+'</span>':''}</article>`);
-  const current=(submissions||[]).filter(t=>!t.check);
-  const review=(submissions||[]).filter(t=>t.check);
-  const total=rows=>rows.reduce((sum,t)=>sum+t.count,0);
-  const group=rows=>[...new Set(rows.map(t=>t.owner))].map(owner=>{
-    const own=rows.filter(t=>t.owner===owner);
-    return `<article><div class="meta"><strong>${esc(owner)}</strong><b>${total(own)}</b></div>
-    <div class="meta">${own.map(t=>'<span class="tag">'+esc(t.tag)+' &times; '+t.count+'</span>').join('')}</div></article>`;
-  }).join('');
-  $('redditCount').textContent=submissions?total(current):'';
-  $('redditItems').innerHTML=!submissions?'<p>Tracker review unavailable for this day.</p>':
-    (current.length?'<p>Pending Reddit comments and posts</p>'+group(current):'<p>No current submissions pending.</p>')+
-    (review.length?'<details class="more"><summary>Check status ('+total(review)+')</summary><p>Older assignments and review requests to verify before acting.</p>'+group(review)+'</details>':'');
+    ${t.tagged?'<span class="tag">Awaiting reply from '+esc(t.tagged)+'</span>':''}`:
+    `<strong>${esc(t.tag)}</strong><p>${esc(t.ref)}</p>`;
+  return `<label class="queueRow"><input type="checkbox" data-id="${esc(t.id)}"><span>${text}</span></label>`;
 }
+function byOwner(rows){
+  return [...new Set(rows.map(t=>t.owner))].map(name=>
+    '<h3 class="queueOwner">'+esc(name)+'</h3>'+rows.filter(t=>t.owner===name).map(queueRow).join('')
+  ).join('');
+}
+function refreshQueues(){
+  for(const {key,button,badge} of queues){
+    const rows=entry()[key];
+    const open=rows?.filter(t=>!t.check&&!progress[t.id]).length;
+    badge.textContent=rows&&ready?open:'\u2013';
+    badge.classList.toggle('quiet',!open||!ready);
+    button.setAttribute('aria-label',button.title+(rows&&ready?', '+open+' open':''));
+    if(!dialog.open||dialog.dataset.key!==key)continue;
+    $('queueStatus').textContent=rows&&ready?open+' open \u00b7 '+rows.filter(t=>!t.check&&progress[t.id]).length+' done':'';
+    $('queueFoot').textContent=(entry().reviewed?'Checked '+entry().reviewed+' \u00b7 ':'')+$('sync').textContent.split(' | ')[0];
+    if($('verifyCount'))$('verifyCount').textContent=rows.filter(t=>t.check&&!progress[t.id]).length;
+  }
+  if(!dialog.open)return;
+  for(const box of dialog.querySelectorAll('input')){
+    box.checked=!!progress[box.dataset.id];
+    box.disabled=!editable||!Object.hasOwn(progress,box.dataset.id);
+    box.closest('label').classList.toggle('resolved',box.checked);
+  }
+  for(const time of dialog.querySelectorAll('time')){
+    const age=(Date.parse(today())-Date.parse(time.dateTime))/86400000;
+    time.textContent=(age===0?'Sent today':age===1?'Sent 1 day ago':age>1?'Sent '+age+' days ago':'Sent')+' \u00b7 '+format(time.dateTime);
+  }
+}
+for(const {button,key} of queues)button.onclick=()=>{
+  const rows=entry()[key], body=$('queueBody');
+  dialog.dataset.key=key;
+  $('queueTitle').textContent=button.title;
+  if(!rows)body.textContent='No review available for this day.';
+  else if(key==='followUps')body.innerHTML=rows.map(queueRow).join('')||'No overdue replies.';
+  else{
+    const checks=rows.filter(t=>t.check);
+    body.innerHTML=(byOwner(rows.filter(t=>!t.check))||'No current submissions pending.')+
+      (checks.length?'<details><summary>Check status (<span id="verifyCount"></span>)</summary><p>Verify these older items before acting. They are excluded from the badge.</p>'+byOwner(checks)+'</details>':'');
+  }
+  dialog.showModal();
+  body.scrollTop=0;
+  refreshQueues();
+};
+$('closeQueue').onclick=()=>dialog.close();
+dialog.onclick=e=>{
+  const b=dialog.getBoundingClientRect();
+  if(e.target===dialog&&(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom))dialog.close();
+};
 function changeDay(){
-  renderQueues(entry());
+  if(dialog.open)dialog.close();
   progress={};ready=false;collapsed.clear();$('search').value='';
   const e=entry();
   for(const filter of [account,owner]){
@@ -180,7 +217,7 @@ const links=[...document.querySelectorAll('.top nav a')];
 function currentSection(){
   const nearEnd=window.scrollY+innerHeight>=document.documentElement.scrollHeight-8;
   const section=nearEnd||$('sources').getBoundingClientRect().top<innerHeight/2?'#sources':
-    $('team').getBoundingClientRect().top<innerHeight/3?'#team':$('queues').getBoundingClientRect().top<innerHeight/3?'#queues':'#priorities';
+    $('team').getBoundingClientRect().top<innerHeight/3?'#team':'#priorities';
   for(const link of links){
     if(link.hash===section)link.setAttribute('aria-current','location');
     else link.removeAttribute('aria-current');

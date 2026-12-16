@@ -11,6 +11,10 @@ const personal=document.getElementById('personal');
 let localMode=false;
 // Preserve the first release's device-only ticks by their original order, even after edits.
 const originalIds='solitaire jfm blog-check revenue sizing calendar valentine cannibalisation size-chart chatbot figma weekly-report queries cluster-pages b2b-launch'.split(' ');
+function currentRows(){
+  const e=handoffs.find(e=>e.date===day.value);
+  return [...e.tasks,...(e.followUps||[]),...(e.submissions||[])];
+}
 function localKey(t){
   const legacyIndex=day.value==='2026-12-16'?originalIds.indexOf(t.id):-1;
   return 'seo-handoff:'+day.value+':'+(legacyIndex>=0?legacyIndex:'id:'+t.id);
@@ -23,7 +27,7 @@ function update(){
   handover.parentElement.style.display=localMode?'none':'';
   personal.textContent=localMode?'View team progress':'My device checklist';
   if(localMode){
-    const rows=handoffs.find(e=>e.date===day.value).tasks;
+    const rows=currentRows();
     const local=Object.fromEntries(rows.map(t=>[t.id,localStorage.getItem(localKey(t))==='true']));
     message.textContent='Personal checklist | These ticks stay on this device and are never shared.';
     window.board.set(local,true);
@@ -51,18 +55,19 @@ document.addEventListener('change',async e=>{
   const box=e.target;
   if(!box.matches('input[type="checkbox"][data-id]'))return;
   if(localMode){
-    const rows=handoffs.find(e=>e.date===day.value).tasks;
+    const rows=currentRows();
     const index=rows.findIndex(t=>t.id===box.dataset.id);
+    if(index<0)return;
     localStorage.setItem(localKey(rows[index]),String(box.checked));
     update();
     return;
   }
-  if(!connected||pending)return;
+  if(!connected||pending){update();return;}
   const date=day.value;
   try{
     await setDoc(doc(db,'days',date,'status',box.dataset.id),{done:box.checked,updatedAt:serverTimestamp()});
   }catch{
-    if(day.value===date){update();message.textContent='Change not saved. Refresh and try again.'}
+    if(day.value===date){update();message.textContent='Change not saved. Refresh and try again.';document.getElementById('queueStatus').textContent=message.textContent}
   }
 });
 
