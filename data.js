@@ -1,4 +1,16 @@
 const handoffs = [{
+  date: '2026-12-17', captured: '16 December 2026',
+  meetings: [],
+  tasks: [
+    {id:'keemti-aeo-geo', account:'Keemti', owner:'Abhishek Sharma', priority:true, title:'Discuss AEO and GEO performance before the call', detail:'Discuss Keemti AEO and GEO performance data with Bobby before the client call.', source:'Bobby?s note ? 16 Dec'},
+    {id:'jfm', account:'All accounts', owner:'SEO team', priority:true, multiDay:true, title:'Update January?March content requirements', detail:'Update all January, February and March 2027 content requirements in the content tracker.', source:'Bobby?s note ? 16 Dec ? January tracker', link:'https://docs.google.com/spreadsheets/d/1xhc37SSezl2exEMEzROaIn_duLkgRcPlN7G1sTzqBiU/edit#gid=1022094723'},
+    {id:'sizing', account:'Meera Plus Size', owner:'Sanchi Jain', priority:true, title:'Prepare a custom-sizing keyword recommendation', detail:'Analyse search volume, relevance and intent and share a one- or two-page deck recommending content placement, including for relevant low-volume terms. Limit the work to 30 minutes.', source:'Bobby?s note ? 16 Dec'},
+    {id:'solitaire-scope', account:'Keemti', owner:'Akanksha Gupta', title:'Clarify Solitaire landing-page scope', detail:'Ask Yash Wadhwani whether the Solitaire campaign landing pages are within Baheri?s scope and whether the team should take them on.', source:'Bobby?s note ? 16 Dec'},
+    {id:'b2b-launch', account:'Ecotorie', owner:'Mansi', due:'2026-12-18', title:'Review B2B page and confirm header placement', detail:'Review Dhruvi?s updated B2B landing page, then email Shaaz a preview or screenshot showing the B2B button in the header and confirm placement.', source:'Bobby?s note ? 16 Dec'},
+    {id:'rfc-tracking', account:'RFC', owner:'Kratika Jharbade', title:'Verify RFC tracking and Microsoft Clarity', detail:'Test the tracking fix, confirm expected events reach their destinations and verify that Microsoft Clarity records a new session. Report any gaps.', source:'Bobby?s owner correction ? 16 Dec'}
+  ]
+},
+{
   date: '2026-12-16', captured: '15 December 2026',
   reviewed: '16 Dec, 5:25 PM IST',
   followUps: [
