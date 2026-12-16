@@ -10,7 +10,7 @@ const handoffs = [{
       "priority": true,
       "title": "Discuss AEO and GEO performance before the call",
       "detail": "Discuss Keemti AEO and GEO performance data with Bobby before the client call.",
-      "source": "Bobby’s note · 16 Dec"
+      "source": "Bobby\u2019s note \u00b7 16 Dec"
     },
     {
       "id": "jfm",
@@ -18,9 +18,9 @@ const handoffs = [{
       "owner": "SEO team",
       "priority": true,
       "multiDay": true,
-      "title": "Update January–March content requirements",
+      "title": "Update January\u2013March content requirements",
       "detail": "Update all January, February and March 2027 content requirements in the content tracker.",
-      "source": "Bobby’s note · 16 Dec · January tracker",
+      "source": "Bobby\u2019s note \u00b7 16 Dec \u00b7 January tracker",
       "link": "https://docs.google.com/spreadsheets/d/1xhc37SSezl2exEMEzROaIn_duLkgRcPlN7G1sTzqBiU/edit#gid=1022094723"
     },
     {
@@ -30,15 +30,15 @@ const handoffs = [{
       "priority": true,
       "title": "Prepare a custom-sizing keyword recommendation",
       "detail": "Analyse search volume, relevance and intent and share a one- or two-page deck recommending content placement, including for relevant low-volume terms. Limit the work to 30 minutes.",
-      "source": "Bobby’s note · 16 Dec"
+      "source": "Bobby\u2019s note \u00b7 16 Dec"
     },
     {
       "id": "solitaire-scope",
       "account": "Keemti",
       "owner": "Akanksha Gupta",
       "title": "Clarify Solitaire landing-page scope",
-      "detail": "Ask Yash Wadhwani whether the Solitaire campaign landing pages are within Baheri’s scope and whether the team should take them on.",
-      "source": "Bobby’s note · 16 Dec"
+      "detail": "Ask Yash Wadhwani whether the Solitaire campaign landing pages are within Baheri\u2019s scope and whether the team should take them on.",
+      "source": "Bobby\u2019s note \u00b7 16 Dec"
     },
     {
       "id": "b2b-launch",
@@ -46,8 +46,8 @@ const handoffs = [{
       "owner": "Mansi",
       "due": "2026-12-18",
       "title": "Review B2B page and confirm header placement",
-      "detail": "Review Dhruvi’s updated B2B landing page, then email Shaaz a preview or screenshot showing the B2B button in the header and confirm placement.",
-      "source": "Bobby’s note · 16 Dec"
+      "detail": "Review Dhruvi\u2019s updated B2B landing page, then email Shaaz a preview or screenshot showing the B2B button in the header and confirm placement.",
+      "source": "Bobby\u2019s note \u00b7 16 Dec"
     },
     {
       "id": "rfc-tracking",
@@ -55,15 +55,15 @@ const handoffs = [{
       "owner": "Kratika Jharbade",
       "title": "Verify RFC tracking and Microsoft Clarity",
       "detail": "Test the tracking fix, confirm expected events reach their destinations and verify that Microsoft Clarity records a new session. Report any gaps.",
-      "source": "Bobby’s owner correction · 16 Dec"
+      "source": "Bobby\u2019s owner correction \u00b7 16 Dec"
     },
     {
       "id": "calendar",
       "account": "Meera Plus Size",
       "owner": "Sanchi Jain",
-      "title": "Share January–March content calendar",
+      "title": "Share January\u2013March content calendar",
       "detail": "Share the quarterly calendar for client review.",
-      "source": "Open Slack checklist · 15 Dec",
+      "source": "Open Slack checklist \u00b7 15 Dec",
       "due": "2026-12-22"
     },
     {
@@ -71,9 +71,9 @@ const handoffs = [{
       "multiDay": true,
       "account": "Meera Plus Size",
       "owner": "Sanchi Jain",
-      "title": "Build Valentine’s keyword cluster and update pages",
+      "title": "Build Valentine\u2019s keyword cluster and update pages",
       "detail": "Prepare the cluster and update the relevant pages.",
-      "source": "Open Slack checklist · 15 Dec",
+      "source": "Open Slack checklist \u00b7 15 Dec",
       "due": "2026-12-31"
     },
     {
@@ -82,7 +82,7 @@ const handoffs = [{
       "owner": "Sanchi Jain",
       "title": "Close the size-chart page and share its preview",
       "detail": "Coordinate product tags and share the preview link.",
-      "source": "Open Slack checklist · 15 Dec",
+      "source": "Open Slack checklist \u00b7 15 Dec",
       "due": "2026-12-18"
     },
     {
@@ -91,7 +91,7 @@ const handoffs = [{
       "owner": "Bobby Mathew",
       "title": "Close the cannibalisation fix with Deepanshu",
       "detail": "Follow up once Deepanshu returns.",
-      "source": "Open Slack checklist · 15 Dec",
+      "source": "Open Slack checklist \u00b7 15 Dec",
       "due": "2026-12-22"
     },
     {
@@ -100,7 +100,7 @@ const handoffs = [{
       "owner": "Bobby Mathew",
       "title": "Track broader AI and traditional search queries",
       "detail": "Continue tracking broader queries.",
-      "source": "Open Slack checklist · 15 Dec",
+      "source": "Open Slack checklist \u00b7 15 Dec",
       "due": "2026-12-22"
     },
     {
@@ -110,7 +110,7 @@ const handoffs = [{
       "owner": "Mansi",
       "title": "Build the B2B cluster pages",
       "detail": "Build cluster pages around the hub and add the CRO elements from the strategy deck.",
-      "source": "Open Slack checklist · 15 Dec",
+      "source": "Open Slack checklist \u00b7 15 Dec",
       "due": "2026-12-31"
     },
     {
@@ -119,7 +119,7 @@ const handoffs = [{
       "owner": "Abhishek Sharma",
       "title": "Review GMC feed suggestions",
       "detail": "Review the Google Merchant Center feed suggestions and determine how to share them with the client.",
-      "source": "SEO team request · 16 Dec"
+      "source": "SEO team request \u00b7 16 Dec"
     },
     {
       "id": "mps-wedding-qa",
@@ -127,7 +127,7 @@ const handoffs = [{
       "owner": "Sanchi Jain",
       "title": "QA the two wedding-page uploads",
       "detail": "Check both wedding-page uploads and ensure existing sections are retained.",
-      "source": "SEO team request · 16 Dec"
+      "source": "SEO team request \u00b7 16 Dec"
     },
     {
       "id": "nilkamal-schema-related-search",
@@ -135,7 +135,7 @@ const handoffs = [{
       "owner": "Vinay",
       "title": "Implement schema and related-search metafield",
       "detail": "Implement the internally approved schema and dynamic related-search metafield, coordinated by Sanchi Jain. Check client approval before rollout.",
-      "source": "Development dependency · 16 Dec"
+      "source": "Development dependency \u00b7 16 Dec"
     },
     {
       "id": "ecotorie-content-publishing",
@@ -143,7 +143,7 @@ const handoffs = [{
       "owner": "Dhruvi",
       "title": "Publish three content pieces",
       "detail": "Publish the three content pieces with formatting and images, coordinated by Mansi.",
-      "source": "Development dependency · 16 Dec"
+      "source": "Development dependency \u00b7 16 Dec"
     }
   ],
   "reviewed": "16 Dec 2026: emails 7:12 PM IST (cutoff 7:00 PM); submissions 7:10 PM IST",
@@ -152,28 +152,28 @@ const handoffs = [{
       "id": "email-office-perfumes",
       "subject": "Product Selection for Office Perfumes Collection",
       "owner": "Akanksha Gupta",
-      "summary": "Requested product recommendations for the office perfumes collection.",
+      "summary": "Follow up: Requested product recommendations for the office perfumes collection.",
       "date": "2026-12-15"
     },
     {
       "id": "email-mpu-pages",
       "subject": "MPU Website Pages by Category",
       "owner": "Abhishek Sharma",
-      "summary": "Requested decisions on pages to hide from Google.",
+      "summary": "Follow up: Requested decisions on pages to hide from Google.",
       "date": "2026-12-15"
     },
     {
       "id": "email-website-blogs",
       "subject": "Re: Website Content - Blogs",
       "owner": "Abhishek Sharma",
-      "summary": "Requested feedback on three education blogs.",
+      "summary": "Follow up: Requested feedback on three education blogs.",
       "date": "2026-12-15"
     },
     {
       "id": "email-mpu-admissions",
       "subject": "Re: MPU Admissions 2027–2028: Strategy and Action Items",
       "owner": "Yash Wadhwani",
-      "summary": "Added Bobby and Abhishek to admissions planning.",
+      "summary": "Reply needed: Added Bobby and Abhishek to admissions planning.",
       "date": "2026-12-14",
       "tagged": "Bobby Mathew, Abhishek Sharma"
     },
@@ -181,14 +181,14 @@ const handoffs = [{
       "id": "email-keyword-review",
       "subject": "Keyword Cannibalisation Analysis – Winter, Wedding, Christmas & New Year Pages",
       "owner": "Sanchi Jain",
-      "summary": "Requested feedback on overlapping seasonal pages.",
+      "summary": "Follow up: Requested feedback on overlapping seasonal pages.",
       "date": "2026-12-11"
     },
     {
       "id": "email-neochem-topics",
       "subject": "Re: Blog Topics for Neochem",
       "owner": "Bobby Mathew",
-      "summary": "Added Akanksha to the December content approval request.",
+      "summary": "Reply needed: Added Akanksha to the December content approval request.",
       "date": "2026-12-10",
       "tagged": "Akanksha Gupta"
     },
@@ -196,35 +196,35 @@ const handoffs = [{
       "id": "email-mpu-analytics",
       "subject": "MPU GA4 – 3 Fixes Needed After 5 Dec Update (1 Urgent)",
       "owner": "Abhishek Sharma",
-      "summary": "Requested confirmation when analytics fixes are ready for testing.",
+      "summary": "Follow up: Requested confirmation when analytics fixes are ready for testing.",
       "date": "2026-12-07"
     },
     {
       "id": "email-camso-topics",
       "subject": "Re: Camso Construction - Pages + Blogs to Write",
       "owner": "Bobby Mathew",
-      "summary": "Requested validation of the proposed track-related content topics.",
+      "summary": "Follow up: Requested validation of the proposed track-related content topics.",
       "date": "2026-12-15"
     },
     {
       "id": "email-nilkamal-cro",
       "subject": "CRO Recommendations for Homepage and Product Pages – Nilkamal BubbleGUARD",
       "owner": "Sanchi Jain",
-      "summary": "Requested feedback on homepage and product page recommendations.",
+      "summary": "Follow up: Requested feedback on homepage and product page recommendations.",
       "date": "2026-12-15"
     },
     {
       "id": "email-meera-chatbot",
       "subject": "Meera Plus Size – Chatbot Updates",
       "owner": "Sanchi Jain",
-      "summary": "Requested a decision on the proposed chatbot configuration.",
+      "summary": "Follow up: Requested a decision on the proposed chatbot configuration.",
       "date": "2026-12-15"
     },
     {
       "id": "email-ecotorie-gift-pages",
       "subject": "Re: New Collection Pages Product Mapping + Gift Collection Page Suggestions",
       "owner": "Mansi Jain",
-      "summary": "Requested approval of gift collection pages and meta tags; client agreed to review.",
+      "summary": "Follow up: Requested approval of gift collection pages and meta tags; client agreed to review.",
       "date": "2026-12-10"
     }
   ],
