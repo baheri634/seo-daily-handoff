@@ -4,12 +4,6 @@ const handoffs = [{
   "reviewed": "17 Dec 2026: targeted email review 7:00 PM IST; submissions 7:07 PM IST (current tab ranges; some historical items not checked)",
   "previousTasks": [
     {
-      "id": "keemti-aeo-geo",
-      "account": "Keemti",
-      "owner": "Abhishek Sharma",
-      "title": "Discuss AEO and GEO performance before the call"
-    },
-    {
       "id": "rfc-tracking",
       "account": "RFC",
       "owner": "Kratika Jharbade",
@@ -97,12 +91,48 @@ const handoffs = [{
     }
   ],
   "followUps": [
-    {"id":"email-mpu-admissions","subject":"Re: MPU Admissions 2027–2028: Strategy and Action Items","owner":"Yash Wadhwani","summary":"Added Bobby and Abhishek to admissions planning.","date":"2026-12-14","tagged":"Bobby Mathew, Abhishek Sharma","check":true},
-    {"id":"email-neochem-topics","subject":"Re: Blog Topics for Neochem","owner":"Bobby Mathew","summary":"Added Akanksha to the December content approval request.","date":"2026-12-10","tagged":"Akanksha Gupta","check":true},
-    {"id":"email-mpu-analytics","subject":"MPU GA4 – 3 Fixes Needed After 5 Dec Update (1 Urgent)","owner":"Abhishek Sharma","summary":"Requested confirmation when analytics fixes are ready for testing.","date":"2026-12-07","check":true},
-    {"id":"email-camso-topics","subject":"Re: Camso Construction - Pages + Blogs to Write","owner":"Bobby Mathew","summary":"Requested validation of the proposed track-related content topics.","date":"2026-12-15","check":true},
-    {"id":"email-ecotorie-gift-pages","subject":"Re: New Collection Pages Product Mapping + Gift Collection Page Suggestions","owner":"Mansi Jain","summary":"Requested approval of gift collection pages and meta tags; client agreed to review.","date":"2026-12-10","check":true},
-
+    {
+      "id": "email-mpu-admissions",
+      "subject": "Re: MPU Admissions 2027–2028: Strategy and Action Items",
+      "owner": "Yash Wadhwani",
+      "summary": "Added Bobby and Abhishek to admissions planning.",
+      "date": "2026-12-14",
+      "tagged": "Bobby Mathew, Abhishek Sharma",
+      "check": true
+    },
+    {
+      "id": "email-neochem-topics",
+      "subject": "Re: Blog Topics for Neochem",
+      "owner": "Bobby Mathew",
+      "summary": "Added Akanksha to the December content approval request.",
+      "date": "2026-12-10",
+      "tagged": "Akanksha Gupta",
+      "check": true
+    },
+    {
+      "id": "email-mpu-analytics",
+      "subject": "MPU GA4 – 3 Fixes Needed After 5 Dec Update (1 Urgent)",
+      "owner": "Abhishek Sharma",
+      "summary": "Requested confirmation when analytics fixes are ready for testing.",
+      "date": "2026-12-07",
+      "check": true
+    },
+    {
+      "id": "email-camso-topics",
+      "subject": "Re: Camso Construction - Pages + Blogs to Write",
+      "owner": "Bobby Mathew",
+      "summary": "Requested validation of the proposed track-related content topics.",
+      "date": "2026-12-15",
+      "check": true
+    },
+    {
+      "id": "email-ecotorie-gift-pages",
+      "subject": "Re: New Collection Pages Product Mapping + Gift Collection Page Suggestions",
+      "owner": "Mansi Jain",
+      "summary": "Requested approval of gift collection pages and meta tags; client agreed to review.",
+      "date": "2026-12-10",
+      "check": true
+    },
     {
       "id": "email-office-perfumes",
       "subject": "Product Selection for Office Perfumes Collection",
@@ -293,22 +323,53 @@ const handoffs = [{
   ],
   "meetings": [
     {
-      "name": "MPU \u00b7 Weekly review",
+      "name": "MPU · Weekly review",
       "url": "https://fathom.video/calls/938120013",
-      "note": "17 Dec 2026 \u00b7 Draft minutes await confirmation."
+      "note": "17 Dec 2026 · Draft minutes await confirmation."
     },
     {
-      "name": "Keemti \u00b7 SEO weekly review",
+      "name": "Keemti · SEO weekly review",
       "url": "https://fathom.video/calls/938120008",
-      "note": "17 Dec 2026 \u00b7 Draft minutes await confirmation."
+      "note": "17 Dec 2026 · Draft minutes await confirmation."
     },
     {
-      "name": "Greenpark \u00b7 Weekly review",
+      "name": "Greenpark · Weekly review",
       "url": "https://fathom.video/calls/938120016",
-      "note": "17 Dec 2026 \u00b7 Draft minutes await confirmation."
+      "note": "17 Dec 2026 · Draft minutes await confirmation."
     }
   ],
   "tasks": [
+    {
+      "id": "jfm",
+      "account": "All accounts",
+      "owner": "SEO team",
+      "multiDay": true,
+      "title": "Check January–March content tracker updates",
+      "detail": "Update remaining January, February and March 2027 content requirements. One account confirmed its update; completion across all accounts is not yet confirmed. Original deadline: noon, 17 December.",
+      "source": "Bobby's priorities - 17 Dec - January tracker",
+      "link": "https://docs.google.com/spreadsheets/d/1xhc37SSezl2exEMEzROaIn_duLkgRcPlN7G1sTzqBiU/edit#gid=1022094723",
+      "due": "2026-12-17",
+      "priority": true
+    },
+    {
+      "id": "keemti-aeo-geo",
+      "account": "Keemti",
+      "owner": "Abhishek Sharma",
+      "title": "Close the Keemti AEO/GEO report",
+      "priority": true,
+      "detail": "Coordinate with Yash to close the AEO/GEO performance report, review feedback and confirm the next step for sharing. Completion and sharing are not yet confirmed.",
+      "source": "SEO priorities - 17 Dec",
+      "link": "https://baherimedia.slack.com/archives/C0BJ4NGRSG4/p1797501024044919"
+    },
+    {
+      "id": "sizing",
+      "account": "Meera Plus Size",
+      "owner": "Sanchi Jain",
+      "title": "Share the custom-sizing keyword research",
+      "detail": "Share the custom-sizing keyword research and recommendations with Meera Plus Size. Cover search volume, relevance, intent and content placement, including relevant low-volume terms; retain the 30-minute cap. Sharing is not yet confirmed.",
+      "source": "Bobby's priorities - 17 Dec",
+      "priority": true
+    },
     {
       "id": "keemti-pr-deck",
       "account": "Keemti",
@@ -319,30 +380,16 @@ const handoffs = [{
       ],
       "title": "Close the PR and backlink strategy deck",
       "detail": "Finalise the placement deck and publisher list for sharing on the existing thread. Confirm completion and coordinate the requested walkthrough.",
-      "source": "Client call \u00b7 17 Dec; shared deck",
-      "link": "https://www.canva.com/design/DAHd8ovPKdw/xc2BxEB7z-gcGx_7zKrPkw/edit",
-      "priority": true
-    },
-    {
-      "id": "jfm",
-      "account": "All accounts",
-      "owner": "SEO team",
-      "priority": true,
-      "multiDay": true,
-      "title": "Check January\u2013March content tracker updates",
-      "detail": "Update remaining January, February and March 2027 content requirements. One account confirmed its update; completion across all accounts is not yet confirmed. Original deadline: noon, 17 December.",
-      "source": "SEO priorities \u00b7 17 Dec",
-      "link": "https://docs.google.com/spreadsheets/d/1xhc37SSezl2exEMEzROaIn_duLkgRcPlN7G1sTzqBiU/edit#gid=1022094723",
-      "due": "2026-12-17"
+      "source": "Client call · 17 Dec; shared deck",
+      "link": "https://www.canva.com/design/DAHd8ovPKdw/xc2BxEB7z-gcGx_7zKrPkw/edit"
     },
     {
       "id": "keemti-deck-approval",
       "account": "Keemti",
       "owner": "Bobby Mathew",
-      "priority": true,
       "title": "Review the updated performance deck",
       "detail": "Review the current presentation and provide the requested approval.",
-      "source": "SEO priorities \u00b7 17 Dec"
+      "source": "SEO priorities · 17 Dec"
     },
     {
       "id": "keemti-store-review",
@@ -353,10 +400,9 @@ const handoffs = [{
         "Abhishek Sharma",
         "Yash Wadhwani"
       ],
-      "priority": true,
       "title": "Review the store-page design",
       "detail": "Review the store-page design shared for feedback.",
-      "source": "SEO team \u00b7 17 Dec"
+      "source": "SEO team · 17 Dec"
     },
     {
       "id": "mpu-law-page",
@@ -364,15 +410,15 @@ const handoffs = [{
       "owner": "SEO team",
       "title": "Back up and hide the law college page",
       "detail": "Back up the page and images before hiding the page. Meeting action is recorded in draft minutes.",
-      "source": "Client call \u00b7 17 Dec"
+      "source": "Client call · 17 Dec"
     },
     {
       "id": "keemti-front-topics",
       "account": "Keemti",
       "owner": "SEO team",
       "title": "Share quarterly front-end content topics",
-      "detail": "Prepare January\u2013March front-end topics and share them on the existing content thread. Meeting action is recorded in draft minutes.",
-      "source": "Client call \u00b7 17 Dec"
+      "detail": "Prepare January–March front-end topics and share them on the existing content thread. Meeting action is recorded in draft minutes.",
+      "source": "Client call · 17 Dec"
     },
     {
       "id": "keemti-pinterest",
@@ -380,7 +426,7 @@ const handoffs = [{
       "owner": "SEO team",
       "title": "Arrange the Pinterest strategy discussion",
       "detail": "Coordinate a separate discussion of the Pinterest strategy. Meeting action is recorded in draft minutes.",
-      "source": "Client call \u00b7 17 Dec"
+      "source": "Client call · 17 Dec"
     },
     {
       "id": "keemti-page-speed",
@@ -388,7 +434,7 @@ const handoffs = [{
       "owner": "Yash Wadhwani",
       "title": "Coordinate page-speed changes",
       "detail": "Coordinate with the other agency on taking the page-speed changes live. Meeting action is recorded in draft minutes.",
-      "source": "Client call \u00b7 17 Dec"
+      "source": "Client call · 17 Dec"
     },
     {
       "id": "keemti-store-content",
@@ -396,24 +442,16 @@ const handoffs = [{
       "owner": "SEO team",
       "title": "Confirm store-page content status",
       "detail": "Confirm whether the requested store-page content updates are in place. Meeting action is recorded in draft minutes.",
-      "source": "Client call \u00b7 17 Dec"
+      "source": "Client call · 17 Dec"
     },
     {
       "id": "b2b-launch",
       "account": "Ecotorie",
       "owner": "Mansi",
       "title": "Review B2B page and confirm header placement",
-      "detail": "Review Dhruvi\u2019s updated page, then email Shaaz a preview or screenshot of the B2B button in the header and confirm placement. Navigation name options were shared on 17 December.",
-      "source": "Bobby\u2019s note \u00b7 16 Dec; update \u00b7 17 Dec",
+      "detail": "Review Dhruvi’s updated page, then email Shaaz a preview or screenshot of the B2B button in the header and confirm placement. Navigation name options were shared on 17 December.",
+      "source": "Bobby’s note · 16 Dec; update · 17 Dec",
       "due": "2026-12-18"
-    },
-    {
-      "id": "sizing",
-      "account": "Meera Plus Size",
-      "owner": "Sanchi Jain",
-      "title": "Prepare a custom-sizing keyword recommendation",
-      "detail": "Analyse search volume, relevance and intent and share a one- or two-page deck recommending content placement, including relevant low-volume terms. Limit work to 30 minutes.",
-      "source": "Bobby\u2019s note \u00b7 16 Dec"
     },
     {
       "id": "greenpark-blog-followup",
@@ -421,7 +459,7 @@ const handoffs = [{
       "owner": "Sherebanu Abedanwala",
       "title": "Follow up with Bobby on Greenpark blog uploads",
       "detail": "Check with Bobby whether the developer uploaded the SEO-optimised blogs and flag any still pending.",
-      "source": "Bobby\u2019s note \u00b7 16 Dec"
+      "source": "Bobby’s note · 16 Dec"
     },
     {
       "id": "keemti-solitaire-plan-review",
@@ -429,7 +467,7 @@ const handoffs = [{
       "owner": "Bobby Mathew",
       "title": "Review the Solitaire plan",
       "detail": "Review the e-commerce and hyperlocal Solitaire work shared by Akanksha.",
-      "source": "SEO internal \u00b7 17 Dec",
+      "source": "SEO internal · 17 Dec",
       "link": "https://docs.google.com/spreadsheets/d/1HLpPlPGYQlGrOuSJVRc5A4It3AbFt5Qw/edit?gid=1799344629#gid=1799344629"
     },
     {
@@ -437,8 +475,8 @@ const handoffs = [{
       "account": "Keemti",
       "owner": "Bobby Mathew",
       "title": "Respond about the developer call",
-      "detail": "Respond to Akanksha\u2019s question about joining the call requested by Bharat with the developer team.",
-      "source": "SEO internal \u00b7 17 Dec",
+      "detail": "Respond to Akanksha’s question about joining the call requested by Bharat with the developer team.",
+      "source": "SEO internal · 17 Dec",
       "due": "2026-12-18"
     },
     {
@@ -447,7 +485,7 @@ const handoffs = [{
       "owner": "Yash Wadhwani",
       "title": "Check publisher contacts for the PR plan",
       "detail": "Check Zithara and available publisher contacts as discussed on the SEO weekly call.",
-      "source": "Client call \u00b7 17 Dec",
+      "source": "Client call · 17 Dec",
       "link": "https://fathom.video/calls/938120008?timestamp=1876"
     },
     {
@@ -456,7 +494,7 @@ const handoffs = [{
       "owner": "SEO team",
       "title": "Include product optimisation counts in the weekly report",
       "detail": "Include how many products have had titles and descriptions optimised, as requested on the weekly call.",
-      "source": "Client call \u00b7 17 Dec",
+      "source": "Client call · 17 Dec",
       "link": "https://fathom.video/calls/938120008?timestamp=2121"
     }
   ]
