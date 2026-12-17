@@ -114,8 +114,8 @@ const handoffs = [{
       "account": "Ecotorie",
       "owner": "Mansi",
       "title": "Review B2B page and confirm header placement",
-      "detail": "Review Dhruvi?s updated page, then email Shaaz a preview or screenshot of the B2B button in the header and confirm placement. Navigation name options were shared on 17 December.",
-      "source": "Bobby?s note ? 16 Dec; update ? 17 Dec",
+      "detail": "Review Dhruvi\u2019s updated page, then email Shaaz a preview or screenshot of the B2B button in the header and confirm placement. Navigation name options were shared on 17 December.",
+      "source": "Bobby\u2019s note \u00b7 16 Dec; update \u00b7 17 Dec",
       "due": "2026-12-18"
     },
     {
@@ -124,7 +124,7 @@ const handoffs = [{
       "owner": "Sanchi Jain",
       "title": "Prepare a custom-sizing keyword recommendation",
       "detail": "Analyse search volume, relevance and intent and share a one- or two-page deck recommending content placement, including relevant low-volume terms. Limit work to 30 minutes.",
-      "source": "Bobby?s note ? 16 Dec"
+      "source": "Bobby\u2019s note \u00b7 16 Dec"
     },
     {
       "id": "greenpark-blog-followup",
@@ -132,7 +132,7 @@ const handoffs = [{
       "owner": "Sherebanu Abedanwala",
       "title": "Follow up with Bobby on Greenpark blog uploads",
       "detail": "Check with Bobby whether the developer uploaded the SEO-optimised blogs and flag any still pending.",
-      "source": "Bobby?s note ? 16 Dec"
+      "source": "Bobby\u2019s note \u00b7 16 Dec"
     },
     {
       "id": "keemti-solitaire-plan-review",
@@ -140,7 +140,7 @@ const handoffs = [{
       "owner": "Bobby Mathew",
       "title": "Review the Solitaire plan",
       "detail": "Review the e-commerce and hyperlocal Solitaire work shared by Akanksha.",
-      "source": "SEO internal ? 17 Dec",
+      "source": "SEO internal \u00b7 17 Dec",
       "link": "https://docs.google.com/spreadsheets/d/1HLpPlPGYQlGrOuSJVRc5A4It3AbFt5Qw/edit?gid=1799344629#gid=1799344629"
     },
     {
@@ -148,8 +148,8 @@ const handoffs = [{
       "account": "Keemti",
       "owner": "Bobby Mathew",
       "title": "Respond about the developer call",
-      "detail": "Respond to Akanksha?s question about joining the call requested by Bharat with the developer team.",
-      "source": "SEO internal ? 17 Dec",
+      "detail": "Respond to Akanksha\u2019s question about joining the call requested by Bharat with the developer team.",
+      "source": "SEO internal \u00b7 17 Dec",
       "due": "2026-12-18"
     },
     {
@@ -158,7 +158,7 @@ const handoffs = [{
       "owner": "Yash Wadhwani",
       "title": "Check publisher contacts for the PR plan",
       "detail": "Check Zithara and available publisher contacts as discussed on the SEO weekly call.",
-      "source": "Client call ? 17 Dec",
+      "source": "Client call \u00b7 17 Dec",
       "link": "https://fathom.video/calls/938120008?timestamp=1876"
     },
     {
@@ -167,7 +167,7 @@ const handoffs = [{
       "owner": "SEO team",
       "title": "Include product optimisation counts in the weekly report",
       "detail": "Include how many products have had titles and descriptions optimised, as requested on the weekly call.",
-      "source": "Client call ? 17 Dec",
+      "source": "Client call \u00b7 17 Dec",
       "link": "https://fathom.video/calls/938120008?timestamp=2121"
     }
   ]
