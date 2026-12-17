@@ -5,6 +5,7 @@ const roles = new Map([
   ['Sherebanu Abedanwala','E2'],['Kratika Jharbade','E2'],
   ['SEO team','Shared work'],['Abhishek Sharma','H3 · Execution lead'],['Bobby Mathew','H2'],['Yash Wadhwani','H1']
 ]);
+const taskOwners = t => t.owners || [t.owner];
 const day = $('day'), owner = $('owner'), account = $('account'), tasks = $('tasks');
 const format = (date, options={day:'numeric',month:'short'}) => new Date(date+'T12:00:00Z').toLocaleDateString('en-IN',{...options,timeZone:'Asia/Kolkata'});
 const today = () => new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Kolkata'}).format(new Date());
@@ -41,7 +42,7 @@ function card(t,hub=false){
 
   const source = t.link ? '<a href="'+esc(t.link)+'" target="_blank" rel="noopener">'+esc(t.source)+' ↗</a>' : esc(t.source);
   return `<article class="card ${t.done?'done':''}">
-    <div class="meta">${accountLabel(t.account)}${hub?'<strong>'+esc(t.owner)+'</strong>':t.priority?'<span class="focusText">★ Top priority</span>':''}</div>
+    <div class="meta">${accountLabel(t.account)}${hub?'<strong>'+esc(taskOwners(t).join(' & '))+'</strong>':t.priority?'<span class="focusText">★ Top priority</span>':''}</div>
     <h3>${esc(t.title)}</h3><p>${esc(t.detail)}</p>
     <div class="meta timing">${deadline(t)}${t.multiDay&&!t.done?'<span class="tag effort">Est. over 1 day</span>':''}</div>
     <div class="sub">${artifact||source}</div>
@@ -55,13 +56,13 @@ function render(){
   $('hub').innerHTML=focus.map(t=>card(t,true)).join('')||'<p>No priorities selected for this day.</p>';
   const query=$('search').value.trim().toLowerCase();
   $('resetFilters').hidden=account.value==='all'&&owner.value==='all'&&!$('search').value;
-  const visible=entry().tasks.filter(t=>(account.value==='all'||t.account===account.value)&&(owner.value==='all'||owner.value===t.owner)&&[t.account,t.owner,t.title,t.detail].join(' ').toLowerCase().includes(query))
+  const visible=entry().tasks.filter(t=>(account.value==='all'||t.account===account.value)&&(owner.value==='all'||taskOwners(t).includes(owner.value))&&[t.account,...taskOwners(t),t.title,t.detail].join(' ').toLowerCase().includes(query))
     .map(t=>({...t,done:progress[t.id]===true}));
-  const owners=[...new Set([...roles.keys(),...visible.map(t=>t.owner)])].filter(name=>visible.some(t=>t.owner===name));
+  const owners=[...new Set([...roles.keys(),...visible.flatMap(taskOwners)])].filter(name=>(owner.value==='all'||owner.value===name)&&visible.some(t=>taskOwners(t).includes(name)));
   $('count').textContent=(ready?visible.filter(t=>t.done).length:'–')+' / '+visible.length+' done';
-  $('people').innerHTML=owners.map((name,i)=>`<a href="#group-${i}">${esc(name)} <b>${visible.filter(t=>t.owner===name&&!t.done).length}</b></a>`).join('');
+  $('people').innerHTML=owners.map((name,i)=>`<a href="#group-${i}">${esc(name)} <b>${visible.filter(t=>taskOwners(t).includes(name)&&!t.done).length}</b></a>`).join('');
   tasks.innerHTML=owners.map((name,i)=>{
-    const rows=visible.filter(t=>t.owner===name).sort((a,b)=>Number(a.done)-Number(b.done)||(a.due||day.value).localeCompare(b.due||day.value));
+    const rows=visible.filter(t=>taskOwners(t).includes(name)).sort((a,b)=>Number(a.done)-Number(b.done)||(a.due||day.value).localeCompare(b.due||day.value));
     const done=rows.filter(t=>t.done).length;
     return `<details class="person" id="group-${i}" data-name="${esc(name)}" ${collapsed.has(name)?'':'open'}>
       <summary><span class="avatar">${esc(name.split(' ').map(w=>w[0]).join('').slice(0,2))}</span>
@@ -156,14 +157,18 @@ function changeDay(){
   const e=entry();
   for(const filter of [account,owner]){
     filter.replaceChildren(new Option(filter===account?'All accounts':'Everyone','all'));
-    for(const value of [...new Set(e.tasks.map(t=>t[filter.id]))].sort()){
+    for(const value of [...new Set(e.tasks.flatMap(t=>filter===owner?taskOwners(t):[t.account]))].sort()){
       const label=filter===account&&value==='All accounts'?'Cross-account work':value;
       filter.add(new Option(label,value));
     }
   }
   $('date').textContent=format(e.date,{weekday:'long',day:'numeric',month:'long',year:'numeric'});
   $('captured').textContent='Notes captured '+e.captured;
-  $('meetings').innerHTML=e.meetings.map(m=>`<div class="meeting"><a href="${esc(m.url)}" target="_blank" rel="noopener">${esc(m.name)} ↗</a><p>${esc(m.note)}</p></div>`).join('');
+  const items=e.meetings||[];
+  const recordings=items.filter(m=>m.type==='recording'||/fathom\.video|granola\.ai/i.test(m.url));
+  const references=items.filter(m=>!recordings.includes(m));
+  const meetingLinks=rows=>rows.map(m=>`<div class="meeting"><a href="${esc(m.url)}" target="_blank" rel="noopener noreferrer">${esc(m.name)} ↗</a><p>${esc(m.note||'')}</p></div>`).join('');
+  $('meetings').innerHTML='<section class="recordings"><h3>Client call recordings</h3>'+ (recordings.length?meetingLinks(recordings):'<p>No recordings available for this day.</p>')+'</section>'+(references.length?'<section><h3>Other resources</h3>'+meetingLinks(references)+'</section>':'');
   render();
   window.dispatchEvent(new Event('handoff-day'));
 }

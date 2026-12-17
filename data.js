@@ -1,8 +1,9 @@
 const handoffs = [{
   "date": "2026-12-17",
   "captured": "16 December 2026",
-  "meetings": [],
+  "meetings": [{"name": "Keemti PR and backlink strategy", "url": "https://fathom.video/calls/939082637", "note": "Client discussion with Anvesha and Twain \u00b7 16 Dec 2026"}, {"name": "Keemti E-commerce weekly call", "url": "https://fathom.video/calls/936414246", "note": "Weekly performance review \u00b7 16 Dec 2026"}, {"name": "CEAT and CAMSO weekly call", "url": "https://fathom.video/calls/936414240", "note": "Weekly review \u00b7 16 Dec 2026"}],
   "tasks": [
+    {"id": "keemti-pr-deck", "account": "Keemti", "owner": "Abhishek Sharma", "owners": ["Abhishek Sharma", "Akanksha Gupta"], "priority": true, "due": "2026-12-17", "title": "Close the PR and backlink strategy deck", "detail": "Discuss the deck and its structure using the conversation with Anvesha and Twain, finalise it, then send it on the existing email thread.", "source": "Open Canva deck", "link": "https://www.canva.com/design/DAHd8ovPKdw/xc2BxEB7z-gcGx_7zKrPkw/edit"},
     {
       "id": "keemti-aeo-geo",
       "account": "Keemti",

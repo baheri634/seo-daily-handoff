@@ -145,3 +145,6 @@ body:has(dialog[open]){overflow:hidden}
 #queueFoot{padding:12px 20px;font-size:13px;color:var(--sub);border-top:1px solid var(--border)}
 @media(max-width:850px){.brand small{display:none}}
 @media(max-width:560px){.syncbar{align-items:start;flex-direction:column}.launcher{width:38px;height:38px}.queueTop{padding:14px}#queueBody{padding:10px}.queueRow{padding:12px;gap:9px}}
+
+.recordings{margin:14px 0;padding:16px;border:1px solid var(--border);border-radius:16px;background:var(--tint)}
+.recordings h3{margin:0 0 10px}.sources h3{font-size:16px}
