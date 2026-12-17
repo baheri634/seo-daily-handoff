@@ -1,4 +1,119 @@
 const handoffs = [{
+  "date": "2026-12-18",
+  "captured": "17 December 2026",
+  "reviewed": "17 Dec 2026, 7:05 PM IST: email and submissions reviews incomplete",
+  "meetings": [
+    {
+      "name": "MPU ? Weekly review",
+      "url": "https://fathom.video/calls/938120013",
+      "note": "17 Dec 2026 ? Draft minutes await confirmation."
+    },
+    {
+      "name": "Keemti ? SEO weekly review",
+      "url": "https://fathom.video/calls/938120008",
+      "note": "17 Dec 2026 ? Draft minutes await confirmation."
+    },
+    {
+      "name": "Greenpark ? Weekly review",
+      "url": "https://fathom.video/calls/938120016",
+      "note": "17 Dec 2026 ? Draft minutes await confirmation."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "keemti-pr-deck",
+      "account": "Keemti",
+      "owner": "Abhishek Sharma",
+      "owners": [
+        "Abhishek Sharma",
+        "Akanksha Gupta"
+      ],
+      "title": "Close the PR and backlink strategy deck",
+      "detail": "Finalise the placement deck and publisher list for sharing on the existing thread. Confirm completion and coordinate the requested walkthrough.",
+      "source": "Client call ? 17 Dec; shared deck",
+      "link": "https://www.canva.com/design/DAHd8ovPKdw/xc2BxEB7z-gcGx_7zKrPkw/edit"
+    },
+    {
+      "id": "jfm",
+      "account": "All accounts",
+      "owner": "SEO team",
+      "priority": true,
+      "multiDay": true,
+      "title": "Check January?March content tracker updates",
+      "detail": "Check that each account has updated its quarterly content requirements; one account confirmed its update.",
+      "source": "SEO priorities ? 17 Dec",
+      "link": "https://docs.google.com/spreadsheets/d/1xhc37SSezl2exEMEzROaIn_duLkgRcPlN7G1sTzqBiU/edit#gid=1022094723"
+    },
+    {
+      "id": "keemti-deck-approval",
+      "account": "Keemti",
+      "owner": "Bobby Mathew",
+      "priority": true,
+      "title": "Review the updated performance deck",
+      "detail": "Review the current presentation and provide the requested approval.",
+      "source": "SEO priorities ? 17 Dec"
+    },
+    {
+      "id": "keemti-store-review",
+      "account": "Keemti",
+      "owner": "Bobby Mathew",
+      "owners": [
+        "Bobby Mathew",
+        "Abhishek Sharma",
+        "Yash Wadhwani"
+      ],
+      "priority": true,
+      "title": "Review the store-page design",
+      "detail": "Review the store-page design shared for feedback.",
+      "source": "SEO team ? 17 Dec"
+    },
+    {
+      "id": "mpu-law-page",
+      "account": "MPU",
+      "owner": "SEO team",
+      "title": "Back up and hide the law college page",
+      "detail": "Back up the page and images before hiding the page. Meeting action is recorded in draft minutes.",
+      "source": "Client call ? 17 Dec"
+    },
+    {
+      "id": "keemti-front-topics",
+      "account": "Keemti",
+      "owner": "SEO team",
+      "title": "Share quarterly front-end content topics",
+      "detail": "Prepare January?March front-end topics and share them on the existing content thread. Meeting action is recorded in draft minutes.",
+      "source": "Client call ? 17 Dec"
+    },
+    {
+      "id": "keemti-pinterest",
+      "account": "Keemti",
+      "owner": "Bobby Mathew",
+      "owners": [
+        "Bobby Mathew",
+        "Yash Wadhwani"
+      ],
+      "title": "Arrange the Pinterest strategy discussion",
+      "detail": "Coordinate a separate discussion of the Pinterest strategy. Meeting action is recorded in draft minutes.",
+      "source": "Client call ? 17 Dec"
+    },
+    {
+      "id": "keemti-page-speed",
+      "account": "Keemti",
+      "owner": "Yash Wadhwani",
+      "title": "Coordinate page-speed changes",
+      "detail": "Coordinate with the other agency on taking the page-speed changes live. Meeting action is recorded in draft minutes.",
+      "source": "Client call ? 17 Dec"
+    },
+    {
+      "id": "keemti-store-content",
+      "account": "Keemti",
+      "owner": "Abhishek Sharma",
+      "title": "Confirm store-page content status",
+      "detail": "Confirm whether the requested store-page content updates are in place. Meeting action is recorded in draft minutes.",
+      "source": "Client call ? 17 Dec"
+    }
+  ]
+},
+{
   "date": "2026-12-17",
   "captured": "16 December 2026",
   "meetings": [{"name": "Keemti PR and backlink strategy", "url": "https://fathom.video/calls/939082637", "note": "Client discussion with Anvesha and Twain \u00b7 16 Dec 2026"}, {"name": "Keemti E-commerce weekly call", "url": "https://fathom.video/calls/936414246", "note": "Weekly performance review \u00b7 16 Dec 2026"}, {"name": "CEAT and CAMSO weekly call", "url": "https://fathom.video/calls/936414240", "note": "Weekly review \u00b7 16 Dec 2026"}],
