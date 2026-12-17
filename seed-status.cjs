@@ -10,7 +10,7 @@ async function seed(){
   const token=require('node:child_process').execSync('gcloud auth application-default print-access-token',{encoding:'utf8'}).trim();
   const headers={Authorization:'Bearer '+token,'Content-Type':'application/json','x-goog-user-project':project};
   for(const entry of selected){
-    const ids=['handover',...[...entry.tasks,...(entry.followUps||[]),...(entry.submissions||[])].map(t=>t.id)];
+    const ids=['handover',...[...entry.tasks,...(entry.previousTasks||[]),...(entry.followUps||[]),...(entry.submissions||[])].map(t=>t.id)];
     if(!/^\d{4}-\d\d-\d\d$/.test(entry.date)||ids.some(id=>!id||!/^[a-z0-9-]{1,80}$/.test(id))||new Set(ids).size!==ids.length)throw Error('Invalid day or task IDs');
     const prefix=root+'/days/'+entry.date+'/status/';
     const writes=ids.map(id=>({update:{name:prefix+id,fields:{done:{booleanValue:false}}},currentDocument:{exists:false}}));

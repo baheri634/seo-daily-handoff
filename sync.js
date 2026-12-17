@@ -13,7 +13,7 @@ let localMode=false;
 const originalIds='solitaire jfm blog-check revenue sizing calendar valentine cannibalisation size-chart chatbot figma weekly-report queries cluster-pages b2b-launch'.split(' ');
 function currentRows(){
   const e=handoffs.find(e=>e.date===day.value);
-  return [...e.tasks,...(e.followUps||[]),...(e.submissions||[])];
+  return [...e.tasks,...(e.previousTasks||[]),...(e.followUps||[]),...(e.submissions||[])];
 }
 function localKey(t){
   const legacyIndex=day.value==='2026-12-16'?originalIds.indexOf(t.id):-1;

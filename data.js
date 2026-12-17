@@ -2,7 +2,107 @@ const handoffs = [{
   "date": "2026-12-18",
   "captured": "17 December 2026",
   "reviewed": "17 Dec 2026: targeted email review 7:00 PM IST; submissions 7:07 PM IST (current tab ranges; some historical items not checked)",
+  "previousTasks": [
+    {
+      "id": "keemti-aeo-geo",
+      "account": "Keemti",
+      "owner": "Abhishek Sharma",
+      "title": "Discuss AEO and GEO performance before the call"
+    },
+    {
+      "id": "rfc-tracking",
+      "account": "RFC",
+      "owner": "Kratika Jharbade",
+      "title": "Verify RFC tracking and Microsoft Clarity",
+      "link": "https://baherimedia.slack.com/archives/C09QWGHKZH8/p1797422529537169",
+      "source": "#seo-internal · 16 Dec"
+    },
+    {
+      "id": "calendar",
+      "account": "Meera Plus Size",
+      "owner": "Sanchi Jain",
+      "title": "Share January–March content calendar",
+      "due": "2026-12-22",
+      "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CTN9K537S",
+      "source": "Open Slack checklist · 15 Dec"
+    },
+    {
+      "id": "valentine",
+      "account": "Meera Plus Size",
+      "owner": "Sanchi Jain",
+      "title": "Build Valentine’s keyword cluster and update pages",
+      "due": "2026-12-31",
+      "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CTN9K537S",
+      "source": "Open Slack checklist · 15 Dec"
+    },
+    {
+      "id": "size-chart",
+      "account": "Meera Plus Size",
+      "owner": "Sanchi Jain",
+      "title": "Close the size-chart page and share its preview",
+      "due": "2026-12-18",
+      "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CTN9K537S",
+      "source": "Open Slack checklist · 15 Dec"
+    },
+    {
+      "id": "mps-wedding-qa",
+      "account": "Meera Plus Size",
+      "owner": "Sanchi Jain",
+      "title": "QA the two wedding-page uploads"
+    },
+    {
+      "id": "cannibalisation",
+      "account": "Meera Plus Size",
+      "owner": "Bobby Mathew",
+      "title": "Close the cannibalisation fix with Deepanshu",
+      "due": "2026-12-22",
+      "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CTN9K537S",
+      "source": "Open Slack checklist · 15 Dec"
+    },
+    {
+      "id": "queries",
+      "account": "Ecotorie",
+      "owner": "Bobby Mathew",
+      "title": "Track broader AI and traditional search queries",
+      "due": "2026-12-22",
+      "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CSK9L6PGB",
+      "source": "Open Slack checklist · 15 Dec"
+    },
+    {
+      "id": "cluster-pages",
+      "account": "Ecotorie",
+      "owner": "Mansi",
+      "title": "Build the B2B cluster pages",
+      "due": "2026-12-31",
+      "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CSK9L6PGB",
+      "source": "Open Slack checklist · 15 Dec"
+    },
+    {
+      "id": "keemti-gmc-feed",
+      "account": "Keemti",
+      "owner": "Abhishek Sharma",
+      "title": "Review GMC feed suggestions"
+    },
+    {
+      "id": "nilkamal-schema-related-search",
+      "account": "Nilkamal",
+      "owner": "Vinay",
+      "title": "Implement schema and related-search metafield"
+    },
+    {
+      "id": "ecotorie-content-publishing",
+      "account": "Ecotorie",
+      "owner": "Dhruvi",
+      "title": "Publish three content pieces"
+    }
+  ],
   "followUps": [
+    {"id":"email-mpu-admissions","subject":"Re: MPU Admissions 2027–2028: Strategy and Action Items","owner":"Yash Wadhwani","summary":"Added Bobby and Abhishek to admissions planning.","date":"2026-12-14","tagged":"Bobby Mathew, Abhishek Sharma","check":true},
+    {"id":"email-neochem-topics","subject":"Re: Blog Topics for Neochem","owner":"Bobby Mathew","summary":"Added Akanksha to the December content approval request.","date":"2026-12-10","tagged":"Akanksha Gupta","check":true},
+    {"id":"email-mpu-analytics","subject":"MPU GA4 – 3 Fixes Needed After 5 Dec Update (1 Urgent)","owner":"Abhishek Sharma","summary":"Requested confirmation when analytics fixes are ready for testing.","date":"2026-12-07","check":true},
+    {"id":"email-camso-topics","subject":"Re: Camso Construction - Pages + Blogs to Write","owner":"Bobby Mathew","summary":"Requested validation of the proposed track-related content topics.","date":"2026-12-15","check":true},
+    {"id":"email-ecotorie-gift-pages","subject":"Re: New Collection Pages Product Mapping + Gift Collection Page Suggestions","owner":"Mansi Jain","summary":"Requested approval of gift collection pages and meta tags; client agreed to review.","date":"2026-12-10","check":true},
+
     {
       "id": "email-office-perfumes",
       "subject": "Product Selection for Office Perfumes Collection",

@@ -51,6 +51,9 @@ function card(t,hub=false){
 }
 function render(){
   refreshQueues();
+  const previous=entry().previousTasks||[];
+  $('previous').hidden=!previous.length;
+  $('previousRows').innerHTML=previous.map(t=>`<div class="queueRow"><input type="checkbox" data-id="${esc(t.id)}" aria-label="Status verified — ${esc(t.title)}" ${progress[t.id]?'checked':''} ${editable&&ready&&Object.hasOwn(progress,t.id)?'':'disabled'}><span><strong>${esc(t.title)}</strong><p>${esc(t.owner)} · ${esc(t.account)} · ${t.due?'Prior due '+format(t.due):'No prior due date'}</p>${t.link?'<a href="'+esc(t.link)+'" target="_blank" rel="noopener noreferrer">'+esc(t.source)+' ↗</a>':''}</span></div>`).join('');
   const focus=entry().tasks.filter(t=>t.priority).map(t=>({...t,done:progress[t.id]===true}));
   $('pcount').textContent=ready&&focus.length?focus.filter(t=>t.done).length+' of '+focus.length+' done':'';
   $('hub').innerHTML=focus.map(t=>card(t,true)).join('')||'<p>No priorities selected for this day.</p>';
@@ -136,7 +139,11 @@ for(const {button,key} of queues)button.onclick=()=>{
   dialog.dataset.key=key;
   $('queueTitle').textContent=button.title;
   if(!rows)body.textContent='No review available for this day.';
-  else if(key==='followUps')body.innerHTML=rows.map(queueRow).join('')||'No overdue replies.';
+  else if(key==='followUps'){
+    const checks=rows.filter(t=>t.check);
+    body.innerHTML=(rows.filter(t=>!t.check).map(queueRow).join('')||'No overdue replies.')+
+      (checks.length?'<details><summary>Previously listed · verify status (<span id="verifyCount"></span>)</summary><p>Verify these older threads before acting. They are excluded from the badge.</p>'+checks.map(queueRow).join('')+'</details>':'');
+  }
   else{
     const checks=rows.filter(t=>t.check);
     body.innerHTML=(byOwner(rows.filter(t=>!t.check))||'No current submissions pending.')+
