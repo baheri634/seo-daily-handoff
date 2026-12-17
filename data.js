@@ -345,7 +345,7 @@ const handoffs = [{
       "owner": "SEO team",
       "multiDay": true,
       "title": "Check January–March content tracker updates",
-      "detail": "Update remaining January, February and March 2027 content requirements. One account confirmed its update; completion across all accounts is not yet confirmed. Original deadline: noon, 17 December.",
+      "detail": "Update remaining January, February and March 2027 content requirements. Create any missing client sheets and share their links in a Slack thread for Bobby to email clients. One account confirmed its update; completion across all accounts is not yet confirmed. Original deadline: noon, 17 December.",
       "source": "Bobby's priorities - 17 Dec - January tracker",
       "link": "https://docs.google.com/spreadsheets/d/1xhc37SSezl2exEMEzROaIn_duLkgRcPlN7G1sTzqBiU/edit#gid=1022094723",
       "due": "2026-12-17",
