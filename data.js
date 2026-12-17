@@ -1,7 +1,196 @@
 const handoffs = [{
   "date": "2026-12-18",
   "captured": "17 December 2026",
-  "reviewed": "17 Dec 2026, 7:05 PM IST: email and submissions reviews incomplete",
+  "reviewed": "17 Dec 2026: targeted email review 7:00 PM IST; submissions 7:07 PM IST (current tab ranges; some historical items not checked)",
+  "followUps": [
+    {
+      "id": "email-office-perfumes",
+      "subject": "Product Selection for Office Perfumes Collection",
+      "owner": "Akanksha Gupta",
+      "summary": "Follow up: Requested product recommendations for the office perfumes collection.",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "email-keyword-review",
+      "subject": "Keyword Cannibalisation Analysis – Winter, Wedding, Christmas & New Year Pages",
+      "owner": "Sanchi Jain",
+      "summary": "Follow up: Requested feedback on overlapping seasonal pages.",
+      "date": "2026-12-11"
+    },
+    {
+      "id": "email-nilkamal-cro",
+      "subject": "CRO Recommendations for Homepage and Product Pages – Nilkamal BubbleGUARD",
+      "owner": "Sanchi Jain",
+      "summary": "Follow up: Requested feedback on homepage and product page recommendations.",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "email-meera-chatbot",
+      "subject": "Meera Plus Size – Chatbot Updates",
+      "owner": "Sanchi Jain",
+      "summary": "Follow up: Requested a decision on the proposed chatbot configuration.",
+      "date": "2026-12-15"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "reddit-dec18-keemti-abhishek-6",
+      "owner": "Abhishek Sharma",
+      "tag": "Keemti · Comment",
+      "ref": "Dec’26 Keemti · Row 6"
+    },
+    {
+      "id": "reddit-dec18-unverified-keemti-7",
+      "owner": "Sanchi Jain",
+      "tag": "Keemti · Comment",
+      "ref": "Dec’26 Keemti · Row 7",
+      "check": true
+    },
+    {
+      "id": "reddit-dec18-unverified-keemti-12",
+      "owner": "Sherebanu Abedanwala",
+      "tag": "Keemti · Comment",
+      "ref": "Dec’26 Keemti · Row 12",
+      "check": true
+    },
+    {
+      "id": "reddit-dec18-unverified-keemti-13",
+      "owner": "Sanchi Jain",
+      "tag": "Keemti · Comment",
+      "ref": "Dec’26 Keemti · Row 13",
+      "check": true
+    },
+    {
+      "id": "reddit-dec18-unverified-keemti-15",
+      "owner": "Sanchi Jain",
+      "tag": "Keemti · Comment",
+      "ref": "Dec’26 Keemti · Row 15",
+      "check": true
+    },
+    {
+      "id": "reddit-dec18-warm-sanchi-5",
+      "owner": "Sanchi Jain",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 5"
+    },
+    {
+      "id": "reddit-dec18-warm-abhishek-6",
+      "owner": "Abhishek Sharma",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 6"
+    },
+    {
+      "id": "reddit-dec18-warm-abhishek-7",
+      "owner": "Abhishek Sharma",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 7"
+    },
+    {
+      "id": "reddit-dec18-unverified-warm-69",
+      "owner": "Sherebanu Abedanwala",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 69",
+      "check": true
+    },
+    {
+      "id": "reddit-dec18-unverified-warm-70",
+      "owner": "Sherebanu Abedanwala",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 70",
+      "check": true
+    },
+    {
+      "id": "reddit-dec18-unverified-warm-78",
+      "owner": "Sherebanu Abedanwala",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 78",
+      "check": true
+    },
+    {
+      "id": "reddit-dec18-unverified-warm-79",
+      "owner": "Sherebanu Abedanwala",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 79",
+      "check": true
+    },
+    {
+      "id": "reddit-dec18-unverified-warm-89",
+      "owner": "Anfal",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 89",
+      "check": true
+    },
+    {
+      "id": "reddit-dec18-unverified-warm-90",
+      "owner": "Anfal",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 90",
+      "check": true
+    },
+    {
+      "id": "reddit-dec18-unverified-warm-123",
+      "owner": "Kratika Jharbade",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 123",
+      "check": true
+    },
+    {
+      "id": "reddit-dec18-warm-shweta-147",
+      "owner": "Shweta",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 147",
+      "check": true
+    },
+    {
+      "id": "reddit-dec18-warm-shweta-148",
+      "owner": "Shweta",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 148",
+      "check": true
+    },
+    {
+      "id": "reddit-dec18-unverified-warm-151",
+      "owner": "Swati Lohia",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 151",
+      "check": true
+    },
+    {
+      "id": "review-gp-2",
+      "owner": "Bobby Mathew",
+      "tag": "Greenpark · Review",
+      "ref": "Greenpark · Row 2",
+      "check": true
+    },
+    {
+      "id": "review-gp-3",
+      "owner": "Bobby Mathew",
+      "tag": "Greenpark · Review",
+      "ref": "Greenpark · Row 3",
+      "check": true
+    },
+    {
+      "id": "review-gp-4",
+      "owner": "Bobby Mathew",
+      "tag": "Greenpark · Review",
+      "ref": "Greenpark · Row 4",
+      "check": true
+    },
+    {
+      "id": "review-gp-5",
+      "owner": "Bobby Mathew",
+      "tag": "Greenpark · Review",
+      "ref": "Greenpark · Row 5",
+      "check": true
+    },
+    {
+      "id": "review-gp-6",
+      "owner": "Bobby Mathew",
+      "tag": "Greenpark · Review",
+      "ref": "Greenpark · Row 6",
+      "check": true
+    }
+  ],
   "meetings": [
     {
       "name": "MPU \u00b7 Weekly review",
