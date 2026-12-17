@@ -4,19 +4,19 @@ const handoffs = [{
   "reviewed": "17 Dec 2026, 7:05 PM IST: email and submissions reviews incomplete",
   "meetings": [
     {
-      "name": "MPU ? Weekly review",
+      "name": "MPU \u00b7 Weekly review",
       "url": "https://fathom.video/calls/938120013",
-      "note": "17 Dec 2026 ? Draft minutes await confirmation."
+      "note": "17 Dec 2026 \u00b7 Draft minutes await confirmation."
     },
     {
-      "name": "Keemti ? SEO weekly review",
+      "name": "Keemti \u00b7 SEO weekly review",
       "url": "https://fathom.video/calls/938120008",
-      "note": "17 Dec 2026 ? Draft minutes await confirmation."
+      "note": "17 Dec 2026 \u00b7 Draft minutes await confirmation."
     },
     {
-      "name": "Greenpark ? Weekly review",
+      "name": "Greenpark \u00b7 Weekly review",
       "url": "https://fathom.video/calls/938120016",
-      "note": "17 Dec 2026 ? Draft minutes await confirmation."
+      "note": "17 Dec 2026 \u00b7 Draft minutes await confirmation."
     }
   ],
   "tasks": [
@@ -30,8 +30,9 @@ const handoffs = [{
       ],
       "title": "Close the PR and backlink strategy deck",
       "detail": "Finalise the placement deck and publisher list for sharing on the existing thread. Confirm completion and coordinate the requested walkthrough.",
-      "source": "Client call ? 17 Dec; shared deck",
-      "link": "https://www.canva.com/design/DAHd8ovPKdw/xc2BxEB7z-gcGx_7zKrPkw/edit"
+      "source": "Client call \u00b7 17 Dec; shared deck",
+      "link": "https://www.canva.com/design/DAHd8ovPKdw/xc2BxEB7z-gcGx_7zKrPkw/edit",
+      "priority": true
     },
     {
       "id": "jfm",
@@ -39,10 +40,11 @@ const handoffs = [{
       "owner": "SEO team",
       "priority": true,
       "multiDay": true,
-      "title": "Check January?March content tracker updates",
-      "detail": "Check that each account has updated its quarterly content requirements; one account confirmed its update.",
-      "source": "SEO priorities ? 17 Dec",
-      "link": "https://docs.google.com/spreadsheets/d/1xhc37SSezl2exEMEzROaIn_duLkgRcPlN7G1sTzqBiU/edit#gid=1022094723"
+      "title": "Check January\u2013March content tracker updates",
+      "detail": "Update remaining January, February and March 2027 content requirements. One account confirmed its update; completion across all accounts is not yet confirmed. Original deadline: noon, 17 December.",
+      "source": "SEO priorities \u00b7 17 Dec",
+      "link": "https://docs.google.com/spreadsheets/d/1xhc37SSezl2exEMEzROaIn_duLkgRcPlN7G1sTzqBiU/edit#gid=1022094723",
+      "due": "2026-12-17"
     },
     {
       "id": "keemti-deck-approval",
@@ -51,7 +53,7 @@ const handoffs = [{
       "priority": true,
       "title": "Review the updated performance deck",
       "detail": "Review the current presentation and provide the requested approval.",
-      "source": "SEO priorities ? 17 Dec"
+      "source": "SEO priorities \u00b7 17 Dec"
     },
     {
       "id": "keemti-store-review",
@@ -65,7 +67,7 @@ const handoffs = [{
       "priority": true,
       "title": "Review the store-page design",
       "detail": "Review the store-page design shared for feedback.",
-      "source": "SEO team ? 17 Dec"
+      "source": "SEO team \u00b7 17 Dec"
     },
     {
       "id": "mpu-law-page",
@@ -73,27 +75,23 @@ const handoffs = [{
       "owner": "SEO team",
       "title": "Back up and hide the law college page",
       "detail": "Back up the page and images before hiding the page. Meeting action is recorded in draft minutes.",
-      "source": "Client call ? 17 Dec"
+      "source": "Client call \u00b7 17 Dec"
     },
     {
       "id": "keemti-front-topics",
       "account": "Keemti",
       "owner": "SEO team",
       "title": "Share quarterly front-end content topics",
-      "detail": "Prepare January?March front-end topics and share them on the existing content thread. Meeting action is recorded in draft minutes.",
-      "source": "Client call ? 17 Dec"
+      "detail": "Prepare January\u2013March front-end topics and share them on the existing content thread. Meeting action is recorded in draft minutes.",
+      "source": "Client call \u00b7 17 Dec"
     },
     {
       "id": "keemti-pinterest",
       "account": "Keemti",
-      "owner": "Bobby Mathew",
-      "owners": [
-        "Bobby Mathew",
-        "Yash Wadhwani"
-      ],
+      "owner": "SEO team",
       "title": "Arrange the Pinterest strategy discussion",
       "detail": "Coordinate a separate discussion of the Pinterest strategy. Meeting action is recorded in draft minutes.",
-      "source": "Client call ? 17 Dec"
+      "source": "Client call \u00b7 17 Dec"
     },
     {
       "id": "keemti-page-speed",
@@ -101,15 +99,76 @@ const handoffs = [{
       "owner": "Yash Wadhwani",
       "title": "Coordinate page-speed changes",
       "detail": "Coordinate with the other agency on taking the page-speed changes live. Meeting action is recorded in draft minutes.",
-      "source": "Client call ? 17 Dec"
+      "source": "Client call \u00b7 17 Dec"
     },
     {
       "id": "keemti-store-content",
       "account": "Keemti",
-      "owner": "Abhishek Sharma",
+      "owner": "SEO team",
       "title": "Confirm store-page content status",
       "detail": "Confirm whether the requested store-page content updates are in place. Meeting action is recorded in draft minutes.",
-      "source": "Client call ? 17 Dec"
+      "source": "Client call \u00b7 17 Dec"
+    },
+    {
+      "id": "b2b-launch",
+      "account": "Ecotorie",
+      "owner": "Mansi",
+      "title": "Review B2B page and confirm header placement",
+      "detail": "Review Dhruvi?s updated page, then email Shaaz a preview or screenshot of the B2B button in the header and confirm placement. Navigation name options were shared on 17 December.",
+      "source": "Bobby?s note ? 16 Dec; update ? 17 Dec",
+      "due": "2026-12-18"
+    },
+    {
+      "id": "sizing",
+      "account": "Meera Plus Size",
+      "owner": "Sanchi Jain",
+      "title": "Prepare a custom-sizing keyword recommendation",
+      "detail": "Analyse search volume, relevance and intent and share a one- or two-page deck recommending content placement, including relevant low-volume terms. Limit work to 30 minutes.",
+      "source": "Bobby?s note ? 16 Dec"
+    },
+    {
+      "id": "greenpark-blog-followup",
+      "account": "Greenpark",
+      "owner": "Sherebanu Abedanwala",
+      "title": "Follow up with Bobby on Greenpark blog uploads",
+      "detail": "Check with Bobby whether the developer uploaded the SEO-optimised blogs and flag any still pending.",
+      "source": "Bobby?s note ? 16 Dec"
+    },
+    {
+      "id": "keemti-solitaire-plan-review",
+      "account": "Keemti",
+      "owner": "Bobby Mathew",
+      "title": "Review the Solitaire plan",
+      "detail": "Review the e-commerce and hyperlocal Solitaire work shared by Akanksha.",
+      "source": "SEO internal ? 17 Dec",
+      "link": "https://docs.google.com/spreadsheets/d/1HLpPlPGYQlGrOuSJVRc5A4It3AbFt5Qw/edit?gid=1799344629#gid=1799344629"
+    },
+    {
+      "id": "keemti-dev-call",
+      "account": "Keemti",
+      "owner": "Bobby Mathew",
+      "title": "Respond about the developer call",
+      "detail": "Respond to Akanksha?s question about joining the call requested by Bharat with the developer team.",
+      "source": "SEO internal ? 17 Dec",
+      "due": "2026-12-18"
+    },
+    {
+      "id": "keemti-publisher-contact",
+      "account": "Keemti",
+      "owner": "Yash Wadhwani",
+      "title": "Check publisher contacts for the PR plan",
+      "detail": "Check Zithara and available publisher contacts as discussed on the SEO weekly call.",
+      "source": "Client call ? 17 Dec",
+      "link": "https://fathom.video/calls/938120008?timestamp=1876"
+    },
+    {
+      "id": "keemti-product-report",
+      "account": "Keemti",
+      "owner": "SEO team",
+      "title": "Include product optimisation counts in the weekly report",
+      "detail": "Include how many products have had titles and descriptions optimised, as requested on the weekly call.",
+      "source": "Client call ? 17 Dec",
+      "link": "https://fathom.video/calls/938120008?timestamp=2121"
     }
   ]
 },
