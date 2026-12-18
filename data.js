@@ -96,7 +96,7 @@ const handoffs = [{
       "title": "Check January–March content tracker updates",
       "due": "2026-12-17",
       "link": "https://docs.google.com/spreadsheets/d/1xhc37SSezl2exEMEzROaIn_duLkgRcPlN7G1sTzqBiU/edit#gid=1022094723",
-      "source": "Bobby's priorities - 17 Dec - January tracker"
+      "source": "Handoff priorities - 17 Dec - January tracker"
     },
     {
       "id": "keemti-deck-approval",
@@ -446,7 +446,7 @@ const handoffs = [{
       "due": "2026-12-21",
       "title": "Complete and share the weekly reports",
       "detail": "Top priority for Monday. Finalise the weekly client reports, double-check them before sharing, and send them out.",
-      "source": "Bobby’s priorities · 18 Dec"
+      "source": "Handoff priorities · 18 Dec"
     },
     {
       "id": "mps-popup-proposal",
@@ -456,7 +456,7 @@ const handoffs = [{
       "due": "2026-12-21",
       "title": "Prepare the pop-up proposal",
       "detail": "Pull city-wise social engagement and Shopify order data, then prepare a pop-up proposal with a budget and city shortlist. In progress.",
-      "source": "Bobby’s priorities · 18 Dec",
+      "source": "Handoff priorities · 18 Dec",
       "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CTN9K537S"
     },
     {
@@ -467,7 +467,7 @@ const handoffs = [{
       "due": "2026-12-21",
       "title": "Review the redesign Figma files and share feedback",
       "detail": "Review the client’s redesign files and send feedback.",
-      "source": "Bobby’s priorities · 18 Dec",
+      "source": "Handoff priorities · 18 Dec",
       "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CTN9K537S"
     },
     {
@@ -478,7 +478,7 @@ const handoffs = [{
       "due": "2026-12-21",
       "title": "Finish the made-to-order and custom-made keyword check",
       "detail": "Complete the made-to-order and custom-made keyword intent check and share a short deck. Overdue; originally due 16 December. Custom-sizing research was still open on 18 December.",
-      "source": "Bobby’s priorities · 18 Dec",
+      "source": "Handoff priorities · 18 Dec",
       "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CTN9K537S"
     },
     {
@@ -489,7 +489,7 @@ const handoffs = [{
       "due": "2026-12-21",
       "title": "Share the B2B category page design with Shaaz for approval",
       "detail": "Send the B2B category page design to Shaaz and get his approval. The design preview was shared internally on 18 December.",
-      "source": "Bobby’s priorities · 18 Dec"
+      "source": "Handoff priorities · 18 Dec"
     },
     {
       "id": "keemti-landing-call",
@@ -502,7 +502,7 @@ const handoffs = [{
       "due": "2026-12-21",
       "title": "Schedule a call with Bharat and close the landing page discussion",
       "detail": "Arrange a call with the Keemti contact and close the open landing page discussion.",
-      "source": "Bobby’s priorities · 18 Dec"
+      "source": "Handoff priorities · 18 Dec"
     },
     {
       "id": "ecotorie-one-click-checkout",
@@ -945,7 +945,7 @@ const handoffs = [{
       "multiDay": true,
       "title": "Check January–March content tracker updates",
       "detail": "Update remaining January, February and March 2027 content requirements. Create any missing client sheets and share their links in a Slack thread for Bobby to email clients. One account confirmed its update; completion across all accounts is not yet confirmed. Original deadline: noon, 17 December.",
-      "source": "Bobby's priorities - 17 Dec - January tracker",
+      "source": "Handoff priorities - 17 Dec - January tracker",
       "link": "https://docs.google.com/spreadsheets/d/1xhc37SSezl2exEMEzROaIn_duLkgRcPlN7G1sTzqBiU/edit#gid=1022094723",
       "due": "2026-12-17",
       "priority": true
@@ -966,7 +966,7 @@ const handoffs = [{
       "owner": "Sanchi Jain",
       "title": "Share the custom-sizing keyword research",
       "detail": "Share the custom-sizing keyword research and recommendations with Meera Plus Size. Cover search volume, relevance, intent and content placement, including relevant low-volume terms; retain the 30-minute cap. Sharing is not yet confirmed.",
-      "source": "Bobby's priorities - 17 Dec",
+      "source": "Handoff priorities - 17 Dec",
       "priority": true
     },
     {
