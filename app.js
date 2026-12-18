@@ -41,11 +41,12 @@ function card(t,hub=false){
   const artifact=t.artifact?'<a class="artifact" href="'+esc(t.artifact)+'" target="_blank" rel="noopener noreferrer">Open Claude preview ↗</a>':'';
 
   const source = t.link ? '<a href="'+esc(t.link)+'" target="_blank" rel="noopener">'+esc(t.source)+' ↗</a>' : esc(t.source);
+  const extra=(t.links||[]).map(l=>'<a class="artifact" href="'+esc(l.url)+'" target="_blank" rel="noopener noreferrer">'+esc(l.label)+' ↗</a>').join(' · ');
   return `<article class="card ${t.done?'done':''}">
     <div class="meta">${accountLabel(t.account)}${hub?'<strong>'+esc(taskOwners(t).join(' & '))+'</strong>':t.priority?'<span class="focusText">★ Top priority</span>':''}</div>
     <h3>${esc(t.title)}</h3><p>${esc(t.detail)}</p>
     <div class="meta timing">${deadline(t)}${t.multiDay&&!t.done?'<span class="tag effort">Est. over 1 day</span>':''}</div>
-    <div class="sub">${artifact||source}</div>
+    <div class="sub">${artifact||source}${extra?(artifact||source?' · ':'')+extra:''}</div>
     <label class="check"><input type="checkbox" data-id="${esc(t.id)}" aria-label="Completed — ${esc(t.title)}" ${t.done?'checked':''} ${editable&&ready?'':'disabled'}>${!ready?'Status unavailable':t.done?'Done':editable?'Mark done':'Open'}</label>
   </article>`;
 }

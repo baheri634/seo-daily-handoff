@@ -468,7 +468,8 @@ const handoffs = [{
       "title": "Review the redesign Figma files and share feedback",
       "detail": "Review the client’s redesign files and send feedback.",
       "source": "Handoff priorities · 18 Dec",
-      "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CTN9K537S"
+      "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CTN9K537S",
+      "links": [{"label": "Canva design", "url": "https://www.canva.com/design/DAHeFihf7Vg/NnpuINIqYrqRWsOciN098g/edit"}]
     },
     {
       "id": "sizing",
