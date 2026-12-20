@@ -459,6 +459,16 @@ const handoffs = [{
       "source": "Handoff priorities · 20 Dec"
     },
     {
+      "id": "neochem-lead-sheet-email",
+      "account": "Neochem",
+      "owner": "Akanksha Gupta",
+      "priority": true,
+      "due": "2026-12-21",
+      "title": "Update the Neochem lead sheet and send the client email",
+      "detail": "Update the lead sheet, then send the client the update email.",
+      "source": "Handoff priorities · 21 Dec"
+    },
+    {
       "id": "mps-popup-proposal",
       "account": "Meera Plus Size",
       "owner": "Sanchi Jain",
