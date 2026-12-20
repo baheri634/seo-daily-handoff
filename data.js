@@ -449,6 +449,16 @@ const handoffs = [{
       "source": "Handoff priorities · 18 Dec"
     },
     {
+      "id": "keemti-weekly-dec-product-pages",
+      "account": "Keemti",
+      "owner": "SEO team",
+      "priority": true,
+      "due": "2026-12-21",
+      "title": "Add a December product-pages table to the Keemti weekly report",
+      "detail": "Part of Monday's weekly reports. The Keemti weekly report must include a table listing the product pages being optimised in December.",
+      "source": "Handoff priorities · 20 Dec"
+    },
+    {
       "id": "mps-popup-proposal",
       "account": "Meera Plus Size",
       "owner": "Sanchi Jain",
