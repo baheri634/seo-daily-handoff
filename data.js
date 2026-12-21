@@ -8,7 +8,6 @@ const handoffs = [{
       "account": "RFC",
       "owner": "Kratika Jharbade",
       "title": "Verify RFC tracking and Microsoft Clarity",
-      "link": "https://baherimedia.slack.com/archives/C09QWGHKZH8/p1797422529537169",
       "source": "#seo-internal · 16 Dec"
     },
     {
@@ -16,24 +15,6 @@ const handoffs = [{
       "account": "Meera Plus Size",
       "owner": "Sanchi Jain",
       "title": "QA the two wedding-page uploads"
-    },
-    {
-      "id": "cannibalisation",
-      "account": "Meera Plus Size",
-      "owner": "Bobby Mathew",
-      "title": "Close the cannibalisation fix with Deepanshu",
-      "due": "2026-12-22",
-      "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CTN9K537S",
-      "source": "Open Slack checklist · 15 Dec"
-    },
-    {
-      "id": "queries",
-      "account": "Ecotorie",
-      "owner": "Bobby Mathew",
-      "title": "Track broader AI and traditional search queries",
-      "due": "2026-12-22",
-      "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CSK9L6PGB",
-      "source": "Open Slack checklist · 15 Dec"
     },
     {
       "id": "cluster-pages",
@@ -68,7 +49,6 @@ const handoffs = [{
       "owner": "SEO team",
       "title": "Check January–March content tracker updates",
       "due": "2026-12-17",
-      "link": "https://docs.google.com/spreadsheets/d/1xhc37SSezl2exEMEzROaIn_duLkgRcPlN7G1sTzqBiU/edit#gid=1022094723",
       "source": "Handoff priorities - 17 Dec - January tracker"
     },
     {
@@ -118,7 +98,6 @@ const handoffs = [{
       "account": "Keemti",
       "owner": "Bobby Mathew",
       "title": "Review the Solitaire plan",
-      "link": "https://docs.google.com/spreadsheets/d/1HLpPlPGYQlGrOuSJVRc5A4It3AbFt5Qw/edit?gid=1799344629#gid=1799344629",
       "source": "SEO internal · 17 Dec"
     },
     {
@@ -147,6 +126,20 @@ const handoffs = [{
     }
   ],
   "followUps": [
+    {
+      "id": "email-meera-chatgpt",
+      "subject": "Re: Shopify Integration with ChatGPT Business Hub - Meera Plus Size",
+      "owner": "Sanchi Jain",
+      "summary": "Follow up: explanation of the integration sent; awaiting a reply.",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "email-nilkamal-jfm",
+      "subject": "Re: Nilkamal BubbleGUARD - Blogs Approval",
+      "owner": "Bobby Mathew",
+      "summary": "Follow up: January–March blog topics awaiting approval.",
+      "date": "2026-12-18"
+    },
     {
       "id": "email-keemti-tech",
       "subject": "Re: Technical Suggestions | Keemti",
@@ -264,9 +257,8 @@ const handoffs = [{
       "id": "email-nilkamal-monthly",
       "subject": "RE: Nilkamal Bubble Guard - Monthly Report (May'26)",
       "owner": "Bobby Mathew",
-      "summary": "Client asked for the Excel format. The related task was marked done; confirm it was sent.",
-      "date": "2026-12-18",
-      "check": true
+      "summary": "Reply needed: client asked for the Excel format.",
+      "date": "2026-12-18"
     },
     {
       "id": "email-mpu-admissions",
@@ -487,11 +479,6 @@ const handoffs = [{
       "url": "https://fathom.video/calls/938120013",
       "note": "17 Dec 2026 · Recording.",
       "type": "recording"
-    },
-    {
-      "name": "Master client minutes sheet",
-      "url": "https://docs.google.com/spreadsheets/d/1rIG68rpzjyzHrhxf09zyvvHvHQIYDLxQ9ME6U2ekoh4/edit#gid=161226",
-      "note": "Earlier Park Avenue, MPU and CEAT minutes. No shareable recording for the 21 Dec 360 weekly call, and none for the 18 Dec Keemti hyperlocal call."
     }
   ],
   "tasks": [
@@ -541,10 +528,9 @@ const handoffs = [{
       "id": "baheri-december-poa",
       "account": "Baheri Media",
       "owner": "Mansi",
-      "title": "Start the December plan of action for the Baheri Media site",
+      "title": "Carry out the Baheri Media December plan, technical audit first",
       "detail": "Work in this order: technical audit, competitor research, keyword research, then on-page SEO. CRO is not in scope for now.",
       "source": "#seo-dept-priorities · 21 Dec",
-      "priority": true,
       "multiDay": true
     },
     {
@@ -570,15 +556,7 @@ const handoffs = [{
       "account": "Meera Plus Size",
       "owner": "Sanchi Jain",
       "title": "Analyse the “triple XL dresses” page",
-      "detail": "Check the page in Microsoft Clarity, including whether its traffic is relevant, since it is not bringing add-to-carts or checkouts. Plan internal linking and FAQs.",
-      "source": "Meera Plus Size weekly call · 21 Dec"
-    },
-    {
-      "id": "mps-approvals-followup",
-      "account": "Meera Plus Size",
-      "owner": "Sanchi Jain",
-      "title": "Confirm every pending approval item has been re-sent",
-      "detail": "Chatbot, cannibalisation, content plan and new collection follow-ups went out on 21 Dec. Check nothing else is left to re-send.",
+      "detail": "Check the page in Microsoft Clarity, including whether its traffic is relevant, since it is not bringing add-to-carts or checkouts. Plan internal linking and FAQs. Share the findings with the client.",
       "source": "Meera Plus Size weekly call · 21 Dec"
     },
     {
@@ -688,8 +666,9 @@ const handoffs = [{
       "account": "Mookuthi",
       "owner": "SEO team",
       "title": "Confirm the call slot, popup and open audit items",
-      "detail": "Confirm the fortnightly call slot, get the client’s go-ahead on the popup and close the open audit items that need client confirmation.",
-      "source": "#seo-dept-priorities and #web-dev-internal · 21 Dec"
+      "detail": "The popup preview needs review and client approval. Also confirm the fortnightly call slot and close the open audit items that need client confirmation.",
+      "source": "#seo-dept-priorities and #web-dev-internal · 21 Dec",
+      "priority": true
     },
     {
       "id": "rfc-homepage-approval",
@@ -698,9 +677,55 @@ const handoffs = [{
       "title": "Get client approval for the homepage layout",
       "detail": "The homepage layout needs client approval before implementation.",
       "source": "#seo-dept-priorities · 21 Dec"
+    },
+    {
+      "id": "nilkamal-lead-feedback",
+      "account": "Nilkamal",
+      "owners": [
+        "Sanchi Jain",
+        "Bobby Mathew"
+      ],
+      "title": "Confirm and share the Nilkamal lead feedback",
+      "detail": "Sharing with the client is unconfirmed. Check, and if it has not gone, send the lead feedback with the overall leads analysis in Excel format.",
+      "source": "#seo-internal · 18 Dec"
+    },
+    {
+      "id": "jfm-approval-followups",
+      "account": "All accounts",
+      "owner": "SEO team",
+      "title": "Follow up on pending January–March approvals",
+      "detail": "Chase clients for approval of the January–March content already shared.",
+      "source": "#seo-internal morning minutes · 21 Dec"
+    },
+    {
+      "id": "ecotorie-b2b-nav",
+      "account": "Ecotorie",
+      "owner": "Mansi",
+      "title": "Get approval for the B2B header navigation change",
+      "detail": "Get client approval for the navigation change, then confirm B2B appears in the header.",
+      "source": "Client email · 18 Dec"
+    },
+    {
+      "id": "cannibalisation",
+      "account": "Meera Plus Size",
+      "owner": "Bobby Mathew",
+      "due": "2026-12-22",
+      "title": "Close the cannibalisation fix with Deepanshu",
+      "detail": "A follow-up on the analysis went to the client on 21 Dec. The fix is still open.",
+      "source": "Open Slack checklist · 15 Dec",
+      "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CTN9K537S"
+    },
+    {
+      "id": "queries",
+      "account": "Ecotorie",
+      "owner": "Bobby Mathew",
+      "due": "2026-12-22",
+      "title": "Track broader AI and traditional search queries",
+      "detail": "Keep tracking broader queries across AI and traditional search.",
+      "source": "Open Slack checklist · 15 Dec",
+      "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CSK9L6PGB"
     }
   ]
-
 }, {
   "date": "2026-12-21",
   "captured": "18 December 2026",
