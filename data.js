@@ -1,4 +1,897 @@
 const handoffs = [{
+  "date": "2026-12-23",
+  "captured": "22 December 2026",
+  "reviewed": "22 Dec 2026: Slack 7:00 PM IST; submissions 7:05 PM IST; email 7:10 PM IST (partial coverage; older items marked for status check)",
+  "previousTasks": [
+    {
+      "id": "rfc-tracking",
+      "account": "RFC",
+      "owner": "Kratika Jharbade",
+      "title": "Verify RFC tracking and Microsoft Clarity",
+      "source": "#seo-internal · 16 Dec"
+    },
+    {
+      "id": "mps-wedding-qa",
+      "account": "Meera Plus Size",
+      "owner": "Sanchi Jain",
+      "title": "QA the two wedding-page uploads"
+    },
+    {
+      "id": "cluster-pages",
+      "account": "Ecotorie",
+      "owner": "Mansi",
+      "title": "Build the B2B cluster pages",
+      "due": "2026-12-31",
+      "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CSK9L6PGB",
+      "source": "Open Slack checklist · 15 Dec"
+    },
+    {
+      "id": "keemti-gmc-feed",
+      "account": "Keemti",
+      "owner": "Abhishek Sharma",
+      "title": "Review GMC feed suggestions"
+    },
+    {
+      "id": "nilkamal-schema-related-search",
+      "account": "Nilkamal",
+      "owner": "Vinay",
+      "title": "Implement schema and related-search metafield"
+    },
+    {
+      "id": "ecotorie-content-publishing",
+      "account": "Ecotorie",
+      "owner": "Dhruvi",
+      "title": "Publish three content pieces"
+    },
+    {
+      "id": "jfm",
+      "account": "All accounts",
+      "owner": "SEO team",
+      "title": "Check January–March content tracker updates",
+      "due": "2026-12-17",
+      "link": "https://docs.google.com/spreadsheets/d/1xhc37SSezl2exEMEzROaIn_duLkgRcPlN7G1sTzqBiU/edit#gid=1022094723",
+      "source": "Handoff priorities - 17 Dec - January tracker"
+    },
+    {
+      "id": "keemti-deck-approval",
+      "account": "Keemti",
+      "owner": "Bobby Mathew",
+      "title": "Review the updated performance deck",
+      "source": "SEO priorities · 17 Dec"
+    },
+    {
+      "id": "mpu-law-page",
+      "account": "MPU",
+      "owner": "SEO team",
+      "title": "Back up and hide the law college page",
+      "source": "Client call · 17 Dec"
+    },
+    {
+      "id": "keemti-front-topics",
+      "account": "Keemti",
+      "owner": "SEO team",
+      "title": "Share quarterly front-end content topics",
+      "source": "Client call · 17 Dec"
+    },
+    {
+      "id": "keemti-pinterest",
+      "account": "Keemti",
+      "owner": "SEO team",
+      "title": "Arrange the Pinterest strategy discussion",
+      "source": "Client call · 17 Dec"
+    },
+    {
+      "id": "keemti-page-speed",
+      "account": "Keemti",
+      "owner": "Yash Wadhwani",
+      "title": "Coordinate page-speed changes",
+      "source": "Client call · 17 Dec"
+    },
+    {
+      "id": "greenpark-blog-followup",
+      "account": "Greenpark",
+      "owner": "Sherebanu Abedanwala",
+      "title": "Follow up with Bobby on Greenpark blog uploads",
+      "source": "Bobby’s note · 16 Dec"
+    },
+    {
+      "id": "keemti-solitaire-plan-review",
+      "account": "Keemti",
+      "owner": "Bobby Mathew",
+      "title": "Review the Solitaire plan",
+      "link": "https://docs.google.com/spreadsheets/d/1HLpPlPGYQlGrOuSJVRc5A4It3AbFt5Qw/edit?gid=1799344629#gid=1799344629",
+      "source": "SEO internal · 17 Dec"
+    },
+    {
+      "id": "keemti-dev-call",
+      "account": "Keemti",
+      "owner": "Bobby Mathew",
+      "title": "Respond about the developer call",
+      "due": "2026-12-18",
+      "source": "SEO internal · 17 Dec"
+    },
+    {
+      "id": "keemti-publisher-contact",
+      "account": "Keemti",
+      "owner": "Yash Wadhwani",
+      "title": "Check publisher contacts for the PR plan",
+      "link": "https://fathom.video/calls/938120008?timestamp=1876",
+      "source": "Client call · 17 Dec"
+    },
+    {
+      "id": "keemti-product-report",
+      "account": "Keemti",
+      "owner": "SEO team",
+      "title": "Include product optimisation counts in the weekly report",
+      "link": "https://fathom.video/calls/938120008?timestamp=2121",
+      "source": "Client call · 17 Dec"
+    }
+  ],
+  "followUps": [
+    {
+      "id": "email-meera-chatgpt",
+      "subject": "Re: Shopify Integration with ChatGPT Business Hub - Meera Plus Size",
+      "owner": "Sanchi Jain",
+      "summary": "Follow up: explanation of the integration sent; awaiting a reply.",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "email-nilkamal-jfm",
+      "subject": "Re: Nilkamal BubbleGUARD - Blogs Approval",
+      "owner": "Bobby Mathew",
+      "summary": "Follow up: January–March blog topics awaiting approval.",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "email-keemti-tech",
+      "subject": "Re: Technical Suggestions | Keemti",
+      "owner": "Akanksha Gupta",
+      "summary": "Reply needed: client asked for the changes to be rechecked once the theme is live.",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "email-keemti-popular-searches",
+      "subject": "Dynamic Popular Searches - Keemti",
+      "owner": "Akanksha Gupta",
+      "summary": "Follow up: review requested on the revised section.",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "email-keemti-chatgpt",
+      "subject": "ChatGPT Business Profile Setup for Shopify Store - Keemti",
+      "owner": "Akanksha Gupta",
+      "summary": "Follow up: setup request awaiting a reply.",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "email-pa-chatgpt",
+      "subject": "Re: ChatGPT Business Profile Setup for Shopify Store - Park Avenue Perfumes",
+      "owner": "Akanksha Gupta",
+      "summary": "Follow up: setup request awaiting a reply.",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "email-nilkamal-chatgpt",
+      "subject": "Shopify Integration with ChatGPT Business Hub - Nilkamal BubbleGuard",
+      "owner": "Sanchi Jain",
+      "summary": "Follow up: setup steps awaiting a reply.",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "email-ecotorie-chatgpt",
+      "subject": "Shopify ChatGPT Integration and Google Creator Profile: Setup Documents",
+      "owner": "Mansi Jain",
+      "summary": "Follow up: setup documents awaiting a reply.",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "email-pa-dec-blogs",
+      "subject": "Re: Blogs for December 2026 - Park Avenue Perfumes",
+      "owner": "Bobby Mathew",
+      "summary": "Follow up: priority approval requested for December content.",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "email-ceat-page-access",
+      "subject": "Re: SEO Tech Recommendations & Implementation Requirements",
+      "owner": "Bobby Mathew",
+      "summary": "Follow up: authorisation requested for page changes.",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "email-keemti-backlink",
+      "subject": "Re: Backlink Strategy Nov'26 Onwards | Keemti",
+      "owner": "Bobby Mathew",
+      "summary": "Follow up: feedback awaited on the paid publisher options.",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "email-ceat-placements",
+      "subject": "RE: FW: KHL - International construction - 2026 Oct - high level global eq market",
+      "owner": "Swati Lohia",
+      "summary": "Client asked for placement proposals and pricing; reply needed.",
+      "date": "2026-12-17",
+      "tagged": "Bobby Mathew"
+    },
+    {
+      "id": "email-pa-meta-tags",
+      "subject": "Meta Tags Review - Dec'26 | Park Avenue Perfumes",
+      "owner": "Akanksha Gupta",
+      "summary": "Follow up: December meta tags awaiting review.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "email-camso-blog-approvals",
+      "subject": "Re: Fw: CAMSO BLOGS APPROVALS",
+      "owner": "Bobby Mathew",
+      "summary": "Follow up: blog queries answered; approval still awaited.",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "email-camso-topics",
+      "subject": "Re: Camso Construction - Pages + Blogs to Write",
+      "owner": "Bobby Mathew",
+      "summary": "Requested validation of the proposed track-related content topics.",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "email-office-perfumes",
+      "subject": "Product Selection for Office Perfumes Collection",
+      "owner": "Akanksha Gupta",
+      "summary": "Follow up: Requested product recommendations for the office perfumes collection.",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "email-nilkamal-cro",
+      "subject": "CRO Recommendations for Homepage and Product Pages – Nilkamal BubbleGUARD",
+      "owner": "Sanchi Jain",
+      "summary": "Follow up: Requested feedback on homepage and product page recommendations.",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "email-keemti-gbp-audit",
+      "subject": "Keemti Jewels | Google Business Profile Audit (One-time)",
+      "owner": "Bobby Mathew",
+      "summary": "Follow up: store listing audit awaiting a response.",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "email-nilkamal-monthly",
+      "subject": "RE: Nilkamal Bubble Guard - Monthly Report (May'26)",
+      "owner": "Bobby Mathew",
+      "summary": "Reply needed: client asked for the Excel format.",
+      "date": "2026-12-18"
+    },
+    {
+      "id": "email-mpu-admissions",
+      "subject": "Re: MPU Admissions 2027–2028: Strategy and Action Items",
+      "owner": "Yash Wadhwani",
+      "summary": "Added Bobby and Abhishek to admissions planning.",
+      "date": "2026-12-14",
+      "tagged": "Bobby Mathew, Abhishek Sharma",
+      "check": true
+    },
+    {
+      "id": "email-ecotorie-gift-pages",
+      "subject": "Re: New Collection Pages Product Mapping + Gift Collection Page Suggestions",
+      "owner": "Mansi Jain",
+      "summary": "Requested approval of gift collection pages and meta tags; client agreed to review.",
+      "date": "2026-12-10",
+      "check": true
+    },
+    {
+      "id": "email-mpu-analytics",
+      "subject": "MPU GA4 – 3 Fixes Needed After 5 Dec Update (1 Urgent)",
+      "owner": "Abhishek Sharma",
+      "summary": "Requested confirmation when analytics fixes are ready for testing.",
+      "date": "2026-12-07",
+      "check": true
+    }
+  ],
+  "submissions": [
+    {
+      "id": "reddit-dec22-warm-2",
+      "owner": "Sanchi Jain",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 2"
+    },
+    {
+      "id": "reddit-dec22-warm-3",
+      "owner": "Sanchi Jain",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 3"
+    },
+    {
+      "id": "reddit-dec22-warm-4",
+      "owner": "Sherebanu Abedanwala",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 4"
+    },
+    {
+      "id": "reddit-dec22-warm-5",
+      "owner": "Sherebanu Abedanwala",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 5"
+    },
+    {
+      "id": "reddit-dec22-warm-6",
+      "owner": "Mansi",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 6"
+    },
+    {
+      "id": "reddit-dec22-warm-7",
+      "owner": "Mansi",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 7"
+    },
+    {
+      "id": "reddit-dec22-warm-8",
+      "owner": "Abhishek Sharma",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 8"
+    },
+    {
+      "id": "reddit-dec22-warm-9",
+      "owner": "Abhishek Sharma",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 9"
+    },
+    {
+      "id": "reddit-dec22-warm-10",
+      "owner": "Bobby Mathew",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 10"
+    },
+    {
+      "id": "reddit-dec22-warm-11",
+      "owner": "Bobby Mathew",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 11"
+    },
+    {
+      "id": "reddit-dec22-keemti-3",
+      "owner": "Bobby Mathew",
+      "tag": "Keemti · Comment",
+      "ref": "Dec’26 Keemti · Row 3"
+    },
+    {
+      "id": "reddit-dec22-keemti-4",
+      "owner": "Sherebanu Abedanwala",
+      "tag": "Keemti · Comment",
+      "ref": "Dec’26 Keemti · Row 4"
+    },
+    {
+      "id": "reddit-dec22-keemti-5",
+      "owner": "Sanchi Jain",
+      "tag": "Keemti · Comment",
+      "ref": "Dec’26 Keemti · Row 5"
+    },
+    {
+      "id": "reddit-dec22-keemti-6",
+      "owner": "Abhishek Sharma",
+      "tag": "Keemti · Comment",
+      "ref": "Dec’26 Keemti · Row 6"
+    },
+    {
+      "id": "reddit-dec22-keemti-7",
+      "owner": "Mansi",
+      "tag": "Keemti · Comment",
+      "ref": "Dec’26 Keemti · Row 7"
+    },
+    {
+      "id": "reddit-dec22-keemti-8",
+      "owner": "Sherebanu Abedanwala",
+      "tag": "Keemti · Comment",
+      "ref": "Dec’26 Keemti · Row 8 · older assignment",
+      "check": true
+    },
+    {
+      "id": "reddit-dec21-warm-69",
+      "owner": "Sherebanu Abedanwala",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 79",
+      "check": true
+    },
+    {
+      "id": "reddit-dec21-warm-70",
+      "owner": "Sherebanu Abedanwala",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 80",
+      "check": true
+    },
+    {
+      "id": "reddit-dec21-warm-78",
+      "owner": "Sherebanu Abedanwala",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 88",
+      "check": true
+    },
+    {
+      "id": "reddit-dec21-warm-79",
+      "owner": "Sherebanu Abedanwala",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 89",
+      "check": true
+    },
+    {
+      "id": "reddit-dec21-warm-89",
+      "owner": "Anfal",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 99",
+      "check": true
+    },
+    {
+      "id": "reddit-dec21-warm-90",
+      "owner": "Anfal",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 100",
+      "check": true
+    },
+    {
+      "id": "reddit-dec21-warm-123",
+      "owner": "Kratika Jharbade",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 133",
+      "check": true
+    },
+    {
+      "id": "reddit-dec21-warm-151",
+      "owner": "Swati Lohia",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 161",
+      "check": true
+    },
+    {
+      "id": "reddit-dec21-warm-94",
+      "owner": "Abhishek Sharma",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 104 · status conflict",
+      "check": true
+    },
+    {
+      "id": "reddit-dec21-warm-110",
+      "owner": "Bobby Mathew",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 120 · status conflict",
+      "check": true
+    },
+    {
+      "id": "reddit-dec21-tune-6",
+      "owner": "Mansi",
+      "tag": "Tune · Comment",
+      "ref": "Tune tab · Row 6",
+      "check": true
+    },
+    {
+      "id": "reddit-dec21-tune-7",
+      "owner": "Sanchi Jain",
+      "tag": "Tune · Comment",
+      "ref": "Tune tab · Row 7",
+      "check": true
+    },
+    {
+      "id": "review-gp-4",
+      "owner": "Bobby Mathew",
+      "tag": "Greenpark · Review",
+      "ref": "GP Reddit Strategy · Row 4",
+      "check": true
+    },
+    {
+      "id": "review-gp-5",
+      "owner": "Bobby Mathew",
+      "tag": "Greenpark · Review",
+      "ref": "GP Reddit Strategy · Row 5",
+      "check": true
+    },
+    {
+      "id": "review-gp-6",
+      "owner": "Bobby Mathew",
+      "tag": "Greenpark · Review",
+      "ref": "GP Reddit Strategy · Row 6",
+      "check": true
+    },
+    {
+      "id": "reddit-dec18-warm-shweta-147",
+      "owner": "Shweta",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 157",
+      "check": true
+    },
+    {
+      "id": "reddit-dec18-warm-shweta-148",
+      "owner": "Shweta",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 158",
+      "check": true
+    },
+    {
+      "id": "reddit-keemti-4",
+      "owner": "Sherebanu Abedanwala",
+      "tag": "Keemti · Comment",
+      "ref": "Keemti · Row 4",
+      "check": true
+    },
+    {
+      "id": "reddit-keemti-92",
+      "owner": "Shweta",
+      "tag": "Keemti · Comment",
+      "ref": "Keemti · Row 92",
+      "check": true
+    },
+    {
+      "id": "reddit-keemti-14",
+      "owner": "Swati Lohia",
+      "tag": "Keemti · Comment",
+      "ref": "Keemti · Row 14 · status conflict",
+      "check": true
+    }
+  ],
+  "meetings": [
+    {
+      "name": "360 Intelligence · Weekly call",
+      "url": "https://fathom.video/share/c4Ry1brSJRiwK9en5wC7jvyeLzeYRtUH",
+      "note": "21 Dec 2026 · Recording.",
+      "type": "recording"
+    },
+    {
+      "name": "Meera Plus Size · Weekly review",
+      "url": "https://fathom.video/calls/942850297",
+      "note": "21 Dec 2026 · Recording.",
+      "type": "recording"
+    },
+    {
+      "name": "Keemti · SEO weekly review",
+      "url": "https://fathom.video/calls/938120008",
+      "note": "17 Dec 2026 · Recording.",
+      "type": "recording"
+    },
+    {
+      "name": "Greenpark · Weekly review",
+      "url": "https://fathom.video/calls/938120016",
+      "note": "17 Dec 2026 · Recording.",
+      "type": "recording"
+    },
+    {
+      "name": "MPU · Weekly review",
+      "url": "https://fathom.video/calls/938120013",
+      "note": "17 Dec 2026 · Recording.",
+      "type": "recording"
+    },
+    {
+      "name": "Master client minutes sheet",
+      "url": "https://docs.google.com/spreadsheets/d/1rIG68rpzjyzHrhxf09zyvvHvHQIYDLxQ9ME6U2ekoh4/edit#gid=161226",
+      "note": "Earlier Park Avenue, MPU and CEAT minutes. No shareable recording for the 22 Dec Neochem weekly review call, nor for the 18 Dec Keemti hyperlocal call."
+    }
+  ],
+  "tasks": [
+    {
+      "id": "greenpark-internal-links",
+      "account": "Greenpark",
+      "owners": [
+        "Kratika Jharbade",
+        "Sanchi Jain"
+      ],
+      "due": "2026-12-22",
+      "priority": true,
+      "title": "Push the approved Greenpark blogs live and fix internal links",
+      "detail": "Coordinate with the dev team to push all optimised Greenpark blogs live. Make sure the interlinking is correct and the interlinking block is not shown on the front end. Sanchi supervises the strategy.",
+      "source": "#seo-internal morning minutes · 22 Dec"
+    },
+    {
+      "id": "ecotorie-b2b-priority",
+      "account": "Ecotorie",
+      "owners": [
+        "Mansi",
+        "Abhishek Sharma",
+        "Bobby Mathew"
+      ],
+      "priority": true,
+      "multiDay": true,
+      "title": "Move the B2B landing pages and CRO forward quickly",
+      "detail": "B2B page content and images were updated on 22 Dec and the developer update tasks are in the tracker. Next, request video clips from the Distil team for the specified section.",
+      "source": "#seo-internal · 22 Dec"
+    },
+    {
+      "id": "mookuthi-confirmations",
+      "account": "Mookuthi",
+      "owner": "SEO team",
+      "priority": true,
+      "title": "Confirm the January city pages, call slot and open audit items",
+      "detail": "January city pages are created by the dev team. Confirm the client calendar entries and the SEO check before anything goes live. Also confirm the fortnightly call slot, the popup preview approval and the open audit items.",
+      "source": "#web-dev-internal and #seo-dept-priorities · 22 Dec"
+    },
+    {
+      "id": "neochem-gbp-appeal",
+      "account": "Neochem",
+      "owner": "Abhishek Sharma",
+      "priority": true,
+      "title": "Prepare the Google Business Profile claim for the Neochem factory listing",
+      "detail": "Tell the client that Google will need to be asked to release the factory listing, and find out who on their side can supply any verification Google asks for. Claim only the one listing discussed, then change its category.",
+      "source": "#seo-dept-priorities · 22 Dec"
+    },
+    {
+      "id": "park-avenue-pending-content",
+      "account": "Park Avenue Perfumes",
+      "owner": "Akanksha Gupta",
+      "priority": true,
+      "title": "Follow up on Park Avenue’s pending blogs and footer subscribe section",
+      "detail": "Chase the pending blogs and the footer subscribe section by email and group chat.",
+      "source": "#seo-internal morning minutes · 22 Dec"
+    },
+    {
+      "id": "rfc-audit-big-ideas",
+      "account": "RFC",
+      "owner": "Sherebanu Abedanwala",
+      "priority": true,
+      "title": "Revalidate the RFC technical audit and chase pending approvals",
+      "detail": "Recheck the reported 404 findings. Follow up on the Bootcamp page content and the pending November ideas (two-step trial form, fee structure page, FAQ suggestions).",
+      "source": "#seo-internal morning minutes · 22 Dec"
+    },
+    {
+      "id": "keemti-footer-content",
+      "account": "Keemti",
+      "owner": "Akanksha Gupta",
+      "title": "Move the approved Keemti product footer content forward",
+      "detail": "The client gave the go-ahead on the revised footer content on 22 Dec. Confirm the next step for implementation.",
+      "source": "Client email · 22 Dec"
+    },
+    {
+      "id": "keemti-hyperlocal-review",
+      "account": "Keemti",
+      "owner": "Mansi",
+      "title": "Follow up on the Keemti hyperlocal content review",
+      "detail": "A follow-up went to the client on 22 Dec. Check for a reply.",
+      "source": "#seo-internal morning minutes · 22 Dec"
+    },
+    {
+      "id": "ecotorie-cta-image-bank",
+      "account": "Ecotorie",
+      "owner": "Mansi",
+      "multiDay": true,
+      "title": "Prepare standard CTA blocks, an image bank and a B2B tracker tab",
+      "detail": "Prepare 6–7 standard CTA blocks following the MPU CTA design approach. Build a central image bank with page-wise asset usage. Add a separate B2B tab to the Ecotorie master sheet.",
+      "source": "#seo-internal morning minutes · 22 Dec"
+    },
+    {
+      "id": "nilkamal-dec-poa",
+      "account": "Nilkamal",
+      "owner": "Sanchi Jain",
+      "due": "2026-12-23",
+      "title": "Complete the remaining Nilkamal December plan tasks",
+      "detail": "Finish the remaining December tasks and send the client a follow-up reminder.",
+      "source": "#seo-internal morning minutes · 22 Dec"
+    },
+    {
+      "id": "mps-dev-requests",
+      "account": "Meera Plus Size",
+      "owner": "Sanchi Jain",
+      "title": "Track the developer go-live of the Meera Plus Size pages",
+      "detail": "Requests sent to the dev team on 22 Dec: two content pages, five product FAQs, the winter and wedding page suggestions and the new collection pages. Confirm each is live, then QA.",
+      "source": "#web-dev-internal · 22 Dec"
+    },
+    {
+      "id": "greenpark-poa-review",
+      "account": "Greenpark",
+      "owner": "Abhishek Sharma",
+      "title": "Review the Greenpark plan for internal approval",
+      "detail": "Review the Greenpark plan of action.",
+      "source": "#seo-internal morning minutes · 22 Dec"
+    },
+    {
+      "id": "offpage-mpu-camso",
+      "account": "MPU and Camso",
+      "owner": "Sherebanu Abedanwala",
+      "title": "Complete off-page SEO activities for MPU and Camso",
+      "detail": "Complete the planned off-page activities.",
+      "source": "#seo-internal morning minutes · 22 Dec"
+    },
+    {
+      "id": "neochem-report-insights",
+      "account": "Neochem",
+      "owner": "Abhishek Sharma",
+      "title": "Sharpen the Neochem report insights",
+      "detail": "After internal review, add clearer insights on the table slide and explain the change in clicks.",
+      "source": "#seo-internal · 22 Dec"
+    },
+    {
+      "id": "ecotorie-tote-images",
+      "account": "Ecotorie",
+      "owner": "Bobby Mathew",
+      "title": "Review the updated tote bag manufacturer page",
+      "detail": "Mansi updated the Ecotorie tote leather bag manufacturer page on 22 Dec and asked whether it can go to the client. The same design will be used for the other cluster pages.",
+      "source": "#seo-internal · 22 Dec",
+      "owners": [
+        "Bobby Mathew",
+        "Abhishek Sharma"
+      ]
+    },
+    {
+      "id": "ecotorie-valentine-blog",
+      "account": "Ecotorie",
+      "owner": "Mansi",
+      "title": "Chase client approval on the Ecotorie blogs shared 22 Dec",
+      "detail": "Five reviewed blogs, including the Valentine’s Day one, went to the client on 22 Dec. Chase approval, then prepare the B2B page interlinking document.",
+      "source": "#seo-internal · 22 Dec"
+    },
+    {
+      "id": "jfm-blog-topics",
+      "account": "All accounts",
+      "owners": [
+        "Akanksha Gupta",
+        "Kratika Jharbade",
+        "Sherebanu Abedanwala",
+        "Mansi"
+      ],
+      "due": "2026-12-21",
+      "title": "Share January–March blog topics for the four remaining brands",
+      "detail": "Still to share: Park Avenue (Akanksha), Greenpark (Kratika), RFC (Sherebanu) and Camso (Mansi). The other brands’ topics have been shared.",
+      "source": "#seo-dept-priorities and #seo-internal · 21 Dec · carried, status to verify"
+    },
+    {
+      "id": "size-chart",
+      "account": "Meera Plus Size",
+      "owner": "Sanchi Jain",
+      "title": "Share the size chart page tags and preview link",
+      "detail": "Share the size chart page tags and preview link with the client.",
+      "source": "Meera Plus Size weekly call · 21 Dec · carried, status to verify",
+      "due": "2026-12-22"
+    },
+    {
+      "id": "valentine",
+      "account": "Meera Plus Size",
+      "owner": "Sanchi Jain",
+      "title": "Share the Valentine’s Day keyword cluster",
+      "detail": "Share the Valentine’s Day keyword cluster with the client.",
+      "source": "Meera Plus Size weekly call · 21 Dec · carried, status to verify",
+      "due": "2026-12-22"
+    },
+    {
+      "id": "mps-triplexl-analysis",
+      "account": "Meera Plus Size",
+      "owner": "Sanchi Jain",
+      "title": "Analyse the “triple XL dresses” page",
+      "detail": "Check the page in Microsoft Clarity, including whether its traffic is relevant, since it is not bringing add-to-carts or checkouts. Plan internal linking and FAQs. Share the findings with the client.",
+      "source": "Meera Plus Size weekly call · 21 Dec · carried, status to verify"
+    },
+    {
+      "id": "mps-popup-proposal",
+      "account": "Meera Plus Size",
+      "owner": "Sanchi Jain",
+      "due": "2026-12-21",
+      "title": "Prepare the pop-up proposal",
+      "detail": "Finish the pop-up proposal with a budget and city shortlist. City-wise order data is prepared.",
+      "source": "Carried from 22 Dec · status to verify",
+      "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CTN9K537S"
+    },
+    {
+      "id": "weekly-reports",
+      "account": "All accounts",
+      "owner": "SEO team",
+      "due": "2026-12-21",
+      "title": "Complete and share the weekly reports",
+      "detail": "Account reports were prepared on 21 Dec and the Meera Plus Size report was sent. Check which of the others still need to go to clients.",
+      "source": "Carried from 22 Dec · status to verify"
+    },
+    {
+      "id": "keemti-weekly-dec-product-pages",
+      "account": "Keemti",
+      "owner": "Akanksha Gupta",
+      "due": "2026-12-21",
+      "title": "Add a December product-pages table to the Keemti weekly report",
+      "detail": "Check the Keemti weekly report includes the table of December product pages before it goes to the client.",
+      "source": "Carried from 22 Dec · status to verify"
+    },
+    {
+      "id": "keemti-landing-call",
+      "account": "Keemti",
+      "owners": [
+        "Akanksha Gupta",
+        "Abhishek Sharma"
+      ],
+      "due": "2026-12-21",
+      "title": "Schedule a call with Bharat and close the landing page discussion",
+      "detail": "Follow up with Bharat and confirm when the landing page discussion can be closed.",
+      "source": "Carried from 22 Dec · status to verify"
+    },
+    {
+      "id": "ecotorie-one-click-checkout",
+      "account": "Ecotorie",
+      "owners": [
+        "Mansi",
+        "Abhishek Sharma"
+      ],
+      "title": "Move quickly on one-click checkout analysis and setup",
+      "detail": "Complete the one-click checkout platform analysis and set it up.",
+      "source": "Carried from 22 Dec · status to verify"
+    },
+    {
+      "id": "chatgpt-shopify-setup",
+      "account": "All accounts",
+      "owner": "Abhishek Sharma",
+      "title": "Complete the ChatGPT Shopify app and creator profile setup",
+      "detail": "Track client replies and complete the ChatGPT Shopify app and creator profile setup across brands.",
+      "source": "Carried from 22 Dec · status to verify"
+    },
+    {
+      "id": "greenpark-approval-sheet",
+      "account": "Greenpark",
+      "owner": "Sherebanu Abedanwala",
+      "title": "Resolve the repeated blogs in the approval sheet",
+      "detail": "Explain and fix the repeating blogs in the Greenpark approval sheet. Also follow up on the three pending RFC December blogs.",
+      "source": "Carried from 22 Dec · status to verify"
+    },
+    {
+      "id": "homepage-interlinking",
+      "account": "All accounts",
+      "owner": "Akanksha Gupta",
+      "title": "Prepare the homepage interlinking document for the dev team",
+      "detail": "Remove redundant homepage footer interlinking, use keyword-rich anchors in the main content and hand the document to the dev team.",
+      "source": "Carried from 22 Dec · status to verify"
+    },
+    {
+      "id": "rfc-homepage-approval",
+      "account": "RFC",
+      "owner": "SEO team",
+      "title": "Get client approval for the homepage layout",
+      "detail": "The homepage layout needs client approval before implementation.",
+      "source": "#seo-dept-priorities · 21 Dec · carried, status to verify"
+    },
+    {
+      "id": "nilkamal-lead-feedback",
+      "account": "Nilkamal",
+      "owner": "Yash Wadhwani",
+      "title": "Confirm the Nilkamal lead feedback has gone to the client",
+      "detail": "Yash is to share the lead feedback with the client. He needs to confirm once it has been shared.",
+      "source": "Handoff priorities · 22 Dec"
+    },
+    {
+      "id": "jfm-approval-followups",
+      "account": "All accounts",
+      "owner": "SEO team",
+      "title": "Follow up on pending January–March approvals",
+      "detail": "Chase clients for approval of the January–March content already shared.",
+      "source": "#seo-internal morning minutes · 21 Dec · carried, status to verify"
+    },
+    {
+      "id": "ecotorie-b2b-nav",
+      "account": "Ecotorie",
+      "owner": "Mansi",
+      "title": "Get approval for the B2B header navigation change",
+      "detail": "Get client approval for the navigation change, then confirm B2B appears in the header.",
+      "source": "Client email · 18 Dec · carried, status to verify"
+    },
+    {
+      "id": "cannibalisation",
+      "account": "Meera Plus Size",
+      "owner": "Bobby Mathew",
+      "due": "2026-12-22",
+      "title": "Close the cannibalisation fix with Deepanshu",
+      "detail": "A follow-up on the analysis went to the client on 21 Dec. The fix is still open.",
+      "source": "Open Slack checklist · 15 Dec · carried, status to verify",
+      "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CTN9K537S"
+    },
+    {
+      "id": "queries",
+      "account": "Ecotorie",
+      "owner": "Bobby Mathew",
+      "due": "2026-12-22",
+      "title": "Track broader AI and traditional search queries",
+      "detail": "Keep tracking broader queries across AI and traditional search.",
+      "source": "Open Slack checklist · 15 Dec · carried, status to verify",
+      "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CSK9L6PGB"
+    },
+    {
+      "id": "baheri-december-poa",
+      "account": "Baheri Media",
+      "owner": "Mansi",
+      "title": "Carry out the Baheri Media December plan, technical audit first",
+      "detail": "Work in this order: technical audit, competitor research, keyword research, then on-page SEO. CRO is not in scope for now.",
+      "source": "#seo-dept-priorities · 21 Dec",
+      "multiDay": true
+    }
+  ]
+}, {
   "date": "2026-12-22",
   "captured": "21 December 2026",
   "reviewed": "21 Dec 2026: Slack 7:00 PM IST; submissions 7:05 PM IST; email 7:12 PM IST (current tab ranges; older items marked for status check)",
