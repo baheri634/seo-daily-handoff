@@ -49,6 +49,7 @@ const handoffs = [{
       "owner": "SEO team",
       "title": "Check January–March content tracker updates",
       "due": "2026-12-17",
+      "link": "https://docs.google.com/spreadsheets/d/1xhc37SSezl2exEMEzROaIn_duLkgRcPlN7G1sTzqBiU/edit#gid=1022094723",
       "source": "Handoff priorities - 17 Dec - January tracker"
     },
     {
@@ -98,6 +99,7 @@ const handoffs = [{
       "account": "Keemti",
       "owner": "Bobby Mathew",
       "title": "Review the Solitaire plan",
+      "link": "https://docs.google.com/spreadsheets/d/1HLpPlPGYQlGrOuSJVRc5A4It3AbFt5Qw/edit?gid=1799344629#gid=1799344629",
       "source": "SEO internal · 17 Dec"
     },
     {
@@ -479,6 +481,11 @@ const handoffs = [{
       "url": "https://fathom.video/calls/938120013",
       "note": "17 Dec 2026 · Recording.",
       "type": "recording"
+    },
+    {
+      "name": "Master client minutes sheet",
+      "url": "https://docs.google.com/spreadsheets/d/1rIG68rpzjyzHrhxf09zyvvHvHQIYDLxQ9ME6U2ekoh4/edit#gid=161226",
+      "note": "Earlier Park Avenue, MPU and CEAT minutes. No shareable recording for the 21 Dec 360 weekly call, and none for the 18 Dec Keemti hyperlocal call."
     }
   ],
   "tasks": [
