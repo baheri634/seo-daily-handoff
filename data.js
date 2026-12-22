@@ -681,13 +681,10 @@ const handoffs = [{
     {
       "id": "nilkamal-lead-feedback",
       "account": "Nilkamal",
-      "owners": [
-        "Sanchi Jain",
-        "Bobby Mathew"
-      ],
-      "title": "Confirm and share the Nilkamal lead feedback",
-      "detail": "Sharing with the client is unconfirmed. Check, and if it has not gone, send the lead feedback with the overall leads analysis in Excel format.",
-      "source": "#seo-internal · 18 Dec"
+      "owner": "Yash Wadhwani",
+      "title": "Confirm the Nilkamal lead feedback has gone to the client",
+      "detail": "Yash is to share the lead feedback with the client. He needs to confirm once it has been shared.",
+      "source": "Handoff priorities · 22 Dec"
     },
     {
       "id": "jfm-approval-followups",
