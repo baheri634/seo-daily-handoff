@@ -553,7 +553,7 @@ const handoffs = [{
     {
       "name": "Master client minutes sheet",
       "url": "https://docs.google.com/spreadsheets/d/1rIG68rpzjyzHrhxf09zyvvHvHQIYDLxQ9ME6U2ekoh4/edit#gid=161226",
-      "note": "Earlier Park Avenue, MPU and CEAT minutes. No shareable recording for the 22 Dec Neochem weekly review call, nor for the 18 Dec Keemti hyperlocal call."
+      "note": "Earlier Park Avenue, MPU and CEAT minutes. The 22 Dec Neochem weekly review call was cancelled. No shareable recording for the 18 Dec Keemti hyperlocal call."
     }
   ],
   "tasks": [
