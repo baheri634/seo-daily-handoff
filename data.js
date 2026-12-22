@@ -22,7 +22,6 @@ const handoffs = [{
       "owner": "Mansi",
       "title": "Build the B2B cluster pages",
       "due": "2026-12-31",
-      "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CSK9L6PGB",
       "source": "Open Slack checklist · 15 Dec"
     },
     {
@@ -140,13 +139,6 @@ const handoffs = [{
       "subject": "Re: Nilkamal BubbleGUARD - Blogs Approval",
       "owner": "Bobby Mathew",
       "summary": "Follow up: January–March blog topics awaiting approval.",
-      "date": "2026-12-18"
-    },
-    {
-      "id": "email-keemti-tech",
-      "subject": "Re: Technical Suggestions | Keemti",
-      "owner": "Akanksha Gupta",
-      "summary": "Reply needed: client asked for the changes to be rechecked once the theme is live.",
       "date": "2026-12-18"
     },
     {
@@ -761,8 +753,7 @@ const handoffs = [{
       "due": "2026-12-21",
       "title": "Prepare the pop-up proposal",
       "detail": "Finish the pop-up proposal with a budget and city shortlist. City-wise order data is prepared.",
-      "source": "Carried from 22 Dec · status to verify",
-      "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CTN9K537S"
+      "source": "Carried from 22 Dec · status to verify"
     },
     {
       "id": "weekly-reports",
@@ -868,8 +859,7 @@ const handoffs = [{
       "due": "2026-12-22",
       "title": "Close the cannibalisation fix with Deepanshu",
       "detail": "A follow-up on the analysis went to the client on 21 Dec. The fix is still open.",
-      "source": "Open Slack checklist · 15 Dec · carried, status to verify",
-      "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CTN9K537S"
+      "source": "Open Slack checklist · 15 Dec · carried, status to verify"
     },
     {
       "id": "queries",
@@ -878,8 +868,7 @@ const handoffs = [{
       "due": "2026-12-22",
       "title": "Track broader AI and traditional search queries",
       "detail": "Keep tracking broader queries across AI and traditional search.",
-      "source": "Open Slack checklist · 15 Dec · carried, status to verify",
-      "link": "https://baherimedia.slack.com/lists/T09QRKPKB6Y/F0CSK9L6PGB"
+      "source": "Open Slack checklist · 15 Dec · carried, status to verify"
     },
     {
       "id": "baheri-december-poa",
