@@ -29,6 +29,7 @@ const clientMarks = [
   ['rfc.png', /^(rfc|rebels fc)\b/],
   ['green-park.png', /^green ?park\b/],
   ['mpu.png', /^(mpu|madhyanchal)\b/],
+  ['mookuthi.png', /^mookuthi\b/],
   ['360.png', /^360 ?(intelligence|intel)\b|^360$/]
 ];
 function accountLabel(account){
