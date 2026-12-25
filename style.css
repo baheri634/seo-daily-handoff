@@ -148,3 +148,22 @@ body:has(dialog[open]){overflow:hidden}
 
 .recordings{margin:14px 0;padding:16px;border:1px solid var(--border);border-radius:16px;background:var(--tint)}
 .recordings h3{margin:0 0 10px}.sources h3{font-size:16px}
+
+/* Seasonal header flourish (date-gated by holiday.js) */
+.festive{position:relative;overflow:hidden;background:linear-gradient(100deg,#163749,#1d4a5e 55%,#163749);color:#fff;border-top:1px solid #ffffff22}
+.festive[hidden]{display:none}
+.festive .festiveMsg{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:center;gap:2px 14px;padding:13px 18px 11px;text-align:center;font-size:15px}
+.festive .festiveMsg strong{font-size:17px;font-weight:800;letter-spacing:-.01em}
+.festive .festiveMsg span{color:#e4eef2}
+.festive .deco{position:absolute;inset:0;pointer-events:none;z-index:0}
+.festive .lights{position:absolute;left:0;right:0;top:0;height:10px;border-top:2px solid #ffffff40}
+.festive .lights i{position:absolute;top:-1px;width:7px;height:9px;border-radius:50% 50% 55% 55%;background:var(--c);box-shadow:0 0 7px var(--c);animation:twinkle 2.2s ease-in-out var(--d) infinite}
+.festive .flake{position:absolute;top:-24px;width:var(--s);height:var(--s);color:#ffffff80;animation:fall var(--t) linear var(--dl) infinite}
+.festive .flake svg{display:block;width:100%;height:100%}
+.festive .bit{position:absolute;top:-12px;width:7px;height:11px;background:var(--c);border-radius:1px;transform:rotate(var(--r));animation:drop var(--t) ease-in var(--dl) infinite}
+@keyframes twinkle{50%{opacity:.35;transform:scale(.85)}}
+@keyframes fall{to{transform:translateY(90px) rotate(200deg)}}
+@keyframes drop{to{transform:translateY(90px) rotate(calc(var(--r) + 540deg))}}
+.festive.away .flake{opacity:.9}
+@media(max-width:700px){.festive .festiveMsg{padding:12px 12px 9px;font-size:13px;flex-direction:column;align-items:center}.festive .festiveMsg strong{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.festive *{animation:none!important}.festive .flake{top:10px}.festive .bit{top:8px}}
