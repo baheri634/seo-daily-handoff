@@ -1,8 +1,9 @@
 const $ = id => document.getElementById(id);
 const esc = value => String(value).replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const roles = new Map([
-  ['Akanksha Gupta','H4 / E1'],['Sanchi Jain','H4 / E1'],['Mansi','H4 / E1'],
+  ['Akanksha Gupta','H4 / E1'],['Sanchi Jain','H4 / E1'],['Mansi','H4 / E1'],['Mansi Jain','H4 / E1'],
   ['Sherebanu Abedanwala','E2'],['Kratika Jharbade','E2'],
+  ['Dhruvi Champaneria','Dev team'],['Dhruvi','Dev team'],['Vinay','Dev team'],['Vinay Jain','Dev team'],['Mit','Dev team'],['Mit Damani','Dev team'],
   ['SEO team','Shared work'],['Abhishek Sharma','H3 · Execution lead'],['Bobby Mathew','H2'],['Yash Wadhwani','H1']
 ]);
 const taskOwners = t => t.owners || [t.owner];

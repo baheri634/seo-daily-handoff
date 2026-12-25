@@ -40,7 +40,7 @@ const handoffs = [
     {
       "id": "ecotorie-content-publishing",
       "account": "Ecotorie",
-      "owner": "Dhruvi",
+      "owner": "Dhruvi Champaneria",
       "title": "Publish three content pieces"
     },
     {
@@ -194,7 +194,7 @@ const handoffs = [
     {
       "id": "email-ceat-placements",
       "subject": "RE: FW: KHL - International construction - 2026 Oct - high level global eq market",
-      "owner": "Swati Lohia",
+      "owner": "SEO team",
       "summary": "Client asked for placement proposals and pricing; reply needed.",
       "date": "2026-12-17",
       "tagged": "Bobby Mathew"
@@ -406,45 +406,10 @@ const handoffs = [
       "check": true
     },
     {
-      "id": "reddit-dec21-warm-89",
-      "owner": "Anfal",
-      "tag": "Warm-up",
-      "ref": "Warm Up · Row 103",
-      "check": true
-    },
-    {
-      "id": "reddit-dec21-warm-90",
-      "owner": "Anfal",
-      "tag": "Warm-up",
-      "ref": "Warm Up · Row 104",
-      "check": true
-    },
-    {
       "id": "reddit-dec21-warm-123",
       "owner": "Kratika Jharbade",
       "tag": "Warm-up",
       "ref": "Warm Up · Row 137",
-      "check": true
-    },
-    {
-      "id": "reddit-dec21-warm-151",
-      "owner": "Swati Lohia",
-      "tag": "Warm-up",
-      "ref": "Warm Up · Row 165",
-      "check": true
-    },
-    {
-      "id": "reddit-dec18-warm-shweta-147",
-      "owner": "Shweta",
-      "tag": "Warm-up",
-      "ref": "Warm Up · Row 161",
-      "check": true
-    },
-    {
-      "id": "reddit-dec18-warm-shweta-148",
-      "owner": "Shweta",
-      "tag": "Warm-up",
-      "ref": "Warm Up · Row 162",
       "check": true
     },
     {
@@ -473,20 +438,6 @@ const handoffs = [
       "owner": "Sherebanu Abedanwala",
       "tag": "Keemti · Comment",
       "ref": "Keemti (earlier tab) · Row 4",
-      "check": true
-    },
-    {
-      "id": "reddit-keemti-92",
-      "owner": "Shweta",
-      "tag": "Keemti · Comment",
-      "ref": "Keemti (earlier tab) · Row 92",
-      "check": true
-    },
-    {
-      "id": "reddit-keemti-14",
-      "owner": "Swati Lohia",
-      "tag": "Keemti · Comment",
-      "ref": "Keemti (earlier tab) · Row 14 · status to check",
       "check": true
     }
   ],
@@ -559,6 +510,53 @@ const handoffs = [
   ],
   "tasks": [
     {
+      "id": "jfm-approval-followups",
+      "account": "All accounts",
+      "owner": "SEO team",
+      "priority": true,
+      "title": "Follow up on pending January–March approvals",
+      "detail": "Chase clients for approval of the January–March content already shared.",
+      "source": "#seo-internal morning minutes · 21 Dec · carried, status to verify"
+    },
+    {
+      "id": "mps-jfm-feedback-review",
+      "account": "Meera Plus Size",
+      "owner": "Sanchi Jain",
+      "priority": true,
+      "title": "Review the client’s January–March sheet updates and feedback",
+      "detail": "On 24 Dec the client updated the status of the new blog topics and existing blogs and shared feedback on the collection page content and product FAQs.",
+      "source": "Client email · 24 Dec"
+    },
+    {
+      "id": "poa-park-avenue-keemti",
+      "account": "Park Avenue Perfumes and Keemti",
+      "owner": "Akanksha Gupta",
+      "priority": true,
+      "title": "Complete the Park Avenue and Keemti plan-of-action updates",
+      "detail": "Finish the plan-of-action updates for both accounts.",
+      "source": "#seo-internal morning minutes · 23 Dec"
+    },
+    {
+      "id": "nilkamal-dec-poa",
+      "account": "Nilkamal",
+      "owner": "Sanchi Jain",
+      "due": "2026-12-23",
+      "priority": true,
+      "title": "Complete the remaining Nilkamal December plan tasks",
+      "detail": "Finish the remaining December tasks and send the client a follow-up reminder.",
+      "source": "#seo-internal morning minutes · 22 Dec · carried, status to verify"
+    },
+    {
+      "id": "baheri-december-poa",
+      "account": "Baheri Media",
+      "owner": "Mansi",
+      "priority": true,
+      "title": "Carry out the Baheri Media December plan, technical audit first",
+      "detail": "Work in this order: technical audit, competitor research, keyword research, then on-page SEO. CRO is not in scope for now.",
+      "source": "#seo-dept-priorities · 21 Dec · carried, status to verify",
+      "multiDay": true
+    },
+    {
       "id": "keemti-footer-content",
       "account": "Keemti",
       "owner": "Akanksha Gupta",
@@ -566,14 +564,6 @@ const handoffs = [
       "detail": "The client approved the revised footer content on 22 Dec. The pending metafields are blocking implementation. The 24 Dec Keemti call recorded that the product and footer meta fields are still inaccessible and are being investigated by the client’s web team. Follow up with the dev team and confirm the next step.",
       "source": "#seo-internal morning minutes · 23 Dec; Keemti call recording and sent minutes · 24 Dec",
       "link": "https://fathom.video/share/sYQpsonxYtv2sHgnseuQcTv1K7fvqMzQ"
-    },
-    {
-      "id": "poa-park-avenue-keemti",
-      "account": "Park Avenue Perfumes and Keemti",
-      "owner": "Akanksha Gupta",
-      "title": "Complete the Park Avenue and Keemti plan-of-action updates",
-      "detail": "Finish the plan-of-action updates for both accounts.",
-      "source": "#seo-internal morning minutes · 23 Dec"
     },
     {
       "id": "pa-pagespeed",
@@ -587,7 +577,7 @@ const handoffs = [
       "id": "pa-digital-pr",
       "account": "Park Avenue Perfumes",
       "owner": "Akanksha Gupta",
-      "title": "Connect with Swati on Park Avenue digital PR",
+      "title": "Follow up on Park Avenue digital PR",
       "detail": "Planned for 23 Dec. Confirm it has happened and record the next step.",
       "source": "#seo-internal morning minutes · 23 Dec · status to verify"
     },
@@ -945,14 +935,6 @@ const handoffs = [
       "source": "Handoff priorities · 22 Dec; #seo-internal · 24 Dec"
     },
     {
-      "id": "jfm-approval-followups",
-      "account": "All accounts",
-      "owner": "SEO team",
-      "title": "Follow up on pending January–March approvals",
-      "detail": "Chase clients for approval of the January–March content already shared.",
-      "source": "#seo-internal morning minutes · 21 Dec · carried, status to verify"
-    },
-    {
       "id": "queries",
       "account": "Ecotorie",
       "owner": "Bobby Mathew",
@@ -960,15 +942,6 @@ const handoffs = [
       "title": "Track broader AI and traditional search queries",
       "detail": "Keep tracking broader queries across AI and traditional search.",
       "source": "Open Slack checklist · 15 Dec · carried, status to verify"
-    },
-    {
-      "id": "baheri-december-poa",
-      "account": "Baheri Media",
-      "owner": "Mansi",
-      "title": "Carry out the Baheri Media December plan, technical audit first",
-      "detail": "Work in this order: technical audit, competitor research, keyword research, then on-page SEO. CRO is not in scope for now.",
-      "source": "#seo-dept-priorities · 21 Dec · carried, status to verify",
-      "multiDay": true
     },
     {
       "id": "ecotorie-b2b-priority",
@@ -998,15 +971,6 @@ const handoffs = [
       "title": "Close the cannibalisation fix with Deepanshu",
       "detail": "The client approved the cannibalisation analysis on 22 Dec and implementation has begun. Confirm the fix is closed.",
       "source": "Client email · 22 Dec · carried, status to verify"
-    },
-    {
-      "id": "nilkamal-dec-poa",
-      "account": "Nilkamal",
-      "owner": "Sanchi Jain",
-      "due": "2026-12-23",
-      "title": "Complete the remaining Nilkamal December plan tasks",
-      "detail": "Finish the remaining December tasks and send the client a follow-up reminder.",
-      "source": "#seo-internal morning minutes · 22 Dec · carried, status to verify"
     },
     {
       "id": "mps-dev-requests",
@@ -1167,14 +1131,6 @@ const handoffs = [
       "title": "Optimise the blogs sent by the Meera Plus Size client",
       "detail": "Acknowledge the message in the client group and optimise the blogs the client sent.",
       "source": "#seo-internal · 24 Dec"
-    },
-    {
-      "id": "mps-jfm-feedback-review",
-      "account": "Meera Plus Size",
-      "owner": "Sanchi Jain",
-      "title": "Review the client’s January–March sheet updates and feedback",
-      "detail": "On 24 Dec the client updated the status of the new blog topics and existing blogs and shared feedback on the collection page content and product FAQs.",
-      "source": "Client email · 24 Dec"
     },
     {
       "id": "nilkamal-approval-tracker",
