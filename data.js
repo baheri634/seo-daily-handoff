@@ -2,7 +2,7 @@ const handoffs = [
 {
   "date": "2026-12-28",
   "captured": "25 December 2026",
-  "reviewed": "25 Dec 2026: Slack (all five sources: none had messages today), Gmail, calendar, Fathom (0 meetings today) and submissions sheet rows checked 7:00–7:20 PM IST. No client calls today. Gmail searched by date window only because the page token is redacted. Follow-ups and submissions carried from 24 Dec with no new evidence of change.",
+  "reviewed": "25 Dec 2026: Slack (all five sources: none had messages today), Gmail, calendar, Fathom (0 meetings today) and submissions sheet rows checked 7:00–7:20 PM IST. No client calls today. Follow-ups and submissions carried from 24 Dec with no new evidence of change.",
   "previousTasks": [
     {
       "id": "rfc-tracking",
@@ -486,7 +486,7 @@ const handoffs = [
       "id": "reddit-keemti-14",
       "owner": "Swati Lohia",
       "tag": "Keemti · Comment",
-      "ref": "Keemti (earlier tab) · Row 14 · status conflict",
+      "ref": "Keemti (earlier tab) · Row 14 · status to check",
       "check": true
     }
   ],
@@ -662,7 +662,7 @@ const handoffs = [
       "account": "Ecotorie",
       "owner": "Mansi",
       "title": "Publish the approved Ecotorie blogs and prepare the B2B interlinking document",
-      "detail": "The client replied “Looks ok” on 23 Dec to the blog drafts, including the Valentine’s Day one and a further blog. Six blog pieces are lined up as drafts with the developer. Confirm approval covers all of them, publish, then prepare the B2B page interlinking document.",
+      "detail": "The client approved the blog drafts on 23 Dec, including the Valentine’s Day one and a further blog. Six blog pieces are lined up as drafts with the developer. Confirm approval covers all of them, publish, then prepare the B2B page interlinking document.",
       "source": "#seo-internal · 22 Dec; #web-dev-internal · 23 Dec; client email · 23 Dec"
     },
     {

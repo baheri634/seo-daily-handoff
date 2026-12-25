@@ -13,7 +13,6 @@
   const forced=['away','newyear','off'].includes(preview)?preview:null;
   const host=document.getElementById('festive');
   if(!host)return;
-  const NS='http://www.w3.org/2000/svg';
   const flake='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7M9 3.8l3 2.4 3-2.4M9 20.2l3-2.4 3 2.4"/></svg>';
   const rnd=i=>{const x=Math.sin(i*97.13)*10000;return x-Math.floor(x)};
   function bulbs(){
@@ -33,7 +32,11 @@
     for(let i=0;i<28;i++)out+='<span class="bit" style="left:'+Math.round(rnd(i+2)*100)+'%;--c:'+colors[i%5]+';--t:'+(4+Math.round(rnd(i+4)*4))+'s;--dl:-'+Math.round(rnd(i+6)*6)+'s;--r:'+Math.round(rnd(i+8)*360)+'deg"></span>';
     return out;
   }
+  let shown=null;
   function paint(state){
+    if(state===shown)return;
+    shown=state;
+    document.documentElement.classList.toggle('festive-on',state!=='off');
     host.className='festive '+state;
     host.hidden=state==='off';
     if(state==='off'){host.replaceChildren();return}

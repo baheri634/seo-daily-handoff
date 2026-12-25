@@ -166,4 +166,9 @@ body:has(dialog[open]){overflow:hidden}
 @keyframes drop{to{transform:translateY(90px) rotate(calc(var(--r) + 540deg))}}
 .festive.away .flake{opacity:.9}
 @media(max-width:700px){.festive .festiveMsg{padding:12px 12px 9px;font-size:13px;flex-direction:column;align-items:center}.festive .festiveMsg strong{font-size:15px}}
-@media(prefers-reduced-motion:reduce){.festive *{animation:none!important}.festive .flake{top:10px}.festive .bit{top:8px}}
+@media(prefers-reduced-motion:reduce){.festive *{animation:none!important}.festive .festiveMsg{padding-bottom:30px}.festive .flake{top:auto;bottom:5px}.festive .bit{top:auto;bottom:8px}}
+/* Sticky header is taller while the festive banner shows: keep section tops clear of it */
+.festive-on section,.festive-on details{scroll-margin-top:160px}
+@media(max-width:700px){.festive-on section,.festive-on details{scroll-margin-top:180px}}
+header:has(.festive:not([hidden])) ~ main :is(section,details){scroll-margin-top:160px}
+@media(max-width:700px){header:has(.festive:not([hidden])) ~ main :is(section,details){scroll-margin-top:180px}}
