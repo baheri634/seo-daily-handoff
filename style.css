@@ -170,5 +170,15 @@ body:has(dialog[open]){overflow:hidden}
 /* Sticky header is taller while the festive banner shows: keep section tops clear of it */
 .festive-on section,.festive-on details{scroll-margin-top:160px}
 @media(max-width:700px){.festive-on section,.festive-on details{scroll-margin-top:180px}}
-header:has(.festive:not([hidden])) ~ main :is(section,details){scroll-margin-top:160px}
-@media(max-width:700px){header:has(.festive:not([hidden])) ~ main :is(section,details){scroll-margin-top:180px}}
+header:has(.festive:not([hidden]):not(.season)) ~ main :is(section,details){scroll-margin-top:160px}
+@media(max-width:700px){header:has(.festive:not([hidden]):not(.season)) ~ main :is(section,details){scroll-margin-top:180px}}
+/* Season: snow and a snowman overlaid on the header. Decorative only, adds no height, never takes clicks */
+.festive.season{position:absolute;inset:0;background:none;border:0;color:var(--accent);pointer-events:none}
+.festive.season *{pointer-events:none}
+.festive.season .flake{top:-20px;color:color-mix(in srgb,var(--accent) 60%,transparent);opacity:.75;animation:sfall var(--t) linear var(--dl) infinite}
+[data-theme=dark] .festive.season .flake{color:#dcecf2;opacity:.6}
+.festive.season .snowman{position:absolute;bottom:-3px;left:calc(50% - 150px);width:52px;height:auto;display:block;filter:drop-shadow(0 1px 1px #0000001f)}
+[data-theme=dark] .festive.season .snowman{filter:drop-shadow(0 0 3px #00000066)}
+@keyframes sfall{from{top:-20px;transform:translateX(0) rotate(0)}to{top:100%;transform:translateX(14px) rotate(160deg)}}
+@media(max-width:560px){.festive.season .snowman{width:32px;bottom:-2px;left:calc(50% - 16px)}}
+@media(prefers-reduced-motion:reduce){.festive.season .flake{top:var(--y);bottom:auto}}
