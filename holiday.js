@@ -38,9 +38,10 @@
       `<path transform="rotate(${angle})" d="${d}"/>`).join(''));
     // Position, crystal, diameter, starting phase. Smaller crystals drift more slowly.
     return [[12,0,13,34],[87,1,15,61],[32,2,19,54],[69,0,11,24],
-            [21,1,10,73],[77,2,18,39],[5,0,10,63],[94,0,11,19]].map(([x,type,size,phase])=>
+            [21,1,10,73],[77,2,18,39],[5,0,10,63],[94,0,11,19],
+            [39,1,14,47],[57,0,14,80]].map(([x,type,size,phase],i)=>
       `<svg class="crystal" viewBox="-12 -12 24 24" focusable="false"
-        style="left:${x}%;--phase:${phase}%;width:${size}px;opacity:${size/34};--period:${30-size}s;--delay:-${(30-size)*phase/100}s">
+        style="left:${x}%;--start:${(i*37+12)%100};--phase:${phase}%;width:${size}px;opacity:${size/34};--period:${30-size}s;--delay:-${(30-size)*phase/100}s">
         ${crystals[type]}</svg>`).join('');
   }
   const snowman=`<svg class="snowman" viewBox="0 0 72 84" aria-hidden="true" focusable="false"

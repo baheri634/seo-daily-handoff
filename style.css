@@ -182,19 +182,29 @@ header:has(.festive:not([hidden]):not(.season)) ~ main :is(section,details){scro
   container-type:inline-size;
 }
 @media(max-width:960px){.festive.season{left:277px;right:190px}}
-@media(max-width:700px){.festive.season{left:calc(20px + clamp(85px,28vw,115px));right:168px}}
-@media(max-width:560px){.festive.season{right:155px}}
 .festive.season .snowman{position:absolute;left:50%;bottom:2px;transform:translateX(-50%);width:min(56px,100%)}
 .festive.season .crystal{
   position:absolute;top:var(--phase);fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;
   stroke-linejoin:round;transform:translate(-50%,-50%);
 }
+.season .crystal:nth-child(n+9){display:none}
+@media(min-width:700.01px){
 @container (width < 390px){.season .crystal:nth-child(n+7){display:none}}
 @container (width < 300px){.season .crystal:nth-child(n+5){display:none}}
 @container (width < 230px){.season .crystal:nth-child(n+3){display:none}}
 @container (width < 90px){.season .crystal{display:none}}
-@media(max-width:700px){.festive.season .snowman{width:min(44px,100%)}}
-@media(max-width:560px){.festive.season .snowman{width:min(32px,100%);bottom:6px}}
+}
+/* Let snow cross the header behind the controls, keeping the snowman in the same gap. */
+@media(max-width:700px){
+  .festive.season{
+    left:0;right:0;z-index:-1;
+    --logo-end:calc(20px + clamp(85px,28vw,115px));--controls:168px;
+  }
+  .festive.season .snowman{left:calc((100% + var(--logo-end) - var(--controls))/2);width:44px}
+  .festive.season .crystal{display:block;max-width:14px;color:color-mix(in srgb,var(--accent) 75%,transparent)}
+}
+@media(max-width:560px){.festive.season{--controls:155px}}
+@media(max-width:560px){.festive.season .snowman{width:32px;bottom:6px}}
 @media(prefers-reduced-motion:no-preference){
   .festive.season .crystal{top:0;animation:season-drift var(--period) linear var(--delay) infinite}
   @keyframes season-drift{
@@ -202,5 +212,13 @@ header:has(.festive:not([hidden]):not(.season)) ~ main :is(section,details){scro
     30%{transform:translate(calc(-50% + 5px),10px) rotate(6deg)}
     68%{transform:translate(calc(-50% - 5px),50px) rotate(-9deg)}
     100%{transform:translate(-50%,86px) rotate(22deg)}
+  }
+}
+@media(max-width:700px) and (prefers-reduced-motion:no-preference){
+  .festive.season .crystal{animation:mobile-drift 7s linear calc(-.07s * var(--start)) infinite}
+  @keyframes mobile-drift{
+    from{transform:translate(-50%,-14px) rotate(-20deg)}
+    50%{transform:translate(calc(-50% + 5px),24px) rotate(8deg)}
+    to{transform:translate(-50%,63px) rotate(22deg)}
   }
 }
