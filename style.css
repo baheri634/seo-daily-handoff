@@ -175,10 +175,32 @@ header:has(.festive:not([hidden]):not(.season)) ~ main :is(section,details){scro
 /* Season: snow and a snowman overlaid on the header. Decorative only, adds no height, never takes clicks */
 .festive.season{position:absolute;inset:0;background:none;border:0;color:var(--accent);pointer-events:none}
 .festive.season *{pointer-events:none}
-.festive.season .flake{top:-20px;color:color-mix(in srgb,var(--accent) 60%,transparent);opacity:.75;animation:sfall var(--t) linear var(--dl) infinite}
-[data-theme=dark] .festive.season .flake{color:#dcecf2;opacity:.6}
-.festive.season .snowman{position:absolute;bottom:-3px;left:calc(50% - 150px);width:52px;height:auto;display:block;filter:drop-shadow(0 1px 1px #0000001f)}
-[data-theme=dark] .festive.season .snowman{filter:drop-shadow(0 0 3px #00000066)}
-@keyframes sfall{from{top:-20px;transform:translateX(0) rotate(0)}to{top:100%;transform:translateX(14px) rotate(160deg)}}
-@media(max-width:560px){.festive.season .snowman{width:32px;bottom:-2px;left:calc(50% - 16px)}}
-@media(prefers-reduced-motion:reduce){.festive.season .flake{top:var(--y);bottom:auto}}
+/* Clip to the gap between the wordmark and the first control inside the 1190px wrap. */
+.festive.season{
+  --gutter:max(0px,50% - 595px);
+  left:calc(var(--gutter) + 292px);right:calc(var(--gutter) + 430px);
+  container-type:inline-size;
+}
+@media(max-width:960px){.festive.season{left:277px;right:190px}}
+@media(max-width:700px){.festive.season{left:calc(20px + clamp(85px,28vw,115px));right:168px}}
+@media(max-width:560px){.festive.season{right:155px}}
+.festive.season .snowman{position:absolute;left:50%;bottom:2px;transform:translateX(-50%);width:min(56px,100%)}
+.festive.season .crystal{
+  position:absolute;top:var(--phase);fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;
+  stroke-linejoin:round;transform:translate(-50%,-50%);
+}
+@container (width < 390px){.season .crystal:nth-child(n+7){display:none}}
+@container (width < 300px){.season .crystal:nth-child(n+5){display:none}}
+@container (width < 230px){.season .crystal:nth-child(n+3){display:none}}
+@container (width < 90px){.season .crystal{display:none}}
+@media(max-width:700px){.festive.season .snowman{width:min(44px,100%)}}
+@media(max-width:560px){.festive.season .snowman{width:min(32px,100%);bottom:6px}}
+@media(prefers-reduced-motion:no-preference){
+  .festive.season .crystal{top:0;animation:season-drift var(--period) linear var(--delay) infinite}
+  @keyframes season-drift{
+    0%{transform:translate(-50%,-21px) rotate(-20deg)}
+    30%{transform:translate(calc(-50% + 5px),10px) rotate(6deg)}
+    68%{transform:translate(calc(-50% - 5px),50px) rotate(-9deg)}
+    100%{transform:translate(-50%,86px) rotate(22deg)}
+  }
+}

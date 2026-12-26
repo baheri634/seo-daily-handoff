@@ -27,25 +27,54 @@
     for(let i=0;i<14;i++)out+='<span class="flake" style="left:'+Math.round(rnd(i+1)*100)+'%;--s:'+(10+Math.round(rnd(i+9)*10))+'px;--t:'+(7+Math.round(rnd(i+3)*6))+'s;--dl:-'+Math.round(rnd(i+5)*9)+'s">'+flake+'</span>';
     return out;
   }
+  // Repeat one branch at 60-degree intervals for each crystal.
   function seasonSnow(){
-    let out='';
-    for(let i=0;i<18;i++)out+='<span class="flake" style="left:'+Math.round(rnd(i+21)*100)+'%;--y:'+Math.round(rnd(i+41)*80)+'%;--s:'+(8+Math.round(rnd(i+29)*8))+'px;--t:'+(8+Math.round(rnd(i+33)*7))+'s;--dl:-'+Math.round(rnd(i+37)*12)+'s">'+flake+'</span>';
-    return out;
+    const branches=[
+      'M0 0V-11M-3 -8L0 -5L3 -8',
+      'M0 -3V-11M-3 -9L0 -6L3 -9M-2.6 -1.5L0 -3L2.6 -1.5',
+      'M0 0V-11M-2 -10L0 -8L2 -10M-3 -7L0 -4L3 -7'
+    ];
+    const crystals=branches.map(d=>[0,60,120,180,240,300].map(angle=>
+      `<path transform="rotate(${angle})" d="${d}"/>`).join(''));
+    // Position, crystal, diameter, starting phase. Smaller crystals drift more slowly.
+    return [[12,0,13,34],[87,1,15,61],[32,2,19,54],[69,0,11,24],
+            [21,1,10,73],[77,2,18,39],[5,0,10,63],[94,0,11,19]].map(([x,type,size,phase])=>
+      `<svg class="crystal" viewBox="-12 -12 24 24" focusable="false"
+        style="left:${x}%;--phase:${phase}%;width:${size}px;opacity:${size/34};--period:${30-size}s;--delay:-${(30-size)*phase/100}s">
+        ${crystals[type]}</svg>`).join('');
   }
-  const snowman='<svg class="snowman" viewBox="0 0 64 84" aria-hidden="true" focusable="false">'+
-    '<path d="M14 54 4 40M50 54l10-14" stroke="#7a5a3c" stroke-width="2.6" stroke-linecap="round" fill="none"/>'+
-    '<path d="M4 40 1 36M4 40l-4 1M60 40l3-4M60 40l4 1" stroke="#7a5a3c" stroke-width="1.8" stroke-linecap="round" fill="none"/>'+
-    '<circle cx="32" cy="66" r="17" fill="#fff" stroke="#8fb0bf" stroke-width="1.6"/>'+
-    '<circle cx="32" cy="45" r="13" fill="#fff" stroke="#8fb0bf" stroke-width="1.6"/>'+
-    '<path d="M20 70a14 14 0 0 0 24 0" fill="none" stroke="#dbe8ee" stroke-width="3" stroke-linecap="round"/>'+
-    '<circle cx="32" cy="22" r="10.5" fill="#fff" stroke="#8fb0bf" stroke-width="1.6"/>'+
-    '<path d="M21.6 17.5C22 8 42 8 42.4 17.5Z" fill="#2f7f93"/><rect x="20.5" y="15.5" width="23" height="4" rx="2" fill="#e8f3f6" stroke="#2f7f93" stroke-width="1"/><circle cx="32" cy="8.2" r="3" fill="#e8f3f6" stroke="#2f7f93" stroke-width="1"/>'+
-    '<circle cx="28" cy="22" r="1.5" fill="#26343a"/><circle cx="36" cy="22" r="1.5" fill="#26343a"/>'+
-    '<path d="M32 24.2 41 26.4 32 28Z" fill="#f28c28"/>'+
-    '<path d="M29 29q3 2 6 0" fill="none" stroke="#26343a" stroke-width="1.2" stroke-linecap="round"/>'+
-        '<path d="M21.5 31.5q10.5 5 21 0l1.2 4.3q-11.7 5-23.4 0Z" fill="#d94f5c"/><path d="M38 35.6l2.6 11 4.8-1.2-2.2-9.4Z" fill="#c13f4c"/>'+
-    '<circle cx="32" cy="49" r="1.5" fill="#26343a"/><circle cx="32" cy="56" r="1.5" fill="#26343a"/><circle cx="32" cy="64" r="1.5" fill="#26343a"/>'+
-    '</svg>';
+  const snowman=`<svg class="snowman" viewBox="0 0 72 84" aria-hidden="true" focusable="false"
+      stroke-linecap="round" stroke-linejoin="round">
+    <defs>
+      <radialGradient id="snow-light" cx=".32" cy=".25" r=".78">
+        <stop offset=".28" stop-color="#fff"/><stop offset=".8" stop-color="#e8eff1"/>
+        <stop offset="1" stop-color="#bfd8df"/>
+      </radialGradient>
+    </defs>
+    <ellipse cx="36" cy="79" rx="27" ry="3" fill="currentColor" opacity=".16"/>
+    <path d="M20 59 6 46m5 5-1-9m1 9-8-1M53 58l12-15m-4 5 8-2m-8 2v-9"
+      fill="none" stroke="currentColor" stroke-width="2.4"/>
+    <g fill="url(#snow-light)" stroke="#87aebc" stroke-width="1.5">
+      <path d="M36 39C12 39 4 79 36 79S60 39 36 39Z"/>
+      <circle cx="36" cy="30" r="15"/>
+    </g>
+    <g fill="#163749">
+      <circle cx="29" cy="30" r="1.8"/><circle cx="40" cy="30" r="1.8"/>
+      <circle cx="35" cy="56" r="2.1"/><circle cx="35" cy="65" r="2.1"/>
+    </g>
+    <path d="M35 32q3 3 0 4l-10-1Z" fill="#ed913f"/>
+    <path d="M32 38q3 2 6-1" stroke="#375f70" stroke-width="1.6" fill="none"/>
+    <g transform="rotate(-9 36 22)">
+      <path d="M21 21C21 3 48 1 51 21" fill="#375f70"/>
+      <path d="M29 17q0-5 4-8m5 0q4 3 4 8" fill="none" stroke="#a8d9e7" stroke-width="2" opacity=".48"/>
+      <rect x="18" y="18" width="36" height="7" rx="3.5" fill="#163749" stroke="#87aebc" stroke-width="1.5"/>
+      <circle cx="34" cy="6" r="5" fill="#a8d9e7"/>
+    </g>
+    <path d="M41 46q6 5 5 15l8-1q0-11-7-17Z" fill="#a23130"/>
+    <path d="M22 44q14 5 27-1" stroke="#be3c31" stroke-width="8" fill="none"/>
+    <path d="M23 42q9 3 17 2" stroke="#fff" opacity=".35" stroke-width="1.6" fill="none"/>
+    <path d="M46 56l7-1" stroke="#e8eff1" stroke-width="2"/>
+  </svg>`;
   function confetti(){
     let out='';
     const colors=['#ffd166','#ef476f','#06d6a0','#8ecae6','#ffffff'];
