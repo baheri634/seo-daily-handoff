@@ -44,37 +44,17 @@
         style="left:${x}%;--start:${(i*37+12)%100};--phase:${phase}%;width:${size}px;opacity:${size/34};--period:${30-size}s;--delay:-${(30-size)*phase/100}s">
         ${crystals[type]}</svg>`).join('');
   }
-  const snowman=`<svg class="snowman" viewBox="0 0 72 84" aria-hidden="true" focusable="false"
-      stroke-linecap="round" stroke-linejoin="round">
-    <defs>
-      <radialGradient id="snow-light" cx=".32" cy=".25" r=".78">
-        <stop offset=".28" stop-color="#fff"/><stop offset=".8" stop-color="#e8eff1"/>
-        <stop offset="1" stop-color="#bfd8df"/>
-      </radialGradient>
-    </defs>
-    <ellipse cx="36" cy="79" rx="27" ry="3" fill="currentColor" opacity=".16"/>
-    <path d="M20 59 6 46m5 5-1-9m1 9-8-1M53 58l12-15m-4 5 8-2m-8 2v-9"
-      fill="none" stroke="currentColor" stroke-width="2.4"/>
-    <g fill="url(#snow-light)" stroke="#87aebc" stroke-width="1.5">
-      <path d="M36 39C12 39 4 79 36 79S60 39 36 39Z"/>
-      <circle cx="36" cy="30" r="15"/>
-    </g>
-    <g fill="#163749">
-      <circle cx="29" cy="30" r="1.8"/><circle cx="40" cy="30" r="1.8"/>
-      <circle cx="35" cy="56" r="2.1"/><circle cx="35" cy="65" r="2.1"/>
-    </g>
-    <path d="M35 32q3 3 0 4l-10-1Z" fill="#ed913f"/>
-    <path d="M32 38q3 2 6-1" stroke="#375f70" stroke-width="1.6" fill="none"/>
-    <g transform="rotate(-9 36 22)">
-      <path d="M21 21C21 3 48 1 51 21" fill="#375f70"/>
-      <path d="M29 17q0-5 4-8m5 0q4 3 4 8" fill="none" stroke="#a8d9e7" stroke-width="2" opacity=".48"/>
-      <rect x="18" y="18" width="36" height="7" rx="3.5" fill="#163749" stroke="#87aebc" stroke-width="1.5"/>
-      <circle cx="34" cy="6" r="5" fill="#a8d9e7"/>
-    </g>
-    <path d="M41 46q6 5 5 15l8-1q0-11-7-17Z" fill="#a23130"/>
-    <path d="M22 44q14 5 27-1" stroke="#be3c31" stroke-width="8" fill="none"/>
-    <path d="M23 42q9 3 17 2" stroke="#fff" opacity=".35" stroke-width="1.6" fill="none"/>
-    <path d="M46 56l7-1" stroke="#e8eff1" stroke-width="2"/>
+  // Each unit is one sprite pixel. Keep the CSS width a multiple of 14.
+  const snowman=`<svg class="snowman" viewBox="0 0 14 17" aria-hidden="true" focusable="false"
+      shape-rendering="crispEdges">
+    <path fill="#806048" d="M0 8h1v1h2v1h1v1H2v-1H0zM10 10h2V9h1V8h1v2h-1v1h-3z"/>
+    <path fill="#91aabc" d="M4 4h6v1h1v3h-1v1h1v1h1v2h1v4h-2v1H3v-1H1v-4h1v-2h1V9h1V8H3V5h1z"/>
+    <path fill="#c8dfef" d="M4 5h6v3H9v1H5V8H4zM4 10h6v1h1v1h1v3h-2v1H4v-1H2v-3h1v-1h1z"/>
+    <path fill="#fff" d="M5 5h5v3H6V7H5zM5 10h5v1h1v1h1v3H6v-1H4v-3h1z"/>
+    <path class="hat" fill="#191e25" d="M4 0h6v3h2v1H2V3h2z"/>
+    <path fill="#191e25" d="M6 5h1v1H6zM9 5h1v1H9zM7 11h1v1H7zM7 13h1v1H7z"/>
+    <path fill="#536170" d="M4 0h1v2H4zM4 2h6v1H4z"/>
+    <path fill="#ed802b" d="M8 6h3v1H8z"/>
   </svg>`;
   function confetti(){
     let out='';

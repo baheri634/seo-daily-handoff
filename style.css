@@ -182,7 +182,8 @@ header:has(.festive:not([hidden]):not(.season)) ~ main :is(section,details){scro
   container-type:inline-size;
 }
 @media(max-width:960px){.festive.season{left:277px;right:190px}}
-.festive.season .snowman{position:absolute;left:50%;bottom:2px;transform:translateX(-50%);width:min(56px,100%)}
+.festive.season .snowman{position:absolute;left:50%;bottom:2px;transform:translateX(-50%);width:56px}
+[data-theme=dark] .festive.season .snowman .hat{fill:#414c59}
 .festive.season .crystal{
   position:absolute;top:var(--phase);fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;
   stroke-linejoin:round;transform:translate(-50%,-50%);
@@ -200,11 +201,11 @@ header:has(.festive:not([hidden]):not(.season)) ~ main :is(section,details){scro
     left:0;right:0;z-index:-1;
     --logo-end:calc(20px + clamp(85px,28vw,115px));--controls:168px;
   }
-  .festive.season .snowman{left:calc((100% + var(--logo-end) - var(--controls))/2);width:44px}
+  .festive.season .snowman{left:calc((100% + var(--logo-end) - var(--controls))/2);width:42px}
   .festive.season .crystal{display:block;max-width:14px;color:color-mix(in srgb,var(--accent) 75%,transparent)}
 }
 @media(max-width:560px){.festive.season{--controls:155px}}
-@media(max-width:560px){.festive.season .snowman{width:32px;bottom:6px}}
+@media(max-width:560px){.festive.season .snowman{width:28px;bottom:6px}}
 @media(prefers-reduced-motion:no-preference){
   .festive.season .crystal{top:0;animation:season-drift var(--period) linear var(--delay) infinite}
   @keyframes season-drift{
