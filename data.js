@@ -557,6 +557,34 @@ const handoffs = [
       "multiDay": true
     },
     {
+      "id": "mookuthi-website-work",
+      "account": "Mookuthi",
+      "owner": "Bobby Mathew",
+      "priority": true,
+      "title": "Move the Mookuthi website work forward",
+      "detail": "Work in progress:",
+      "steps": [
+        "Homepage redesign prototype: reworking the featured products section to match the live site’s style",
+        "Shopify preview pages in an unpublished theme: nose piercing page done and approved by Bobby; product page next, then Visit Us",
+        "Client emails to prepare: Shopify preview links, website hygiene list, homepage build"
+      ],
+      "source": "Bobby · 28 Dec"
+    },
+    {
+      "id": "neochem-website-work",
+      "account": "Neochem",
+      "owner": "Bobby Mathew",
+      "priority": true,
+      "title": "Move the Neochem website work forward",
+      "detail": "Work in progress:",
+      "steps": [
+        "Carrying out the ready items in the December dev sheet on the website, with backups and before/after screenshots",
+        "FAQ copy for the textile hub and four category pages: Google Doc ready, client approval email to prepare",
+        "Batch 1 product copy: already with the client, to be discussed on the monthly call"
+      ],
+      "source": "Bobby · 28 Dec"
+    },
+    {
       "id": "keemti-footer-content",
       "account": "Keemti",
       "owner": "Akanksha Gupta",

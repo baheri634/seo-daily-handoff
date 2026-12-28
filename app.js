@@ -46,7 +46,7 @@ function card(t,hub=false){
   const extra=(t.links||[]).map(l=>'<a class="artifact" href="'+esc(l.url)+'" target="_blank" rel="noopener noreferrer">'+esc(l.label)+' ↗</a>').join(' · ');
   return `<article class="card ${t.done?'done':''}">
     <div class="meta">${accountLabel(t.account)}${hub?'<strong>'+esc(taskOwners(t).join(' & '))+'</strong>':t.priority?'<span class="focusText">★ Top priority</span>':''}</div>
-    <h3>${esc(t.title)}</h3><p>${esc(t.detail)}</p>
+    <h3>${esc(t.title)}</h3>${t.detail?'<p>'+esc(t.detail)+'</p>':''}${t.steps?.length?'<ul class="steps">'+t.steps.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':''}
     <div class="meta timing">${deadline(t)}${t.multiDay&&!t.done?'<span class="tag effort">Est. over 1 day</span>':''}</div>
     <div class="sub">${artifact||source}${extra?(artifact||source?' · ':'')+extra:''}</div>
     <label class="check"><input type="checkbox" data-id="${esc(t.id)}" aria-label="Completed — ${esc(t.title)}" ${t.done?'checked':''} ${editable&&ready?'':'disabled'}>${!ready?'Status unavailable':t.done?'Done':editable?'Mark done':'Open'}</label>
@@ -62,7 +62,7 @@ function render(){
   $('hub').innerHTML=focus.map(t=>card(t,true)).join('')||'<p>No priorities selected for this day.</p>';
   const query=$('search').value.trim().toLowerCase();
   $('resetFilters').hidden=account.value==='all'&&owner.value==='all'&&!$('search').value;
-  const visible=entry().tasks.filter(t=>(account.value==='all'||t.account===account.value)&&(owner.value==='all'||taskOwners(t).includes(owner.value))&&[t.account,...taskOwners(t),t.title,t.detail].join(' ').toLowerCase().includes(query))
+  const visible=entry().tasks.filter(t=>(account.value==='all'||t.account===account.value)&&(owner.value==='all'||taskOwners(t).includes(owner.value))&&[t.account,...taskOwners(t),t.title,t.detail,...(t.steps||[])].join(' ').toLowerCase().includes(query))
     .map(t=>({...t,done:progress[t.id]===true}));
   const owners=[...new Set([...roles.keys(),...visible.flatMap(taskOwners)])].filter(name=>(owner.value==='all'||owner.value===name)&&visible.some(t=>taskOwners(t).includes(name)));
   $('count').textContent=(ready?visible.filter(t=>t.done).length:'–')+' / '+visible.length+' done';

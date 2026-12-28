@@ -44,6 +44,7 @@ h2{font-size:26px;letter-spacing:-.035em;line-height:1.2}
 .account{font-weight:700;color:var(--accent)}
 h3{font-size:19px;line-height:1.22;letter-spacing:-.025em}
 .card p,.meeting p{font-size:15px;color:var(--sub);line-height:1.48}
+.card .steps{margin:0;padding-left:20px;font-size:15px;color:var(--sub);line-height:1.48}.card .steps li+li{margin-top:6px}
 .timing{margin-top:auto;padding-top:3px}
 .tag,.focusText{border-radius:9px;background:var(--tint);color:var(--accent);font-size:13px;font-weight:700;padding:4px 8px}
 .urgent{background:#ffe4de;color:#962f21}.soon,.focusText{background:#ffefcf;color:#795015}.effort{background:#ece7ff;color:#56408b}
