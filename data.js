@@ -2,7 +2,7 @@ const handoffs = [
 {
   "date": "2026-12-30",
   "captured": "29 December 2026",
-  "reviewed": "29 Dec 2026, 8:05 PM IST: Slack (all five sources: #seo-internal and #web-dev-internal had messages and replies; #seo-dept-priorities, Abhishek Sharma's DM and Yash Wadhwani's DM had nothing actionable) and Fathom (four internal calls, via summaries and partial transcripts; the 28 Dec EOD recording was unavailable) were checked. Gmail and the Reddit sheet were only partly checked, so follow-ups and submissions are carried from the previous day and need verifying. Resolved items removed.",
+  "reviewed": "29 Dec 2026, 7:38 PM IST: Slack (#seo-internal, #web-dev-internal, #seo-dept-priorities, Abhishek Sharma's DM and Yash Wadhwani's DM), Fathom (the four 29 Dec internal calls, full transcripts), Gmail (Bobby's and the SEO inbox, searched by date window because paging was unavailable; other mailboxes not searched) and the Reddit Submissions and Greenpark Reddit strategy sheets were checked. The 28 Dec EOD recording has no transcript available. Resolved items removed.",
   "previousTasks": [
     {
       "id": "rfc-tracking",
@@ -165,10 +165,10 @@ const handoffs = [
     },
     {
       "id": "email-ecotorie-chatgpt",
-      "subject": "Shopify ChatGPT Integration and Google Creator Profile: Setup Documents",
+      "subject": "Re: Shopify ChatGPT Integration and Google Creator Profile: Setup Documents",
       "owner": "Mansi Jain",
       "summary": "Follow up: setup documents awaiting a reply.",
-      "date": "2026-12-18"
+      "date": "2026-12-24"
     },
     {
       "id": "email-pa-dec-blogs",
@@ -277,6 +277,126 @@ const handoffs = [
       "summary": "Requested confirmation when analytics fixes are ready for testing.",
       "date": "2026-12-07",
       "check": true
+    },
+    {
+      "id": "email-mps-faqs",
+      "subject": "Product FAQs for Review - MPS",
+      "owner": "Sanchi Jain",
+      "summary": "Follow up: product FAQs sent for client review; awaiting a reply.",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "email-mps-valentine-clusters",
+      "subject": "Valentine’s Day Keyword Clusters for Collection Pages - MPS",
+      "owner": "Sanchi Jain",
+      "summary": "Follow up: Valentine’s keyword clusters sent for client review; awaiting a reply.",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "email-pa-faq-page",
+      "subject": "Recommendation to Create a Dedicated FAQ Landing Page | Park Avenue Perfumes",
+      "owner": "Akanksha Gupta",
+      "summary": "Follow up: FAQ landing page recommendation sent; awaiting approval.",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "email-pa-website-updates",
+      "subject": "Recommended Website Updates – Policies, Business Details & Social Media Links",
+      "owner": "Akanksha Gupta",
+      "summary": "Follow up: website update recommendations sent; awaiting approval.",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "email-pa-jfm-topics",
+      "subject": "Blog Topics For Review - Jan-Mar'26 | Park Avenue",
+      "owner": "Akanksha Gupta",
+      "summary": "Follow up: January–March blog topics sent for review; awaiting approval.",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "email-ecotorie-b2b",
+      "subject": "Re: Ecotorie - Website B2B Updates",
+      "owner": "Mansi Jain",
+      "summary": "Follow up: B2B tote template feedback and video clips sent; awaiting a reply.",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "email-keemti-aeo-update",
+      "subject": "Re: Keemti | AEO, GEO and SEO Update",
+      "owner": "Mansi Jain",
+      "summary": "Follow up: AEO, GEO and SEO update sent; awaiting a reply.",
+      "date": "2026-12-24"
+    },
+    {
+      "id": "email-keemti-footer-review",
+      "subject": "Re: Product Footer Content Review | Keemti",
+      "owner": "Akanksha Gupta",
+      "summary": "Follow up: product footer content sent for review; awaiting approval.",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "email-neochem-gbp",
+      "subject": "Google Business Profile - Factory Address Verification",
+      "owner": "Akanksha Gupta",
+      "summary": "Follow up: factory address verification steps sent; awaiting a reply.",
+      "date": "2026-12-24"
+    },
+    {
+      "id": "email-rfc-ai-visibility",
+      "subject": "RFC – AI Visibility & GEO Recommendations",
+      "owner": "Sherebanu Abedanwala",
+      "summary": "Follow up: AI visibility and GEO recommendations sent; awaiting a reply.",
+      "date": "2026-12-24"
+    },
+    {
+      "id": "email-keemti-merchant-feed",
+      "subject": "Google Merchant Center Feed Optimisation | Keemti",
+      "owner": "Akanksha Gupta",
+      "summary": "Follow up: feed optimisation recommendations sent; awaiting a reply.",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "email-camso-blog-plan",
+      "subject": "Re: Camso Construction Blog Plan: January to March 2027",
+      "owner": "Mansi Jain",
+      "summary": "Follow up: January–March blog plan sent; awaiting a reply.",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "email-mpu-website-blogs",
+      "subject": "Re: Website Content - Blogs",
+      "owner": "Abhishek Sharma",
+      "summary": "Follow up: asked the client to confirm the approval status for the website content.",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "email-camso-tech-recs",
+      "subject": "Re: SEO Tech Recommendations & Implementation Requirements",
+      "owner": "Mansi Jain",
+      "summary": "Follow up: deployment task list sent to the web vendor; awaiting implementation.",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "email-mps-size-chart",
+      "subject": "Re: Size Chart Page Layout and Flow Discussion",
+      "owner": "Bobby Mathew",
+      "summary": "Follow up: asked the client for per-product fit tags; awaiting a reply.",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "email-mps-figma-review",
+      "subject": "Meera Plus Size | Figma Redesign Review",
+      "owner": "Bobby Mathew",
+      "summary": "Follow up: Figma redesign sent; awaiting feedback.",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "email-mookuthi-cro",
+      "subject": "Re: Mookuthi CRO Updates",
+      "owner": "Bobby Mathew",
+      "summary": "Follow up: CRO updates thread has had no reply since 14 Dec.",
+      "date": "2026-12-14",
+      "check": true
     }
   ],
   "submissions": [
@@ -285,12 +405,6 @@ const handoffs = [
       "owner": "Sherebanu Abedanwala",
       "tag": "Warm-up",
       "ref": "Warm Up · Row 15"
-    },
-    {
-      "id": "reddit-dec24-keemti-4",
-      "owner": "Sanchi Jain",
-      "tag": "Keemti · Comment",
-      "ref": "Dec’26 Keemti · Row 4"
     },
     {
       "id": "reddit-dec21-warm-69",
@@ -328,24 +442,10 @@ const handoffs = [
       "check": true
     },
     {
-      "id": "review-gp-4",
-      "owner": "Bobby Mathew",
-      "tag": "Greenpark · Review",
-      "ref": "GP Reddit Strategy · Row 4",
-      "check": true
-    },
-    {
       "id": "review-gp-5",
       "owner": "Bobby Mathew",
       "tag": "Greenpark · Review",
-      "ref": "GP Reddit Strategy · Row 5",
-      "check": true
-    },
-    {
-      "id": "review-gp-6",
-      "owner": "Bobby Mathew",
-      "tag": "Greenpark · Review",
-      "ref": "GP Reddit Strategy · Row 6",
+      "ref": "GP Reddit Strategy · Row 5 / Greenpark tab · Row 6",
       "check": true
     },
     {
@@ -353,6 +453,97 @@ const handoffs = [
       "owner": "Sherebanu Abedanwala",
       "tag": "Keemti · Comment",
       "ref": "Keemti (earlier tab) · Row 4",
+      "check": true
+    },
+    {
+      "id": "reddit-warm-108",
+      "owner": "Abhishek Sharma",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 108",
+      "check": true
+    },
+    {
+      "id": "reddit-warm-124",
+      "owner": "Bobby Mathew",
+      "tag": "Warm-up",
+      "ref": "Warm Up · Row 124",
+      "check": true
+    },
+    {
+      "id": "reddit-keemti-35",
+      "owner": "Sherebanu Abedanwala",
+      "tag": "Keemti · Comment",
+      "ref": "Keemti (earlier tab) · Row 35",
+      "check": true
+    },
+    {
+      "id": "reddit-pa-3",
+      "owner": "Sanchi Jain",
+      "tag": "Park Avenue · Comment",
+      "ref": "Park Avenue tab · Row 3",
+      "check": true
+    },
+    {
+      "id": "reddit-pa-4",
+      "owner": "Sherebanu Abedanwala",
+      "tag": "Park Avenue · Comment",
+      "ref": "Park Avenue tab · Row 4",
+      "check": true
+    },
+    {
+      "id": "reddit-pa-5",
+      "owner": "Mansi Jain",
+      "tag": "Park Avenue · Comment",
+      "ref": "Park Avenue tab · Row 5",
+      "check": true
+    },
+    {
+      "id": "reddit-pa-7",
+      "owner": "Sanchi Jain",
+      "tag": "Park Avenue · Comment",
+      "ref": "Park Avenue tab · Row 7",
+      "check": true
+    },
+    {
+      "id": "reddit-pa-8",
+      "owner": "Sherebanu Abedanwala",
+      "tag": "Park Avenue · Comment",
+      "ref": "Park Avenue tab · Row 8",
+      "check": true
+    },
+    {
+      "id": "reddit-pa-9",
+      "owner": "Mansi Jain",
+      "tag": "Park Avenue · Comment",
+      "ref": "Park Avenue tab · Row 9",
+      "check": true
+    },
+    {
+      "id": "reddit-mps-2",
+      "owner": "Sanchi Jain",
+      "tag": "Meera Plus Size · Comment",
+      "ref": "MPS tab · Row 2",
+      "check": true
+    },
+    {
+      "id": "reddit-mps-3",
+      "owner": "Sherebanu Abedanwala",
+      "tag": "Meera Plus Size · Comment",
+      "ref": "MPS tab · Row 3",
+      "check": true
+    },
+    {
+      "id": "reddit-mps-4",
+      "owner": "Mansi Jain",
+      "tag": "Meera Plus Size · Comment",
+      "ref": "MPS tab · Row 4",
+      "check": true
+    },
+    {
+      "id": "reddit-mps-5",
+      "owner": "Abhishek Sharma",
+      "tag": "Meera Plus Size · Comment",
+      "ref": "MPS tab · Row 5",
       "check": true
     }
   ],
@@ -484,6 +675,14 @@ const handoffs = [
       "source": "#seo-internal morning minutes · 23 Dec"
     },
     {
+      "id": "keemti-valentine-collection",
+      "account": "Keemti",
+      "owner": "Akanksha Gupta",
+      "title": "Add more heart-shaped products to the Keemti Valentine’s collection",
+      "detail": "Check which heart-shaped products to add. On 29 Dec the team preparing the Valentine’s creatives was waiting on the Valentine’s page, which Akanksha shared on 28 Dec and said would be completed.",
+      "source": "#seo-internal · 23 Dec; Daily Inter-department Call · 29 Dec; SEO Daily Call · 29 Dec"
+    },
+    {
       "id": "nilkamal-meta-tags",
       "account": "Nilkamal",
       "owner": "Sanchi Jain",
@@ -586,10 +785,10 @@ const handoffs = [
     {
       "id": "camso-certifications",
       "account": "Camso",
-      "owner": "Mansi",
+      "owner": "Mansi Jain",
       "title": "Add certifications and licences to the Camso website for AI visibility",
-      "detail": "Follow up the client for the certification and licence documents. Owner is from a garbled call summary: confirm.",
-      "source": "CEAT & Camso call recording · 23 Dec (from call recording; minutes not emailed)",
+      "detail": "Follow up the client for the certification and licence documents. The client contact was away on 29 Dec, so call again.",
+      "source": "CEAT & Camso call recording · 23 Dec; SEO Daily Call · 29 Dec",
       "link": "https://fathom.video/share/5UGpx9P9tzy6QCC_iSmi7n2hsLg8HyA2"
     },
     {
@@ -895,7 +1094,7 @@ const handoffs = [
     {
       "id": "greenpark-reddit-campaign",
       "account": "Greenpark",
-      "owner": "Kratika Jharbade",
+      "owner": "SEO team",
       "title": "Launch the Greenpark Reddit campaign in travel forums",
       "detail": "Start now. The aim is brand awareness with a new audience.",
       "source": "Greenpark call recording and sent minutes · 24 Dec",
@@ -981,7 +1180,7 @@ const handoffs = [
         "Abhishek Sharma"
       ],
       "title": "Share the banner image for the Sangeet outfit blog so it can be uploaded",
-      "detail": "The other two blogs in the batch are live. Abhishek to follow up the client for the banner image.",
+      "detail": "The other two blogs in the batch are live. The client was messaged on 28 Dec with no reply, so follow up again.",
       "source": "#web-dev-internal · 28 Dec"
     },
     {
@@ -1045,22 +1244,23 @@ const handoffs = [
       "account": "Park Avenue Perfumes",
       "owner": "Abhishek Sharma",
       "title": "Send the Park Avenue blog preview links to Mit for scheduling",
-      "source": "SEO Daily Call · 29 Dec"
+      "source": "SEO Daily Call · 29 Dec",
+      "detail": "Mit schedules the blogs for the days the team is away once approved."
     },
     {
       "id": "camso-faq-brand-guide-share",
       "account": "Camso",
-      "owner": "Abhishek Sharma",
+      "owner": "Mansi Jain",
       "title": "Share the Camso FAQ and Brand Guide page recommendations with the client",
-      "detail": "Internally approved.",
+      "detail": "Internally approved on 29 Dec.",
       "source": "#seo-internal · 29 Dec; SEO Daily Call · 29 Dec"
     },
     {
       "id": "greenpark-canonical-tracker",
       "account": "Greenpark",
-      "owner": "Abhishek Sharma",
+      "owner": "Kratika Jharbade",
       "title": "Create the Greenpark canonical-issue tracker for the dev team",
-      "detail": "List each URL and its correct canonical.",
+      "detail": "List each URL and its correct canonical. Abhishek briefed the format on 29 Dec.",
       "source": "SEO Daily Call · 29 Dec"
     },
     {
@@ -1098,14 +1298,15 @@ const handoffs = [
       "account": "RFC",
       "owner": "Bobby Mathew",
       "title": "Request WordPress access for the RFC download page",
-      "source": "SEO Daily Call · 29 Dec"
+      "source": "Daily Task Reviews (SEO) · 29 Dec",
+      "detail": "Download pages under Resources show nothing. WordPress access is needed from the developer to audit them."
     },
     {
       "id": "ecotorie-b2b-video-followup",
       "account": "Ecotorie",
       "owner": "Mansi",
       "title": "Follow up the Ecotorie B2B video approvals",
-      "detail": "Account inferred from a garbled call summary: confirm.",
+      "detail": "The client has not replied to the B2B video follow-up sent on Friday. The B2B template preview is made. Also set up GTM tracking on the B2B form when it goes live.",
       "source": "SEO Daily Call · 29 Dec"
     },
     {
@@ -1113,15 +1314,16 @@ const handoffs = [
       "account": "Keemti",
       "owner": "Mansi",
       "title": "Follow up the approvals for the January hyperlocal topics",
-      "detail": "Account inferred from the call summary: confirm.",
+      "detail": "Approvals for the January hyperlocal and e-commerce topics are not coming through. Follow up.",
       "source": "SEO Daily Call · 29 Dec"
     },
     {
       "id": "mps-rollout-tracker-update",
       "account": "Meera Plus Size",
-      "owner": "SEO team",
+      "owner": "Sanchi Jain",
       "title": "Update the MPS checker and rollout tracker",
-      "source": "SEO Daily Call · 29 Dec"
+      "source": "SEO Daily Call · 29 Dec",
+      "detail": "The checker and rollout tracker were not updated. Check and update both."
     },
     {
       "id": "pa-hero-video-creative-request",
@@ -1129,15 +1331,7 @@ const handoffs = [
       "owner": "Akanksha Gupta",
       "title": "Raise the creative request for the Park Avenue homepage hero video",
       "detail": "Needs a compressed version for mobile and desktop plus a fallback poster image. Mit is waiting on this.",
-      "source": "#web-dev-internal · 29 Dec"
-    },
-    {
-      "id": "mps-meta-tags-sanchi",
-      "account": "Meera Plus Size",
-      "owner": "Abhishek Sharma",
-      "title": "Send the meta tags and page tags to Sanchi",
-      "detail": "Account inferred from the call summary: confirm.",
-      "source": "SEO Daily Call · 29 Dec"
+      "source": "#web-dev-internal · 29 Dec; Daily Task Reviews (SEO) · 29 Dec"
     },
     {
       "id": "mps-redirect-verify",
@@ -1145,6 +1339,26 @@ const handoffs = [
       "owner": "Sanchi Jain",
       "title": "Verify the Meera Plus Size redirects and cannibalisation fixes reported done by the developer",
       "source": "#web-dev-internal · 29 Dec"
+    },
+    {
+      "id": "keemti-jfm-topic-reconcile",
+      "account": "Keemti",
+      "owners": [
+        "Akanksha Gupta",
+        "Mansi Jain",
+        "Abhishek Sharma"
+      ],
+      "title": "Make the Keemti January to March topics match in the client calendar and the internal tracker",
+      "detail": "17 client-shared topics (5 e-commerce, 12 hyperlocal) are missing from the internal tracker, and some keywords, blog types and word limits differ. Align both sheets to carry the same topics.",
+      "source": "#seo-internal · 29 Dec"
+    },
+    {
+      "id": "keemti-footer-approval-sheet",
+      "account": "Keemti",
+      "owner": "Bobby Mathew",
+      "title": "Decide on a new sheet for collection and product page footer approvals from January",
+      "detail": "Akanksha asked whether to create a separate sheet to track footer approvals.",
+      "source": "#seo-internal · 29 Dec; Daily Task Reviews (SEO) · 29 Dec"
     }
   ]
 },
