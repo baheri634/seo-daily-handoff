@@ -462,9 +462,11 @@ const handoffs = [
       "id": "poa-park-avenue-keemti",
       "account": "Park Avenue Perfumes and Keemti",
       "owner": "Akanksha Gupta",
+      "priority": true,
+      "due": "2026-12-30",
       "title": "Complete the Park Avenue and Keemti plan-of-action updates",
-      "detail": "Finish the plan-of-action updates for both accounts.",
-      "source": "#seo-internal morning minutes · 23 Dec"
+      "detail": "Finish the plan-of-action updates for both accounts. All December plan-of-action tasks are to be closed across accounts by Wed 30 Dec.",
+      "source": "#seo-internal morning minutes · 23 Dec; SEO Daily Call · 28 Dec"
     },
     {
       "id": "keemti-footer-content",
@@ -1005,6 +1007,46 @@ const handoffs = [
       "owner": "SEO team",
       "title": "Update the Big Ideas Tracker",
       "source": "#seo-internal · 28 Dec"
+    },
+    {
+      "id": "residential-page",
+      "account": "Account to confirm",
+      "owner": "Sherebanu Abedanwala",
+      "title": "Finish the residential page",
+      "detail": "Complete the residential page.",
+      "source": "SEO Daily Call · 28 Dec"
+    },
+    {
+      "id": "pinterest-pins-more",
+      "account": "Account to confirm",
+      "owner": "Sherebanu Abedanwala",
+      "title": "Create three more Pinterest pins",
+      "detail": "Create three additional pins.",
+      "source": "SEO Daily Call · 28 Dec"
+    },
+    {
+      "id": "nilkamal-blog-images-followup",
+      "account": "Nilkamal",
+      "owner": "Sanchi Jain",
+      "title": "Follow up with the client on the AI blog images sheet",
+      "detail": "Follow up with the client on the AI blog images sheet.",
+      "source": "SEO Daily Call · 28 Dec"
+    },
+    {
+      "id": "pa-preview-links-client",
+      "account": "Park Avenue Perfumes",
+      "owner": "Akanksha Gupta",
+      "title": "Share the Park Avenue preview links with the client",
+      "detail": "Share the preview links with the client.",
+      "source": "Daily Task Reviews (SEO) · 28 Dec"
+    },
+    {
+      "id": "mps-faq-metafield",
+      "account": "Meera Plus Size",
+      "owner": "Dhruvi Champaneria",
+      "title": "Add the FAQ metafield to the theme so the product FAQs can go live",
+      "detail": "Developer dependency: the product FAQs can go live once the FAQ metafield is added to the theme.",
+      "source": "SEO Daily Call · 28 Dec"
     }
   ]
 },
