@@ -377,13 +377,6 @@ const handoffs = [
       "date": "2026-12-23"
     },
     {
-      "id": "email-mps-size-chart",
-      "subject": "Re: Size Chart Page Layout and Flow Discussion",
-      "owner": "Bobby Mathew",
-      "summary": "Follow up: asked the client for per-product fit tags; awaiting a reply.",
-      "date": "2026-12-29"
-    },
-    {
       "id": "email-mps-figma-review",
       "subject": "Meera Plus Size | Figma Redesign Review",
       "owner": "Bobby Mathew",
@@ -628,26 +621,6 @@ const handoffs = [
       "source": "#web-dev-internal · 28 Dec"
     },
     {
-      "id": "mpu-course-template",
-      "account": "MPU",
-      "owners": [
-        "Abhishek Sharma",
-        "Sanchi Jain"
-      ],
-      "due": "2026-12-29",
-      "title": "Close the MPU course page template first",
-      "detail": "To be finished ahead of the other MPU website work.",
-      "source": "#seo-internal · 28 Dec"
-    },
-    {
-      "id": "jfm-approval-followups",
-      "account": "All accounts",
-      "owner": "SEO team",
-      "title": "Follow up on pending January–March approvals",
-      "detail": "Chase clients for approval of the January–March content already shared.",
-      "source": "#seo-internal morning minutes · 21 Dec · carried, status to verify"
-    },
-    {
       "id": "poa-park-avenue-keemti",
       "account": "Park Avenue Perfumes and Keemti",
       "owner": "Akanksha Gupta",
@@ -708,25 +681,6 @@ const handoffs = [
       "source": "#seo-internal morning minutes · 23 Dec"
     },
     {
-      "id": "ecotorie-gift-page-review",
-      "account": "Ecotorie",
-      "title": "Review the Ecotorie gift collection page preview",
-      "detail": "The developer re-shared the gift collection page preview on 23 Dec and Mansi shared a preview with Abhishek for review on 24 Dec. Review it and confirm next steps.",
-      "source": "#web-dev-internal · 23 Dec; #seo-internal · 24 Dec",
-      "owners": [
-        "Mansi",
-        "Abhishek Sharma"
-      ]
-    },
-    {
-      "id": "greenpark-reddit",
-      "account": "Greenpark",
-      "owner": "Sherebanu Abedanwala",
-      "title": "Manage Green Park Reddit activity",
-      "detail": "Keep Green Park Reddit activity moving.",
-      "source": "#seo-internal morning minutes · 23 Dec"
-    },
-    {
       "id": "rfc-faq-approval",
       "account": "RFC",
       "owner": "Sherebanu Abedanwala",
@@ -757,14 +711,6 @@ const handoffs = [
       "title": "Get client approval for the Meera Plus Size developer changes",
       "detail": "Client approval is needed before the developer changes go ahead. An email was planned for 23 Dec.",
       "source": "#web-dev-internal · 23 Dec"
-    },
-    {
-      "id": "weekly-brand-reviews",
-      "account": "All accounts",
-      "owner": "SEO team",
-      "title": "Run weekly brand-wise performance reviews",
-      "detail": "Cover keyword rankings, on-page SEO and overall progress beyond the regular reports.",
-      "source": "#seo-internal morning minutes · 23 Dec"
     },
     {
       "id": "reddit-strategy-revision",
@@ -819,16 +765,6 @@ const handoffs = [
       "link": "https://fathom.video/share/D8Jwxu8RqZEzfxtuVbdcmjkcxADegJgN"
     },
     {
-      "id": "pa-merchant-center",
-      "account": "Park Avenue Perfumes",
-      "owner": "SEO team",
-      "due": "2026-12-28",
-      "title": "Complete the Merchant Center and AI Shopping Graph setup",
-      "detail": "Agreed with the client for Monday 28 Dec. Owner to be confirmed.",
-      "source": "Park Avenue call recording · 23 Dec (from call recording; minutes not emailed)",
-      "link": "https://fathom.video/share/D8Jwxu8RqZEzfxtuVbdcmjkcxADegJgN"
-    },
-    {
       "id": "pa-client-actions",
       "account": "Park Avenue Perfumes",
       "owner": "SEO team",
@@ -867,15 +803,6 @@ const handoffs = [
       "due": "2026-12-22"
     },
     {
-      "id": "valentine",
-      "account": "Meera Plus Size",
-      "owner": "Sanchi Jain",
-      "title": "Share the Valentine’s Day keyword cluster",
-      "detail": "Share the Valentine’s Day keyword cluster with the client.",
-      "source": "Meera Plus Size weekly call · 21 Dec · carried, status to verify",
-      "due": "2026-12-22"
-    },
-    {
       "id": "mps-triplexl-analysis",
       "account": "Meera Plus Size",
       "owner": "Sanchi Jain",
@@ -891,28 +818,6 @@ const handoffs = [
       "title": "Prepare the pop-up proposal",
       "detail": "Finish the pop-up proposal with a budget and city shortlist. City-wise order data is prepared.",
       "source": "Carried from 22 Dec · status to verify"
-    },
-    {
-      "id": "weekly-reports",
-      "account": "All accounts",
-      "owner": "SEO team",
-      "due": "2026-12-21",
-      "title": "Complete and share the weekly reports",
-      "detail": "All weekly reports were reported as shared with clients on 24 Dec except Nilkamal. Confirm the Nilkamal report has gone out.",
-      "source": "#seo-dept-priorities · 24 Dec"
-    },
-    {
-      "id": "keemti-landing-call",
-      "account": "Keemti",
-      "owners": [
-        "Akanksha Gupta",
-        "Abhishek Sharma"
-      ],
-      "due": "2026-12-28",
-      "title": "Hold the call with Bharat on Monday 28 Dec on the meta fields and landing pages",
-      "detail": "Agreed on the 24 Dec call: the client’s web contact will investigate the inaccessible product and footer meta fields, and a call is scheduled for Monday 28 Dec if unresolved. Use it to close the landing page discussion too.",
-      "source": "Keemti call recording and sent minutes · 24 Dec",
-      "link": "https://fathom.video/share/sYQpsonxYtv2sHgnseuQcTv1K7fvqMzQ"
     },
     {
       "id": "chatgpt-shopify-setup",
@@ -1074,15 +979,6 @@ const handoffs = [
       "link": "https://fathom.video/share/JGyavmNjvuyGEPXYXhoD6-WAJJDaWeyB"
     },
     {
-      "id": "greenpark-publish-blogs",
-      "account": "Greenpark",
-      "owner": "SEO team",
-      "title": "Publish the remaining approved Greenpark blogs",
-      "detail": "About 20 per cent of the approved blogs are still to be published. Owner to be confirmed.",
-      "source": "Greenpark call recording and sent minutes · 24 Dec",
-      "link": "https://fathom.video/share/JGyavmNjvuyGEPXYXhoD6-WAJJDaWeyB"
-    },
-    {
       "id": "greenpark-site-audit",
       "account": "Greenpark",
       "owner": "SEO team",
@@ -1144,17 +1040,6 @@ const handoffs = [
       ],
       "title": "Review the new MPU course page template and suggest improvements",
       "source": "#seo-dept-priorities · 28 Dec"
-    },
-    {
-      "id": "ecotorie-new-year-offer",
-      "account": "Ecotorie",
-      "owners": [
-        "Dhruvi Champaneria",
-        "Mansi"
-      ],
-      "title": "Replace the Christmas offer with the New Year offer across the Ecotorie website",
-      "detail": "Includes the popup banner and all relevant sections. The client has replied to the email check.",
-      "source": "#web-dev-internal · 28 Dec"
     },
     {
       "id": "ecotorie-gift-hub-fix",
@@ -1224,14 +1109,6 @@ const handoffs = [
       "source": "SEO Daily Call · 28 Dec"
     },
     {
-      "id": "pa-preview-links-client",
-      "account": "Park Avenue Perfumes",
-      "owner": "Akanksha Gupta",
-      "title": "Share the Park Avenue preview links with the client",
-      "detail": "Share the preview links with the client.",
-      "source": "Daily Task Reviews (SEO) · 28 Dec"
-    },
-    {
       "id": "mps-faq-metafield",
       "account": "Meera Plus Size",
       "owner": "Dhruvi Champaneria",
@@ -1245,7 +1122,7 @@ const handoffs = [
       "owner": "Abhishek Sharma",
       "title": "Send the Park Avenue blog preview links to Mit for scheduling",
       "source": "SEO Daily Call · 29 Dec",
-      "detail": "Mit schedules the blogs for the days the team is away once approved."
+      "detail": "Mit schedules the blogs for the agreed dates once approved."
     },
     {
       "id": "camso-faq-brand-guide-share",
